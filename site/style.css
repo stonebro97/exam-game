@@ -113,6 +113,12 @@ footer span { margin-inline: .35rem; }
   border-radius: 50%; border: 1px solid var(--line); background: var(--accent); font-weight: 850;
 }
 .level img { width: 58px; flex: 0 0 58px; }
+.level-title { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.level-complete {
+  flex-shrink: 0; padding: .15rem .5rem; border: 1px solid #719679;
+  border-radius: 999px; background: #e0f0df; color: #214c34;
+  font-size: .82rem; font-weight: 800;
+}
 .stars { color: #79530c; letter-spacing: .1em; white-space: nowrap; }
 .challenge { display: flex; flex-wrap: wrap; gap: .65rem 1rem; align-items: center; padding: 1rem 0; margin-block: 1.35rem .75rem; border-block: 1px solid #39302740; }
 .challenge h2, .challenge p { margin-bottom: 0; }

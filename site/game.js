@@ -209,9 +209,9 @@ function subjectMap(subject, focus) {
           <a class="level ${['red', 'yellow', 'lime', 'teal', 'violet', 'red'][i]}" href="#${subject}/level/${i + 1}">
             <span class="level-stop" aria-hidden="true">${tasks.chapters[i] ? '✓' : i + 1}</span>
             ${isHistory ? `<img src="${art(historyArt[i])}" alt="">` : ''}
-            <div><h3 lang="${world.lang}">${escape(title)}</h3>
-              ${tasks.chapters[i] ? '<span class="task-done">已完成</span>' : ''}
+            <div class="level-title"><h3 lang="${world.lang}">${escape(title)}</h3>
               <span class="stars" aria-label="${saved.stars[i + 1] || 0} 顆星（共 3 顆）">${stars(saved.stars[i + 1])}</span></div>
+            ${tasks.chapters[i] ? '<span class="level-complete"><span aria-hidden="true">✓</span> 完成</span>' : ''}
           </a>`).join('')}
       </div>
     </section>
