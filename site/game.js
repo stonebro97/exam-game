@@ -79,33 +79,26 @@ function hotspot(label, x, y, color, destination, extra = '') {
 
 function home(focus) {
   render(`
-    <section class="hero">
-      <p class="eyebrow"><span>✦</span> SECONDARY 2 REVISION</p>
-      <h1>浮島溫習大冒險</h1>
-      <p>選擇科目，登上浮島。闖關、重練錯題，再挑戰終極 Boss。</p>
-    </section>
-    <div class="home-grid">
-      <section class="map-panel" aria-label="浮島世界地圖">
-        <div class="panel-heading"><h2>浮島世界</h2><span>FLOATING ISLANDS</span></div>
-        <div class="world-map">
-          <img width="1672" height="941" src="${art('vibrant_floating_islands_learning_map')}" alt="六座學習島環繞中央廣場的浮島地圖">
-          ${islands.map(([id, label, x, y, color]) => hotspot(label, x, y, color,
-            worlds[id] || id === 'progress' ? `#${id}` : `#soon/${id}`,
-            worlds[id] || id === 'progress' ? '' : `aria-label="${label}，即將開放"`)).join('')}
-        </div>
-      </section>
-      <section class="destinations" aria-labelledby="destinations-title">
-        <h2 id="destinations-title">選擇科目</h2>
+    <section class="world-scene" aria-labelledby="world-title">
+      <div class="hero">
+        <h1 id="world-title">浮島溫習大冒險</h1>
+        <p>選一座浮島，開始你的溫習旅程。</p>
+      </div>
+      <div class="world-map">
+        <img width="1672" height="941" src="${art('vibrant_floating_islands_learning_map')}" alt="六座學習島環繞中央廣場的浮島地圖">
+        ${islands.map(([id, label, x, y, color]) => hotspot(label, x, y, color,
+          worlds[id] || id === 'progress' ? `#${id}` : `#soon/${id}`,
+          worlds[id] || id === 'progress' ? '' : `aria-label="${label}，即將開放"`)).join('')}
+      </div>
+      <nav class="destinations" aria-label="可探索的科目">
         ${Object.entries(worlds).map(([id, world]) => `
           <a class="destination ${world.color}" href="#${id}">
-            <img src="${art(world.art)}" alt="">
-            <div><strong>${world.title}</strong><span lang="en">${world.english}</span>
-              <small>${world.levels.length} 關 · ${banks[id].length} 題 · ${progress[id].xp} XP</small></div>
-            <b aria-hidden="true">↗</b>
+            <span><strong>${world.title}</strong><small>${world.levels.length} 關 · ${progress[id].xp} XP</small></span>
+            <b aria-hidden="true">→</b>
           </a>`).join('')}
-        <p class="upcoming">即將開放 · 數學、科學、中文及未來科目</p>
-      </section>
-    </div>`, focus);
+      </nav>
+      <p class="upcoming">即將開放 · 數學、科學、中文及未來科目</p>
+    </section>`, focus);
 }
 
 function missed(subject) {
@@ -119,11 +112,12 @@ function subjectMap(subject, focus) {
   const isHistory = subject === 'chinese-history';
   render(`
     <a class="back" href="#home">← 世界地圖</a>
-    <section class="subject-hero ${world.color}">
+    <div class="subject-scene ${world.color}">
+    <section class="subject-hero">
       <div>
         <p class="eyebrow" lang="en">${world.english}</p>
         <h1>${world.title}</h1>
-        <p>選擇關卡開始溫習。每題作答後可即時查看解說。</p>
+        <p class="island-intro">選擇島上的關卡，開始探索。</p>
         <p class="chips"><span>${saved.xp} XP</span><span>${banks[subject].length} 題</span></p>
       </div>
       <div class="subject-art">
@@ -133,17 +127,19 @@ function subjectMap(subject, focus) {
           `aria-label="第 ${i + 1} 關 ${world.levels[i]}"`)).join('') : ''}
       </div>
     </section>
-    <section aria-label="關卡">
-      <h2>選擇關卡</h2>
+    <section class="chapter-route" aria-labelledby="chapter-heading">
+      <h2 id="chapter-heading">島上路線</h2>
       <div class="level-grid">
         ${world.levels.map((title, i) => `
           <a class="level ${['red', 'yellow', 'lime', 'teal', 'violet', 'red'][i]}" href="#${subject}/level/${i + 1}">
+            <span class="level-stop" aria-hidden="true">${i + 1}</span>
             ${isHistory ? `<img src="${art(historyArt[i])}" alt="">` : ''}
-            <div><small>第 ${i + 1} 關</small><h3 lang="${world.lang}">${escape(title)}</h3>
+            <div><h3 lang="${world.lang}">${escape(title)}</h3>
               <span class="stars" aria-label="${saved.stars[i + 1] || 0} 顆星（共 3 顆）">${stars(saved.stars[i + 1])}</span></div>
           </a>`).join('')}
       </div>
     </section>
+    </div>
     <section class="challenge" aria-labelledby="challenge-title">
       <img src="${art(isHistory ? 'chinese_history_decorative_elements' : world.art)}" alt="">
       <div><h2 id="challenge-title">終極 Boss</h2><p>從本科所有關卡抽出 20 題。${saved.boss === null ? '' : ` 最佳成績 ${saved.boss}%。`}</p></div>
@@ -186,7 +182,7 @@ function play() {
     subject === 'chinese-history' ? 'chinese_history_decorative_elements' : world.art;
   render(`
     <a class="back" href="#${subject}">← ${world.title}</a>
-    <div class="quiz-layout">
+    <div class="quiz-layout ${world.color}">
       <section class="card quiz">
         <p class="eyebrow" lang="${mode === 'level' ? world.lang : 'zh-Hant'}">${escape(roundTitle(current))}</p>
         <div class="quiz-meta"><span>第 ${index + 1} / ${questions.length} 題</span>
