@@ -266,3 +266,26 @@ progress { width: 100%; accent-color: #267752; }
   body:has(.certificate:not([hidden])) :is(.top, footer, .back, .reward-trail, .reward-scene > :not(.certificate), #print-certificate) { display: none; }
   .certificate { color: black; }
 }
+
+.question-topic { margin: .65rem 0 0; color: var(--muted); font-size: .86rem; }
+.audio-controls, .ordering, #written-answer { margin-block: .75rem; }
+.audio-controls button { margin: 0 .25rem .35rem 0; }
+#audio-status { margin: .25rem 0; }
+#audio-status:empty { display: none; }
+#skip-audio[hidden] { display: none; }
+#chosen-order:empty { display: none; }
+.ordering .actions + .actions { margin-top: .6rem; }
+#written-answer label { display: block; font-weight: 750; }
+#written-answer textarea {
+  display: block; width: 100%; margin: .35rem 0 .6rem; padding: .55rem;
+  border: 1px solid var(--line); border-radius: .5rem; font: inherit; resize: vertical;
+}
+.feedback > p + p { margin-top: .4rem; }
+.korean-notes { margin: .65rem 0 0; padding-top: .55rem; border-top: 1px solid #39302745; }
+.korean-notes div { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: .5rem; margin-bottom: .3rem; }
+.korean-notes dt { font-weight: 750; }
+.korean-notes dd { margin: 0; overflow-wrap: anywhere; }
+.rubric { margin: .4rem 0 .65rem; }
+.exam-answer { margin-bottom: .8rem; overflow-wrap: anywhere; }
+.exam-answer fieldset { margin-top: .7rem; }
+.exam-answer label { display: inline-flex; min-height: 44px; align-items: center; margin-right: 1rem; }
