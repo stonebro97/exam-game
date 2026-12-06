@@ -10255,5 +10255,575 @@
     "difficulty": "理解",
     "source": "95  1.60 E 1.7.pdf pp17–19",
     "knowledgeId": "hist-cover-23"
+  },
+  {
+    "id": "eng-cover-1",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "My aunt ___ yoga every Saturday.",
+    "answer": "does",
+    "options": [
+      "does",
+      "is doing",
+      "did",
+      "has done"
+    ],
+    "explanation": "Use the present simple for regular habits.",
+    "topic": "Tenses",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp1–4",
+    "knowledgeId": "eng-Present simple habitual"
+  },
+  {
+    "id": "eng-cover-2",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "The Earth ___ around the Sun.",
+    "answer": "moves",
+    "options": [
+      "moves",
+      "is moving",
+      "moved",
+      "will move"
+    ],
+    "explanation": "Use the present simple for general truths.",
+    "topic": "Tenses",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp1–4",
+    "knowledgeId": "eng-Present simple general fact"
+  },
+  {
+    "id": "eng-cover-3",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "I usually live at home, but this week I ___ with my aunt.",
+    "answer": "am staying",
+    "options": [
+      "am staying",
+      "stay",
+      "stayed",
+      "have stayed last week"
+    ],
+    "explanation": "Use the present continuous for a temporary situation.",
+    "topic": "Tenses",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp1–4",
+    "knowledgeId": "eng-Present continuous temporary"
+  },
+  {
+    "id": "eng-cover-4",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "We ___ the museum yesterday.",
+    "answer": "visited",
+    "options": [
+      "visited",
+      "visit",
+      "have visited",
+      "are visiting"
+    ],
+    "explanation": "Yesterday identifies a finished past time.",
+    "topic": "Tenses",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp1–4",
+    "knowledgeId": "eng-Past simple finished"
+  },
+  {
+    "id": "eng-cover-5",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "While I was cooking, my sister ___ the table.",
+    "answer": "was setting",
+    "options": [
+      "was setting",
+      "sets",
+      "has set",
+      "will set"
+    ],
+    "explanation": "Past continuous can describe two simultaneous ongoing past actions.",
+    "topic": "Tenses",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp1–4",
+    "knowledgeId": "eng-Past continuous simultaneous"
+  },
+  {
+    "id": "eng-cover-6",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "I will call you as soon as I ___ home.",
+    "answer": "get",
+    "options": [
+      "get",
+      "will get",
+      "got",
+      "am getting"
+    ],
+    "explanation": "Use present simple in a future time clause introduced by as soon as.",
+    "topic": "Tenses",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp1–4",
+    "knowledgeId": "eng-Future time clauses"
+  },
+  {
+    "id": "eng-cover-7",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "I've decided what to do: I ___ join the art club.",
+    "answer": "am going to",
+    "options": [
+      "am going to",
+      "was going to",
+      "have",
+      "did"
+    ],
+    "explanation": "Be going to expresses an intention already decided.",
+    "topic": "Tenses",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp1–4",
+    "knowledgeId": "eng-Going to intention"
+  },
+  {
+    "id": "eng-cover-8",
+    "subject": "english",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "___ you ever tried Korean food?",
+    "answer": "Have",
+    "options": [
+      "Have",
+      "Did",
+      "Are",
+      "Were"
+    ],
+    "explanation": "Ever with present perfect asks about experience up to now.",
+    "topic": "Perfect tenses",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp7–12",
+    "knowledgeId": "eng-Present perfect ever"
+  },
+  {
+    "id": "eng-cover-9",
+    "subject": "english",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "She ___ never been to Japan.",
+    "answer": "has",
+    "options": [
+      "has",
+      "is",
+      "did",
+      "was"
+    ],
+    "explanation": "Has + past participle forms present perfect.",
+    "topic": "Perfect tenses",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp7–12",
+    "knowledgeId": "eng-Present perfect never"
+  },
+  {
+    "id": "eng-cover-10",
+    "subject": "english",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "The bus has ___ left; we missed it by seconds.",
+    "answer": "just",
+    "options": [
+      "just",
+      "since",
+      "for",
+      "yesterday"
+    ],
+    "explanation": "Just describes a very recent event.",
+    "topic": "Perfect tenses",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp7–12",
+    "knowledgeId": "eng-Present perfect just"
+  },
+  {
+    "id": "eng-cover-11",
+    "subject": "english",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "So far this month, I ___ that film three times.",
+    "answer": "have watched",
+    "options": [
+      "have watched",
+      "watched yesterday",
+      "am watching",
+      "had watched before 2020"
+    ],
+    "explanation": "So far connects repeated past actions to the present.",
+    "topic": "Perfect tenses",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp7–12",
+    "knowledgeId": "eng-Present perfect repeated action"
+  },
+  {
+    "id": "eng-cover-12",
+    "subject": "english",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "When Dad came home, we ___ already eaten dinner.",
+    "answer": "had",
+    "options": [
+      "had",
+      "have",
+      "are",
+      "will have"
+    ],
+    "explanation": "Past perfect describes the earlier of two past events.",
+    "topic": "Perfect tenses",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp7–12",
+    "knowledgeId": "eng-Past perfect earlier action"
+  },
+  {
+    "id": "eng-cover-13",
+    "subject": "english",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "If I drink coffee late at night, I usually ___ badly.",
+    "answer": "sleep",
+    "options": [
+      "sleep",
+      "will sleep",
+      "would sleep",
+      "slept"
+    ],
+    "explanation": "Type 0 describes a regular result.",
+    "topic": "Conditionals",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp15–18",
+    "knowledgeId": "eng-Type 0"
+  },
+  {
+    "id": "eng-cover-14",
+    "subject": "english",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "If you feel ill tomorrow, you ___ stay at home.",
+    "answer": "should",
+    "options": [
+      "should",
+      "would have",
+      "had",
+      "were"
+    ],
+    "explanation": "A Type 1 main clause can use a modal such as should.",
+    "topic": "Conditionals",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp15–18",
+    "knowledgeId": "eng-Type 1 modal"
+  },
+  {
+    "id": "eng-cover-15",
+    "subject": "english",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "If I were you, I ___ ask the teacher.",
+    "answer": "would",
+    "options": [
+      "would",
+      "will",
+      "am",
+      "have"
+    ],
+    "explanation": "If I were you, I would… is a common Type 2 advice structure.",
+    "topic": "Conditionals",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp15–18",
+    "knowledgeId": "eng-Type 2 advice"
+  },
+  {
+    "id": "eng-cover-16",
+    "subject": "english",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "Unless you charge your phone, it will run out of power. What does unless mean?",
+    "answer": "If you do not",
+    "options": [
+      "If you do not",
+      "Because you",
+      "Although you",
+      "After you"
+    ],
+    "explanation": "Unless means if not in this sentence.",
+    "topic": "Conditionals",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp15–18",
+    "knowledgeId": "eng-Unless"
+  },
+  {
+    "id": "eng-cover-17",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "We cancelled the picnic ___ it was raining heavily.",
+    "answer": "because",
+    "options": [
+      "because",
+      "because of",
+      "despite",
+      "therefore"
+    ],
+    "explanation": "Because introduces a clause containing a subject and verb.",
+    "topic": "Connectives",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp23–24",
+    "knowledgeId": "eng-Reason clause"
+  },
+  {
+    "id": "eng-cover-18",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "The match was delayed ___ the storm.",
+    "answer": "because of",
+    "options": [
+      "because of",
+      "because",
+      "although",
+      "so that"
+    ],
+    "explanation": "Because of is followed by a noun phrase.",
+    "topic": "Connectives",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp23–24",
+    "knowledgeId": "eng-Reason phrase"
+  },
+  {
+    "id": "eng-cover-19",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "___ she was nervous, she gave an excellent speech.",
+    "answer": "Although",
+    "options": [
+      "Although",
+      "Despite",
+      "Because of",
+      "Therefore"
+    ],
+    "explanation": "Although introduces a contrasting clause.",
+    "topic": "Connectives",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp23–24",
+    "knowledgeId": "eng-Contrast clause"
+  },
+  {
+    "id": "eng-cover-20",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "___ his injury, he finished the race.",
+    "answer": "Despite",
+    "options": [
+      "Despite",
+      "Although",
+      "Because",
+      "So that"
+    ],
+    "explanation": "Despite is followed by a noun phrase.",
+    "topic": "Connectives",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp23–24",
+    "knowledgeId": "eng-Contrast phrase"
+  },
+  {
+    "id": "eng-cover-21",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "The lift was broken. ___, we took the stairs.",
+    "answer": "Therefore",
+    "options": [
+      "Therefore",
+      "Although",
+      "For example",
+      "In addition to"
+    ],
+    "explanation": "Therefore signals a result.",
+    "topic": "Connectives",
+    "difficulty": "理解",
+    "source": "Unit.pdf pp23–24",
+    "knowledgeId": "eng-Result"
+  },
+  {
+    "id": "eng-cover-22",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "The hotel has a pool. ___, it offers free breakfast.",
+    "answer": "Moreover",
+    "options": [
+      "Moreover",
+      "Although",
+      "Because of",
+      "Such as"
+    ],
+    "explanation": "Moreover introduces additional information.",
+    "topic": "Connectives",
+    "difficulty": "理解",
+    "source": "19.4.pdf",
+    "knowledgeId": "eng-Addition"
+  },
+  {
+    "id": "eng-cover-23",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "___ swimming, I enjoy cycling.",
+    "answer": "In addition to",
+    "options": [
+      "In addition to",
+      "Moreover",
+      "Although",
+      "Therefore"
+    ],
+    "explanation": "In addition to can precede a noun or -ing form.",
+    "topic": "Connectives",
+    "difficulty": "理解",
+    "source": "19.4.pdf",
+    "knowledgeId": "eng-Addition phrase"
+  },
+  {
+    "id": "eng-cover-24",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "I like outdoor activities ___ hiking and cycling.",
+    "answer": "such as",
+    "options": [
+      "such as",
+      "so that",
+      "although",
+      "therefore"
+    ],
+    "explanation": "Such as introduces examples.",
+    "topic": "Connectives",
+    "difficulty": "理解",
+    "source": "19.4.pdf",
+    "knowledgeId": "eng-Examples"
+  },
+  {
+    "id": "eng-cover-25",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "Some fruit is rich in vitamin C. ___, oranges contain it.",
+    "answer": "For example",
+    "options": [
+      "For example",
+      "Despite",
+      "Because of",
+      "In addition to"
+    ],
+    "explanation": "For example introduces an illustration.",
+    "topic": "Connectives",
+    "difficulty": "理解",
+    "source": "19.4.pdf",
+    "knowledgeId": "eng-Examples sentence"
+  },
+  {
+    "id": "eng-cover-26",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "She wrote down the address ___ she would not forget it.",
+    "answer": "so that",
+    "options": [
+      "so that",
+      "such that",
+      "because of",
+      "despite"
+    ],
+    "explanation": "So that introduces a purpose clause.",
+    "topic": "Connectives",
+    "difficulty": "理解",
+    "source": "19.4.pdf",
+    "knowledgeId": "eng-Purpose"
+  },
+  {
+    "id": "eng-cover-27",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "There was ___ noise that I could not concentrate.",
+    "answer": "so much",
+    "options": [
+      "so much",
+      "so many",
+      "such a",
+      "such an"
+    ],
+    "explanation": "Noise is uncountable; use so much.",
+    "topic": "Connectives",
+    "difficulty": "理解",
+    "source": "19.4.pdf",
+    "knowledgeId": "eng-Result so much"
+  },
+  {
+    "id": "eng-cover-28",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "There were ___ books that we needed another shelf.",
+    "answer": "so many",
+    "options": [
+      "so many",
+      "so much",
+      "such a",
+      "such an"
+    ],
+    "explanation": "Books is countable plural; use so many.",
+    "topic": "Connectives",
+    "difficulty": "理解",
+    "source": "19.4.pdf",
+    "knowledgeId": "eng-Result so many"
+  },
+  {
+    "id": "eng-cover-29",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "They were ___ difficult questions that nobody finished.",
+    "answer": "such",
+    "options": [
+      "such",
+      "so",
+      "such a",
+      "so much"
+    ],
+    "explanation": "Use such + adjective + plural noun + that.",
+    "topic": "Connectives",
+    "difficulty": "理解",
+    "source": "19.4.pdf",
+    "knowledgeId": "eng-Result such plural"
+  },
+  {
+    "id": "eng-cover-30",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "He spoke ___ quietly that I could not hear him.",
+    "answer": "so",
+    "options": [
+      "so",
+      "such",
+      "so much",
+      "such a"
+    ],
+    "explanation": "Use so + adverb + that to express result.",
+    "topic": "Connectives",
+    "difficulty": "理解",
+    "source": "19.4.pdf",
+    "knowledgeId": "eng-Result so adverb"
   }
 ]
