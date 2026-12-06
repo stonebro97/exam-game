@@ -1,0 +1,73 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Exam Quest</title><style> *{box-sizing:border-box}body{margin:0;background:#101827;color:#edf4ff;font:16px system-ui,sans-serif}main{max-width:760px;margin:auto;padding:24px}h1{font-size:clamp(32px,7vw,58px);letter-spacing:.06em;margin:12px 0;color:#c6fa80}h2{line-height:1.5}small,p{color:#afbed2;line-height:1.65}button,input{font:inherit}button{cursor:pointer;color:inherit;background:#23334b;border:1px solid #405574;border-radius:14px;padding:16px;text-align:left;width:100%;margin:5px 0}button:hover{border-color:#c6fa80}button:disabled{cursor:default}.primary{background:#c6fa80;color:#17240e;font-weight:bold;text-align:center}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.tile{min-height:150px;background:linear-gradient(145deg,#293e59,#17243a)}.emoji{font-size:36px;display:block}.tag{color:#c6fa80;letter-spacing:2px;font-size:12px}.stats{display:flex;justify-content:space-between;gap:8px;margin:18px 0}.bar{height:8px;background:#293b55;border-radius:10px;overflow:hidden}.bar i{display:block;height:100%;background:#c6fa80}.ok{background:#234e39;border-color:#83e4a6}.bad{background:#592e40;border-color:#ff9aab}.panel{background:#1b293e;padding:18px;border-radius:15px;margin:14px 0}input{background:#18263a;border:1px solid #60718b;border-radius:12px;padding:14px;color:white;width:100%}.back{width:auto;padding:8px 12px}.big{font-size:48px;color:#c6fa80;font-weight:800}.muted{opacity:.65}footer{font-size:12px;color:#9badc5;margin-top:25px}</style><main id="app"></main><script>
+const worlds={h:{name:'中國歷史',icon:'🏯',levels:['蒙古的崛起','元朝的建立','統治政策','民族關係','重要發明西傳','元代娛樂與文化']},e:{name:'English Grammar',icon:'📚',levels:['Present, Past & Future','Perfect Tenses','Conditionals','Connectives']}};
+const raw=`h|0|誰統一蒙古各部？|鐵木真|忽必烈|拔都|王禎|鐵木真於1206年建立蒙古政權。
+h|0|蒙古原居於哪裏？|中國北方草原|中國南方沿海|西南高原|長江中游|蒙古是北方草原游牧民族。
+h|0|蒙古政權建立於哪一年？|1206|1227|1271|1279|1206年建立蒙古政權。
+h|0|鐵木真被尊稱為甚麼？|成吉思汗|元世祖|元仁宗|天子|成吉思汗是鐵木真的尊號。
+h|0|蒙古先後發動多少次西征？|三次|兩次|四次|五次|1219至1260年間先後三次西征。
+h|0|哪個不是四大汗國？|西夏汗國|欽察汗國|察合台汗國|伊兒汗國|四大汗國另包括窩闊台汗國。
+h|1|1227年蒙古降服哪個政權？|西夏|南宋|金|北宋|1227年降服西夏。
+h|1|蒙古聯合誰滅金？|南宋|北宋|遼|西夏|1234年聯合南宋滅金。
+h|1|誰建立元朝？|忽必烈|鐵木真|拔都|旭烈兀|忽必烈是元世祖。
+h|1|哪一年改國號為大元？|1271|1206|1234|1279|1271年改國號。
+h|1|南宋在哪一年滅亡？|1279|1271|1234|1206|1279年崖山之戰後南宋滅亡。
+h|1|哪件事最早發生？|蒙古政權建立|元朝建立|滅金|南宋滅亡|1206、1234、1271、1279是正確次序。
+h|2|哪個機構掌管軍事？|樞密院|宣政院|御史台|六部|樞密院掌軍事。
+h|2|御史台負責甚麼？|監察|軍事|宗教|貿易|御史台專職監察。
+h|2|宣政院負責甚麼？|全國宗教及西藏事務|軍事|科舉|海上貿易|宣政院管理宗教及西藏地區事務。
+h|2|元朝地方實行甚麼制度？|行省制度|井田制度|均田制度|分封制度|行省制度加強地方管理。
+h|2|在哪裏設巡檢司管理台灣？|澎湖|廣州|海南|泉州|元朝設澎湖巡檢司。
+h|2|中央行政由誰負責？|中書省和六部|御史台和樞密院|宣政院|巡檢司|中書省和六部處理行政事務。
+h|2|四等人制正確次序？|蒙古人、色目人、漢人、南人|蒙古人、漢人、色目人、南人|漢人、南人、蒙古人、色目人|色目人、蒙古人、南人、漢人|蒙古人地位最高。
+h|2|哪些人應考右榜？|蒙古人及色目人|漢人及南人|蒙古人及漢人|色目人及南人|右榜較容易，左榜較艱深。
+h|2|元朝國教是甚麼？|藏傳佛教|道教|伊斯蘭教|也里可溫教|元朝亦寬容其他宗教。
+h|3|哪項政策加劇漢蒙矛盾？|民族差別待遇|宗教自由|提倡儒學|民族通婚|四等人制造成不平等待遇。
+h|3|哪項措施加強民族聯繫？|統一行政區劃管理|禁止通婚|限制交往|取消地方機構|邊疆納入統一行政管理。
+h|3|元朝提倡哪種學說？|儒學|墨學|法家|兵家|設學校傳授儒家經典。
+h|3|回回人主要信奉甚麼？|伊斯蘭教|道教|佛教|儒學|西征後大批穆斯林東遷。
+h|3|回回人與當地人通婚形成哪個族羣？|回族|契丹族|女真族|蒙古族|聚居及通婚逐漸形成回族。
+h|3|哪項措施有利民族融合？|容許不同民族通婚|禁止通婚|禁止傳教|限制流動|通婚及宗教自由促進融合。
+h|4|戰國時期利用磁力製成甚麼？|司南|火銃|羅盤|活字|戰國時期已有司南。
+h|4|指南針西傳促進甚麼？|航海|印刷|戲曲|畜牧|有助開闢新航路。
+h|4|哪個朝代已有火藥？|唐代|漢代|元代|明代|唐代出現火藥。
+h|4|誰發明活字印刷術？|畢昇|王禎|蔡倫|忽必烈|北宋畢昇發明活字印刷術。
+h|4|王禎發明甚麼？|轉輪貯字盤|羅盤|司南|火銃|使排字更方便快捷。
+h|4|印刷術西傳的影響？|普及知識和推動教育|提高書價|減少書籍流通|阻礙交流|降低書籍成本，推動教育。
+h|5|角觝與甚麼運動相似？|摔跤|游泳|足球|跑步|角觝與摔跤相似。
+h|5|貴由赤放走與甚麼運動相似？|馬拉松|高爾夫球|籃球|游泳|是一項長跑比賽。
+h|5|捶丸與甚麼運動相似？|高爾夫球|足球|籃球|羽毛球|以球杖擊球入洞。
+h|5|誰不是元曲四大家？|畢昇|關漢卿|白樸|馬致遠|另有鄭光祖。
+h|5|哪部是元代戲曲名作？|竇娥冤|史記|論語|資治通鑑|《竇娥冤》是元代戲曲名作。
+h|5|《趙氏孤兒》作者是誰？|紀君祥|王禎|白樸|馬致遠|紀君祥的作品後來被譯成法文。
+e|0|My brother usually ___ to school by bus.|goes|go|is going|went|Present simple for habits.
+e|0|Listen! Someone ___ at the door.|is knocking|knocks|knocked|will knock|Present continuous for an action happening now.
+e|0|I ___ dinner when the phone rang.|was cooking|cook|have cooked|will cook|Past continuous for an ongoing past action.
+e|0|Look at the dark clouds! It ___.|is going to rain|rained|has rained|was raining|Be going to: prediction based on evidence.
+e|0|The timetable says the train ___ at 9 tomorrow.|leaves|left|has left|was leaving|Present simple for fixed timetables.
+e|0|I promise I ___ you after school.|will help|helped|have helped|was helping|Will for promises.
+e|0|We ___ our cousins tonight. Everything is arranged.|are visiting|visited|had visited|visit yesterday|Present continuous for future arrangements.
+e|1|I have known Jason ___ five years.|for|since|yet|ago|For introduces a period of time.
+e|1|She has lived here ___ 2020.|since|for|during|yet|Since introduces a starting point.
+e|1|Have you finished your homework ___?|yet|since|for|ago|Yet is used in present perfect questions and negatives.
+e|1|By the time we arrived, the film ___.|had begun|begins|has begun|will begin|Past perfect for the earlier past action.
+e|1|I ___ my grandparents last Sunday.|visited|have visited|visit|had visit|Past simple for a finished past time.
+e|1|Amy cannot find her keys. She ___ them.|has lost|will lose|had lose|lose|Present perfect for a present result.
+e|1|He was hungry because he ___ breakfast before leaving.|had not eaten|has not eaten|does not eat|will not eat|Past perfect for an earlier past action.
+e|2|If you heat ice above its melting point, it ___.|melts|melted|would melt|had melted|Type 0: present simple in both clauses.
+e|2|If it rains tomorrow, we ___ at home.|will stay|stayed|would stayed|had stayed|Type 1: present simple + will.
+e|2|If I ___ you, I would apologise.|were|will be|have been|am|Type 2 advice: If I were you.
+e|2|Unless you hurry, you ___ the bus.|will miss|missed|would missed|had missed|Unless means if not.
+e|2|If I had more time, I ___ the guitar.|would learn|will learn|learned|have learned|Type 2: imaginary situation.
+e|2|If you finish your work, you ___ go out.|may|had|were|would have|May expresses permission.
+e|3|We stayed indoors ___ the heavy rain.|because of|because|although|so that|Because of + noun phrase.
+e|3|___ he was tired, he finished his homework.|Although|Despite|Because of|Therefore|Although + clause.
+e|3|___ the bad weather, we enjoyed the trip.|Despite|Although|Because|So that|Despite + noun phrase.
+e|3|The bag was ___ heavy that I could not lift it.|so|such|so much|such a|So + adjective + that.
+e|3|It was ___ interesting book that I read it twice.|such an|so an|such|so|Such + an + adjective + noun.
+e|3|There were ___ people that we could not find a seat.|so many|so much|such much|such a|So many + plural countable noun.
+e|3|She spoke slowly ___ everyone could understand her.|so that|although|despite|such that|So that introduces purpose.
+e|3|He enjoys activities ___ hiking and cycling.|such as|therefore|however|although|Such as introduces examples.
+e|3|The road was flooded. ___, the bus service stopped.|Consequently|Similarly|For instance|Moreover|Consequently introduces a result.
+e|3|She had ___ homework that she could not go out.|so much|so many|such a|so|Homework is uncountable.
+e|3|___ English, he also studies French.|In addition to|In addition|However|Therefore|In addition to + noun phrase.`;
+const bank=raw.split('\n').map((s,id)=>{let [w,l,q,a,b,c,d,why]=s.split('|');return {id,w,l:+l,q,a,opts:[a,b,c,d],why}});let state={};try{state=JSON.parse(localStorage.getItem('examquest-v1')||'{}')}catch{};for(const w in worlds)state[w]??={xp:0,stars:{},wrong:[],attempt:0,right:0};let w,round=[],n=0,score=0,combo=0,level=-1,mode='',miss=[],locked=false;const app=document.querySelector('#app');const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};const save=()=>{try{localStorage.setItem('examquest-v1',JSON.stringify(state))}catch{}};const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const btn=(id,t,cl='')=>`<button id="${id}" class="${cl}">${t}</button>`;const on=(id,f)=>document.getElementById(id).onclick=f;function home(){app.innerHTML=`<div class="tag">SECONDARY 2 · REVISION ARCADE</div><h1>EXAM QUEST</h1><p>選擇你的科目世界，逐關升級。每科題庫、XP、星星及錯題獨立。</p><div class="grid">${Object.entries(worlds).map(([k,v])=>`<button class="tile" id="${k}"><span class="emoji">${v.icon}</span><h2>${v.name}</h2>${v.levels.length} 關 · ${bank.filter(q=>q.w===k).length} 題<br><small>⚡ ${state[k].xp} XP</small></button>`).join('')}<div class="panel muted">🔒 數學 · 科學 · 其他科目<br><small>待加入教材</small></div></div><footer>離線網頁 · 進度儲存在目前瀏覽器（如瀏覽器允許）</footer>`;for(const k in worlds)on(k,()=>{w=k;map()})}function map(){let s=state[w],v=worlds[w];app.innerHTML=btn('home','← 所有科目','back')+`<h1>${v.icon} ${v.name}</h1><div class="stats"><span>⚡ ${s.xp} XP</span><span>⭐ ${Object.values(s.stars).reduce((a,b)=>a+b,0)}/${v.levels.length*3}</span></div>`+v.levels.map((l,i)=>btn('l'+i,`LEVEL ${i+1} · ${l}<br><small>${'★'.repeat(s.stars[i]||0)}${'☆'.repeat(3-(s.stars[i]||0))}</small>`)).join('')+btn('boss','👑 終極 Boss（只考本​​科）','primary')+btn('wrong',`🎯 錯題重練 (${s.wrong.length})`)+btn('report','📊 學習報告');on('home',home);v.levels.forEach((l,i)=>on('l'+i,()=>start(bank.filter(q=>q.w===w&&q.l===i),l,i)));on('boss',()=>start(shuffle(bank.filter(q=>q.w===w)).slice(0,20),'Boss Challenge',-1));on('wrong',()=>{if(s.wrong.length)start(bank.filter(q=>q.w===w&&s.wrong.includes(q.id)),'錯題重練',-1);else alert('暫時沒有錯題！')});on('report',report)}function start(qs,m,l){round=shuffle(qs);mode=m;level=l;n=score=combo=0;miss=[];play()}function play(){if(n===round.length)return finish();locked=false;let q=round[n],opts=shuffle(q.opts);app.innerHTML=btn('map','← 科目地圖','back')+`<div class="stats"><span>⚡ ${state[w].xp} XP</span><span>🔥 ${combo} COMBO</span></div><div class="tag">${esc(mode)}</div><div class="bar"><i style="width:${n/round.length*100}%"></i></div><small>QUESTION ${n+1} / ${round.length}</small><h2>${esc(q.q)}</h2>${opts.map((o,i)=>btn('a'+i,`${'ABCD'[i]}. ${esc(o)}`)).join('')}<div id="feedback"></div>`;on('map',map);opts.forEach((o,i)=>on('a'+i,()=>{if(locked)return;locked=true;let s=state[w],ok=o===q.a;s.attempt++;if(ok){score++;s.right++;combo++;s.xp+=combo>=3?15:10;s.wrong=s.wrong.filter(x=>x!==q.id)}else{combo=0;miss.push(q);if(!s.wrong.includes(q.id))s.wrong.push(q.id)}save();opts.forEach((x,j)=>{let b=document.getElementById('a'+j);b.disabled=true;if(x===q.a)b.className='ok';else if(j===i)b.className='bad'});document.getElementById('feedback').innerHTML=`<div class="panel"><strong>${ok?'✓ 答對！':'再學一個知識點！'}</strong><p>${esc(q.why)}</p>${ok?'':`正確答案：${esc(q.a)}`}</div>`+btn('next','下一步 →','primary');on('next',()=>{n++;play()})}))}function finish(){let p=Math.round(score/round.length*100),stars=p===100?3:p>=80?2:p>=60?1:0;if(level>=0)state[w].stars[level]=Math.max(state[w].stars[level]||0,stars);save();app.innerHTML=`<div class="tag">MISSION COMPLETE</div><h2>${esc(mode)}</h2><div class="big">${p}%</div><h2>${'★'.repeat(stars)}${'☆'.repeat(3-stars)}</h2><p>答對 ${score}/${round.length} 題 · ${state[w].xp} XP</p>`+btn('again','再挑戰','primary')+(miss.length?btn('retry','重練本關錯題'):'')+btn('map','返回科目地圖')+miss.map(q=>`<div class="panel">${esc(q.q)}<p>答案：${esc(q.a)}<br>${esc(q.why)}</p></div>`).join('');on('again',()=>start(round,mode,level));on('map',map);if(miss.length)on('retry',()=>start(miss,'錯題重練',-1))}function report(){let s=state[w];app.innerHTML=btn('map','← 科目地圖','back')+`<h2>${worlds[w].name} · 學習報告</h2><div class="grid"><div class="panel">累積作答<div class="big">${s.attempt}</div></div><div class="panel">正確率<div class="big">${s.attempt?Math.round(s.right/s.attempt*100):0}%</div></div></div><p>待重溫：${s.wrong.length} 題</p>`+worlds[w].levels.map((l,i)=>`<div class="panel">${l}　${'★'.repeat(s.stars[i]||0)}${'☆'.repeat(3-(s.stars[i]||0))}</div>`).join('');on('map',map)}home();</script></html>
