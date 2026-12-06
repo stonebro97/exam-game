@@ -9001,5 +9001,822 @@
       "vocabulary": [],
       "grammar": "텔레비전은 없어요 表示沒有電視。"
     }
+  },
+  {
+    "id": "ces-cover-1",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "身體機能運作良好屬於哪個健康範疇？",
+    "answer": "生理健康",
+    "options": [
+      "生理健康",
+      "心智健康",
+      "情緒健康",
+      "社交健康"
+    ],
+    "explanation": "生理健康關乎身體機能。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p3",
+    "knowledgeId": "ces-生理健康"
+  },
+  {
+    "id": "ces-cover-2",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "分析資料並作合理決定屬於哪個健康範疇？",
+    "answer": "心智健康",
+    "options": [
+      "心智健康",
+      "生理健康",
+      "情緒健康",
+      "社交健康"
+    ],
+    "explanation": "心智健康包括記憶、推理和分析。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p3",
+    "knowledgeId": "ces-心智健康"
+  },
+  {
+    "id": "ces-cover-3",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "辨識和管理自己的情緒屬於哪個範疇？",
+    "answer": "情緒健康",
+    "options": [
+      "情緒健康",
+      "心智健康",
+      "生理健康",
+      "社交健康"
+    ],
+    "explanation": "情緒健康包括處理壓力和情緒。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p3",
+    "knowledgeId": "ces-情緒健康"
+  },
+  {
+    "id": "ces-cover-4",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "與別人有效溝通及維持良好關係屬於哪個範疇？",
+    "answer": "社交健康",
+    "options": [
+      "社交健康",
+      "心智健康",
+      "生理健康",
+      "情緒健康"
+    ],
+    "explanation": "社交健康著重人際關係。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p3",
+    "knowledgeId": "ces-社交健康"
+  },
+  {
+    "id": "ces-cover-5",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "按照課本的食物金字塔，哪類食物應吃最少？",
+    "answer": "油、鹽、糖類",
+    "options": [
+      "油、鹽、糖類",
+      "穀物類",
+      "蔬菜類",
+      "水果類"
+    ],
+    "explanation": "油鹽糖在金字塔頂部，應適量限制。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p4",
+    "knowledgeId": "ces-均衡飲食"
+  },
+  {
+    "id": "ces-cover-6",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "課本建議青少年每天至少做多少分鐘中等至劇烈程度的體能活動？",
+    "answer": "60分鐘",
+    "options": [
+      "60分鐘",
+      "10分鐘",
+      "20分鐘",
+      "30分鐘"
+    ],
+    "explanation": "課本以每天至少60分鐘為建議。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p5",
+    "knowledgeId": "ces-恆常運動"
+  },
+  {
+    "id": "ces-cover-7",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "哪項屬良好個人衛生習慣？",
+    "answer": "飯前及如廁後洗手",
+    "options": [
+      "飯前及如廁後洗手",
+      "共用牙刷",
+      "運動後不換衣服",
+      "只在週末刷牙"
+    ],
+    "explanation": "洗手和避免共用個人用品有助衛生。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p5",
+    "knowledgeId": "ces-個人衛生"
+  },
+  {
+    "id": "ces-cover-8",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "訂立切合自身興趣與能力的人生目標，最能體現甚麼？",
+    "answer": "探索自我",
+    "options": [
+      "探索自我",
+      "逃避責任",
+      "盲從朋輩",
+      "追求即時刺激"
+    ],
+    "explanation": "探索自我有助了解自己的追求。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p7",
+    "knowledgeId": "ces-探索自我"
+  },
+  {
+    "id": "ces-cover-9",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "了解自己的長處後持續學習，屬於哪項建立有意義生活的方法？",
+    "answer": "發揮個人潛能",
+    "options": [
+      "發揮個人潛能",
+      "放棄目標",
+      "疏遠家人",
+      "避免新體驗"
+    ],
+    "explanation": "發揮潛能是充實自己、實現目標的方法。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p7",
+    "knowledgeId": "ces-發揮潛能"
+  },
+  {
+    "id": "ces-cover-10",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "參與服務活動幫助有需要的人，體現甚麼？",
+    "answer": "做有意義的事",
+    "options": [
+      "做有意義的事",
+      "追求物質享受",
+      "逃避學習",
+      "拒絕社交"
+    ],
+    "explanation": "服務他人能體現對社會的貢獻。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p7",
+    "knowledgeId": "ces-有意義的事"
+  },
+  {
+    "id": "ces-cover-11",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "遭遇挫折後仍願意嘗試，較能體現哪種正向性格？",
+    "answer": "毅力",
+    "options": [
+      "毅力",
+      "冷漠",
+      "報復心",
+      "自暴自棄"
+    ],
+    "explanation": "正向性格包括勇氣、信心、決心和耐心。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p9",
+    "knowledgeId": "ces-正向性格"
+  },
+  {
+    "id": "ces-cover-12",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "需要不斷增加刺激程度才感到滿足，屬哪項成癮元素？",
+    "answer": "耐受性",
+    "options": [
+      "耐受性",
+      "生理健康",
+      "社交健康",
+      "正向思想"
+    ],
+    "explanation": "耐受性指原有刺激不足以帶來原有滿足。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p11",
+    "knowledgeId": "ces-成癮元素"
+  },
+  {
+    "id": "ces-cover-13",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "停止某種成癮行為後出現不適，屬哪項成癮元素？",
+    "answer": "脫癮症狀",
+    "options": [
+      "脫癮症狀",
+      "均衡飲食",
+      "正向性格",
+      "社交能力"
+    ],
+    "explanation": "停止或減少成癮行為後可能有身心不適。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p11",
+    "knowledgeId": "ces-脫癮症狀"
+  },
+  {
+    "id": "ces-cover-14",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "欺凌通常涉及哪種關係？",
+    "answer": "權力不平衡",
+    "options": [
+      "權力不平衡",
+      "雙方自願合作",
+      "互相尊重",
+      "平等協商"
+    ],
+    "explanation": "課本列出重複發生、惡意及權力不平衡。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p12",
+    "knowledgeId": "ces-欺凌元素"
+  },
+  {
+    "id": "ces-cover-15",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "反覆推撞和拳打同學屬哪類欺凌？",
+    "answer": "肢體或行為暴力",
+    "options": [
+      "肢體或行為暴力",
+      "言語攻擊",
+      "間接欺凌",
+      "網絡欺凌"
+    ],
+    "explanation": "涉及直接身體傷害。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p12",
+    "knowledgeId": "ces-肢體欺凌"
+  },
+  {
+    "id": "ces-cover-16",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "反覆以侮辱花名傷害同學屬哪類欺凌？",
+    "answer": "言語攻擊",
+    "options": [
+      "言語攻擊",
+      "肢體暴力",
+      "健康競爭",
+      "正向溝通"
+    ],
+    "explanation": "侮辱和嘲笑屬言語攻擊。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p12",
+    "knowledgeId": "ces-言語欺凌"
+  },
+  {
+    "id": "ces-cover-17",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "兒童模仿家中以暴力解決問題的方式，屬哪種欺凌成因？",
+    "answer": "家庭因素",
+    "options": [
+      "家庭因素",
+      "科技因素",
+      "氣候因素",
+      "飲食因素"
+    ],
+    "explanation": "家庭示範可影響青少年的處事方式。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p14",
+    "knowledgeId": "ces-欺凌家庭因素"
+  },
+  {
+    "id": "ces-cover-18",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "為免被朋友排斥而參與欺凌，反映哪項成因？",
+    "answer": "朋輩因素",
+    "options": [
+      "朋輩因素",
+      "生理因素",
+      "交通因素",
+      "飲食因素"
+    ],
+    "explanation": "群體壓力可能促使青少年跟從不當行為。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p14",
+    "knowledgeId": "ces-欺凌朋輩因素"
+  },
+  {
+    "id": "ces-cover-19",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "為了追回損失不斷下注，最直接可能導致甚麼？",
+    "answer": "累積債務",
+    "options": [
+      "累積債務",
+      "改善睡眠",
+      "提高學業表現",
+      "增加健康社交"
+    ],
+    "explanation": "追逐損失可能令金錢損失和債務增加。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V2 pp2–3",
+    "knowledgeId": "ces-賭博影響"
+  },
+  {
+    "id": "ces-cover-20",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "因過度參與網上購物而影響生活，較貼近哪個分類？",
+    "answer": "網絡交易成癮",
+    "options": [
+      "網絡交易成癮",
+      "網絡關係成癮",
+      "網絡遊戲成癮",
+      "網絡資訊成癮"
+    ],
+    "explanation": "課本將過度網上交易列為網絡交易成癮。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V2 p5",
+    "knowledgeId": "ces-網絡成癮分類"
+  },
+  {
+    "id": "ces-cover-21",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "為逃避學業壓力而沉迷網絡，反映哪項原因？",
+    "answer": "紓緩各種壓力",
+    "options": [
+      "紓緩各種壓力",
+      "改善睡眠",
+      "增加運動",
+      "提高時間管理"
+    ],
+    "explanation": "網絡娛樂可能被用來逃避壓力。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V2 p6",
+    "knowledgeId": "ces-網絡成癮原因"
+  },
+  {
+    "id": "ces-cover-22",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "長時間上網導致睡眠不足及無法集中上課，反映哪種影響？",
+    "answer": "身體健康及學業受損",
+    "options": [
+      "身體健康及學業受損",
+      "社交能力必然提高",
+      "財政狀況改善",
+      "運動能力提高"
+    ],
+    "explanation": "過度上網可影響睡眠、健康及學習。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V2 pp7–8",
+    "knowledgeId": "ces-網絡成癮影響"
+  },
+  {
+    "id": "ces-cover-23",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "哪項安排有助建立良好生活習慣？",
+    "answer": "合理分配上網和其他活動時間",
+    "options": [
+      "合理分配上網和其他活動時間",
+      "取消所有休息",
+      "通宵使用手機",
+      "只跟隨朋友的安排"
+    ],
+    "explanation": "時間管理有助平衡日常生活。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V3 p1",
+    "knowledgeId": "ces-預防不良行為"
+  },
+  {
+    "id": "ces-cover-24",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "根據課本，《基本法》的立法依據是甚麼？",
+    "answer": "《憲法》",
+    "options": [
+      "《憲法》",
+      "區議會會議紀錄",
+      "政府新聞稿",
+      "學校校規"
+    ],
+    "explanation": "課本以《憲法》和《基本法》說明香港特區憲制基礎。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 pp2–3",
+    "knowledgeId": "ces-憲制基礎"
+  },
+  {
+    "id": "ces-cover-25",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "根據課本，「兩制」以甚麼為前提？",
+    "answer": "一國",
+    "options": [
+      "一國",
+      "地方獨立",
+      "取消高度自治",
+      "統一生活方式"
+    ],
+    "explanation": "課本指出一國是實行兩制的前提。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p4",
+    "knowledgeId": "ces-一國兩制"
+  },
+  {
+    "id": "ces-cover-26",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按照課本，香港特區外交和防務由誰負責？",
+    "answer": "中央人民政府",
+    "options": [
+      "中央人民政府",
+      "區議會",
+      "立法會",
+      "終審法院"
+    ],
+    "explanation": "外交及防務屬中央負責的事務。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 pp5–7",
+    "knowledgeId": "ces-中央權力"
+  },
+  {
+    "id": "ces-cover-27",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "根據課本，修改《基本法》的權力屬哪個機關？",
+    "answer": "全國人民代表大會",
+    "options": [
+      "全國人民代表大會",
+      "香港立法會",
+      "行政會議",
+      "區議會"
+    ],
+    "explanation": "《基本法》的修改權屬全國人大。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p6",
+    "knowledgeId": "ces-基本法修改"
+  },
+  {
+    "id": "ces-cover-28",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "根據課本，香港特區的財政收入如何處理？",
+    "answer": "自行支配，毋須上繳中央人民政府",
+    "options": [
+      "自行支配，毋須上繳中央人民政府",
+      "全部上繳區議會",
+      "全部上繳中央人民政府",
+      "由法院分配"
+    ],
+    "explanation": "課本以財政獨立說明行政管理權。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p8",
+    "knowledgeId": "ces-財政自主"
+  },
+  {
+    "id": "ces-cover-29",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "政府法案一般由哪個機關審議？",
+    "answer": "立法會",
+    "options": [
+      "立法會",
+      "警務處",
+      "區議會",
+      "終審法院"
+    ],
+    "explanation": "立法會負責審議法案。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p9",
+    "knowledgeId": "ces-立法程序"
+  },
+  {
+    "id": "ces-cover-30",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "法院依法審判案件時應如何行使司法權？",
+    "answer": "獨立行使，不受干涉",
+    "options": [
+      "獨立行使，不受干涉",
+      "由個別議員決定判決",
+      "由區議會決定判決",
+      "由新聞媒體決定判決"
+    ],
+    "explanation": "司法獨立要求法院依法獨立審判。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p10",
+    "knowledgeId": "ces-司法獨立"
+  },
+  {
+    "id": "ces-cover-31",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "課本指出香港可用甚麼名義參加適用的國際組織及會議？",
+    "answer": "中國香港",
+    "options": [
+      "中國香港",
+      "獨立國家",
+      "香港區議會",
+      "香港法院"
+    ],
+    "explanation": "在獲授權範圍內可使用中國香港名義。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p10",
+    "knowledgeId": "ces-對外事務"
+  },
+  {
+    "id": "ces-cover-32",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "課本所述行政長官的雙首長地位是甚麼？",
+    "answer": "香港特區首長及特區政府首長",
+    "options": [
+      "香港特區首長及特區政府首長",
+      "法院首長及立法會主席",
+      "區議會主席及法官",
+      "警務處長及議員"
+    ],
+    "explanation": "行政長官同時是特區和特區政府首長。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 pp12–13",
+    "knowledgeId": "ces-行政長官"
+  },
+  {
+    "id": "ces-cover-33",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "制定及執行政策是甚麼機關的主要職能？",
+    "answer": "行政機關",
+    "options": [
+      "行政機關",
+      "司法機關",
+      "區議會",
+      "陪審團"
+    ],
+    "explanation": "行政機關負責行政管理及政策執行。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p14",
+    "knowledgeId": "ces-行政機關"
+  },
+  {
+    "id": "ces-cover-34",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按課本，立法會議員每屆任期多久？",
+    "answer": "4年",
+    "options": [
+      "4年",
+      "2年",
+      "5年",
+      "6年"
+    ],
+    "explanation": "教材所列任期為四年。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V4 p1",
+    "knowledgeId": "ces-立法會任期"
+  },
+  {
+    "id": "ces-cover-35",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按課本所載2021年制度，選舉委員會界別產生多少席？",
+    "answer": "40席",
+    "options": [
+      "40席",
+      "20席",
+      "30席",
+      "90席"
+    ],
+    "explanation": "教材圖表列選委會40席、功能界別30席、分區直選20席。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V4 p2",
+    "knowledgeId": "ces-立法會席位"
+  },
+  {
+    "id": "ces-cover-36",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按課本所載2021年制度，功能界別產生多少席？",
+    "answer": "30席",
+    "options": [
+      "30席",
+      "40席",
+      "20席",
+      "90席"
+    ],
+    "explanation": "功能界別佔30席。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V4 p2",
+    "knowledgeId": "ces-功能界別"
+  },
+  {
+    "id": "ces-cover-37",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按課本所載2021年制度，分區直選產生多少席？",
+    "answer": "20席",
+    "options": [
+      "20席",
+      "30席",
+      "40席",
+      "90席"
+    ],
+    "explanation": "分區直選佔20席。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V4 p2",
+    "knowledgeId": "ces-分區直選"
+  },
+  {
+    "id": "ces-cover-38",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "防範外來物種危害本地生態，與哪項安全最相關？",
+    "answer": "生態安全",
+    "options": [
+      "生態安全",
+      "金融安全",
+      "核安全",
+      "太空安全"
+    ],
+    "explanation": "外來物種可能破壞生態平衡。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V5 p1",
+    "knowledgeId": "ces-生物安全"
+  },
+  {
+    "id": "ces-cover-39",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "個人資料因網絡攻擊而外洩，最直接涉及哪項安全？",
+    "answer": "數據安全",
+    "options": [
+      "數據安全",
+      "太空安全",
+      "核安全",
+      "糧食安全"
+    ],
+    "explanation": "資料外洩涉及數據保護及網絡安全。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V5 p2",
+    "knowledgeId": "ces-數據安全"
+  },
+  {
+    "id": "ces-cover-40",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按課本，《香港國安法》何時公布實施？",
+    "answer": "2020年6月30日",
+    "options": [
+      "2020年6月30日",
+      "1997年7月1日",
+      "2024年3月23日",
+      "2020年5月28日"
+    ],
+    "explanation": "教材列出2020年6月30日公布實施。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V5 p6",
+    "knowledgeId": "ces-國安法立法"
+  },
+  {
+    "id": "ces-cover-41",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "課本指出駐港國安公署由誰設立？",
+    "answer": "中央人民政府",
+    "options": [
+      "中央人民政府",
+      "區議會",
+      "立法會",
+      "香港學校"
+    ],
+    "explanation": "該機構由中央設立。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V5 p8",
+    "knowledgeId": "ces-駐港國安公署"
+  },
+  {
+    "id": "ces-cover-42",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "課本所述國安檢控科屬哪個部門？",
+    "answer": "律政司",
+    "options": [
+      "律政司",
+      "教育局",
+      "民政事務處",
+      "立法會"
+    ],
+    "explanation": "國安檢控科負責相關檢控工作。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V5 p9",
+    "knowledgeId": "ces-國安檢控科"
+  },
+  {
+    "id": "ces-cover-43",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按課本，2024年3月23日實施哪項本地法例？",
+    "answer": "《維護國家安全條例》",
+    "options": [
+      "《維護國家安全條例》",
+      "《香港國安法》首次實施",
+      "《基本法》首次實施",
+      "《憲法》首次實施"
+    ],
+    "explanation": "教材區分2020年國安法和2024年本地條例。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V5 p11",
+    "knowledgeId": "ces-第23條"
   }
 ]
