@@ -20,6 +20,23 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - name: Configure optional cloud saves
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}
+        run: |
+          python3 - <<'PYCODE'
+          import json
+          import os
+          from pathlib import Path
+
+          url = os.environ["SUPABASE_URL"].strip()
+          key = os.environ["SUPABASE_PUBLISHABLE_KEY"].strip()
+          if url or key:
+              if not url.startswith("https://") or not key.startswith("sb_publishable_"):
+                  raise SystemExit("Set a Supabase HTTPS Project URL and an sb_publishable_ key.")
+              Path("site/cloud-config.json").write_text(json.dumps({"url": url, "key": key}) + "\n")
+          PYCODE
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

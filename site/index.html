@@ -12,9 +12,32 @@
 <body>
   <header class="top">
     <a class="brand" href="#home"><span aria-hidden="true">✦</span> EXAM QUEST</a>
-    <nav aria-label="主選單"><a href="#home">世界地圖</a><a href="#progress">學習進度</a></nav>
+    <nav aria-label="主選單"><a href="#home">世界地圖</a><a href="#progress">學習進度</a><button type="button" id="open-cloud">雲端存檔</button></nav>
   </header>
   <main id="app"><p role="status">正在載入題庫…</p><noscript>請啟用 JavaScript 開始遊戲。</noscript></main>
-  <footer>初中二年級溫習遊戲 <span aria-hidden="true">✦</span> 進度只儲存在此瀏覽器</footer>
+  <footer>初中二年級溫習遊戲 <span aria-hidden="true">✦</span> 進度儲喺此瀏覽器，可選擇同步</footer>
+  <dialog id="cloud-dialog" aria-labelledby="cloud-title">
+    <form method="dialog" class="cloud-close"><button id="cloud-close" aria-label="關閉">×</button></form>
+    <h2 id="cloud-title">雲端存檔</h2>
+    <div id="cloud-connect">
+      <p>開啟雲端存檔，就可以喺其他裝置繼續溫習。</p>
+      <button class="primary" id="cloud-create" type="button">開啟雲端存檔</button>
+      <form id="cloud-join">
+        <label for="cloud-input">已有私人存檔碼？</label>
+        <input id="cloud-input" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" required>
+        <button type="submit">載入存檔</button>
+      </form>
+    </div>
+    <div id="cloud-connected" hidden>
+      <p>將存檔碼保存喺安全嘅地方。知道個碼嘅人可以讀寫你嘅進度。</p>
+      <label for="cloud-code">私人存檔碼</label>
+      <input id="cloud-code" type="password" readonly>
+      <div class="actions">
+        <button id="cloud-copy" type="button">複製存檔碼</button>
+        <button id="cloud-sync" type="button">立即同步</button>
+      </div>
+    </div>
+    <p role="status" class="cloud-status"></p>
+  </dialog>
 </body>
 </html>

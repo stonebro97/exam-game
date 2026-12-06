@@ -1,3 +1,5 @@
+import { applyAnswer, blank, initCloud } from './cloud-save.js';
+
 const historyArt = [
   'mongolian_grasslands_adventure', 'yuan_imperial_palace_celebration',
   'imperial_government_district_in_motion', 'multicultural_silk_road_marketplace',
@@ -26,7 +28,6 @@ const islands = [
 ];
 const chapterPositions = [[22, 33], [67, 23], [45, 45], [78, 53], [25, 62], [59, 71]];
 const app = document.querySelector('#app');
-const blank = () => ({ xp: 0, attempts: 0, correct: 0, last: {}, stars: {}, boss: null });
 const key = subject => `exam-quest:v1:${subject}`;
 const art = name => `./assets/${name}.webp`;
 const stars = (count = 0) => '★'.repeat(count) + '☆'.repeat(3 - count);
@@ -53,6 +54,7 @@ const progress = Object.fromEntries(Object.keys(worlds).map(subject => {
 }));
 let banks;
 let round;
+let cloud;
 
 function save(subject) {
   try {
@@ -163,7 +165,10 @@ function start(subject, mode, level, questions = null) {
       <div class="card"><h1>暫時沒有錯題</h1><p>曾答錯而仍未答對的題目會在這裏出現。</p></div>`);
     return;
   }
-  round = { subject, mode, level, pool, questions: shuffle(pool), index: 0, score: 0, streak: 0, wrong: [] };
+  round = {
+    subject, mode, level, pool, questions: shuffle(pool), index: 0, score: 0, streak: 0, wrong: [],
+    generation: cloud.generation(subject), connected: cloud.connected,
+  };
   play();
 }
 
@@ -198,35 +203,48 @@ function play() {
     </div>`);
   const buttons = [...app.querySelectorAll('.answer')];
   let answered = false;
-  buttons.forEach((button, i) => button.addEventListener('click', () => {
+  buttons.forEach((button, i) => button.addEventListener('click', async () => {
     if (answered || current !== round) return;
+    if (current.connected !== cloud.connected || current.generation !== cloud.generation(subject)) {
+      start(subject, mode, level);
+      return;
+    }
     answered = true;
     const correct = options[i] === q.answer;
-    const saved = progress[subject];
-    saved.attempts++;
-    saved.last[q.id] = correct;
-    if (correct) {
-      saved.correct++;
-      current.score++;
-      current.streak++;
-      saved.xp += current.streak >= 3 ? 15 : 10;
-    } else {
-      current.streak = 0;
-      current.wrong.push(q);
-    }
+    const score = current.score + Number(correct);
+    const streak = correct ? current.streak + 1 : 0;
+    const operation = {
+      kind: 'answer', subject, generation: current.generation, question: q.id, correct,
+      xp: correct ? (streak >= 3 ? 15 : 10) : 0,
+    };
     if (index + 1 === questions.length) {
-      const rating = roundRating(current);
-      if (mode === 'level') saved.stars[level] = Math.max(saved.stars[level] || 0, rating.stars);
-      if (mode === 'boss') saved.boss = Math.max(saved.boss ?? 0, rating.percent);
+      const rating = roundRating({ score, questions });
+      if (mode === 'level') Object.assign(operation, { chapter: level, rating: rating.stars });
+      if (mode === 'boss') operation.boss = rating.percent;
     }
-    save(subject);
+    if (cloud.connected) {
+      try {
+        await cloud.record(operation);
+      } catch {
+        answered = false;
+        if (current === round) app.querySelector('#feedback').textContent = '未能儲存答案，請檢查瀏覽器儲存空間後再試。';
+        return;
+      }
+    } else {
+      applyAnswer(progress[subject], operation);
+      save(subject);
+    }
+    if (current !== round) return;
+    current.score = score;
+    current.streak = streak;
+    if (!correct) current.wrong.push(q);
     buttons.forEach((option, j) => {
       option.disabled = true;
       if (options[j] === q.answer) option.classList.add('correct');
       else if (i === j) option.classList.add('incorrect');
     });
     app.querySelector('progress').value = index + 1;
-    app.querySelector('#score-line').textContent = `${saved.xp} XP · 連對 ${current.streak} 題`;
+    app.querySelector('#score-line').textContent = `${progress[subject].xp} XP · 連對 ${current.streak} 題`;
     const feedback = app.querySelector('#feedback');
     feedback.innerHTML = `<div class="feedback ${correct ? 'correct' : 'incorrect'}" tabindex="-1">
       <strong>${correct ? '答對了！' : '答錯了。正確答案是 '}<span lang="${world.lang}">${correct ? '' : escape(q.answer)}</span></strong>
@@ -299,12 +317,23 @@ function report(subject, focus) {
   render(`<a class="back" href="#${subject || 'home'}">← ${subject ? worlds[subject].title : '世界地圖'}</a>
     <h1>學習進度</h1><div class="report-grid">${(subject ? [subject] : Object.keys(worlds)).map(progressCard).join('')}</div>`, focus);
   app.querySelectorAll('[data-reset]').forEach(button => {
-    button.onclick = () => {
+    button.onclick = async () => {
       const id = button.dataset.reset;
       if (!window.confirm(`確定重設${worlds[id].title}的全部學習進度？`)) return;
-      progress[id] = blank();
-      save(id);
-      report(subject, true);
+      if (cloud.connected) {
+        button.disabled = true;
+        try {
+          await cloud.record({ kind: 'reset', subject: id, generation: cloud.generation(id) });
+        } catch {
+          button.disabled = false;
+          window.alert('未能儲存重設，請檢查瀏覽器儲存空間後再試。');
+          return;
+        }
+      } else {
+        progress[id] = blank();
+        save(id);
+      }
+      if (button.isConnected) report(subject, true);
     };
   });
 }
@@ -335,6 +364,19 @@ try {
   if (!response.ok) throw new Error(`Question bank HTTP ${response.status}`);
   const bank = await response.json();
   banks = Object.fromEntries(Object.keys(worlds).map(subject => [subject, bank.filter(q => q.subject === subject)]));
+  cloud = initCloud({
+    getProgress: () => progress,
+    onProgress: snapshot => {
+      let changed = false;
+      for (const [subject, record] of Object.entries(snapshot)) {
+        if (JSON.stringify(progress[subject]) === JSON.stringify(record.progress)) continue;
+        progress[subject] = record.progress;
+        changed = true;
+      }
+      if (cloud && changed && !round) route(false);
+    },
+  });
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./offline.js').catch(() => {});
   window.addEventListener('hashchange', () => route());
   route(false);
 } catch (error) {
