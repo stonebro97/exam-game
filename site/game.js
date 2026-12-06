@@ -1,6 +1,6 @@
 import { illustration } from './artwork.js';
-import { escape, answerControls, answerDetails, bindControls, bindKoreanAudio, stopKoreanAudio, gradeAnswer } from './question-types.js';
-import { applyAnswer, blank, initCloud } from './cloud-save.js';
+import { escape, answerControls, answerDetails, bindControls, bindKoreanAudio, stopKoreanAudio, gradeAnswer, questionMaterial } from './question-types.js';
+import { applyAnswer, blank, cloudSubjects, initCloud } from './cloud-save.js';
 
 const historyArt = [
   'mongolian_grasslands_adventure', 'yuan_imperial_palace_celebration',
@@ -35,6 +35,15 @@ const worlds = {
     color: 'lime', art: 'ces-island', alt: '有香港地標、交通和社區活動的公經社浮島',
     levels: ['2.1 跨越成長挑戰', '2.2 香港特區的管治'],
   },
+  science: {
+    title: '科學', english: 'Science', lang: 'zh-Hant', color: 'teal',
+    art: 'science-island', alt: '有實驗儀器、行星和火箭的科學浮島', partial: true,
+    levels: [
+      '7.1 空氣', '7.2 光合作用', '7.3 呼吸作用', '7.4 植物的氣體交換',
+      '7.5 動物的氣體交換', '7.6 大自然中氧和二氧化碳的平衡', '7.7 空氣質素',
+      '8.1 簡單電路', '8.2 電流', '8.3 電壓', '8.4 電阻', '8.5 電路（串聯與並聯）',
+    ],
+  },
   korean: {
     title: '韓文', english: 'Korean', lang: 'zh-Hant',
     color: 'teal', art: 'korean-island', alt: '有韓文字母、傳統建築和美食的韓文浮島',
@@ -50,9 +59,9 @@ const islands = [
   ['rewards', '寶箱', 49, 49, 'yellow'],
 ];
 const comingSoon = {
-  science: { title: '科學', art: 'science-island', alt: '有實驗儀器、行星和火箭的科學浮島', color: 'teal' },
   maths: { title: '數學', color: 'yellow' },
 };
+const rewardSubjects = ['chinese-history', 'english', 'ces', 'korean'];
 const chapterPositions = [[35, 44], [56, 23], [79, 33], [83, 57], [67, 79], [23, 70]];
 const app = document.querySelector('#app');
 const key = subject => `exam-quest:v1:${subject}`;
@@ -103,11 +112,22 @@ function hotspot(label, x, y, color, destination, extra = '') {
   return `<a class="hotspot ${color}" style="--x:${x}%;--y:${y}%" href="${destination}" ${extra}>${label}</a>`;
 }
 
+function levelReady(subject, level) {
+  return banks[subject].some(question => question.level === level);
+}
+
+function cloudConnected(subject) {
+  return cloudSubjects.includes(subject) && cloud.connected;
+}
+
 function taskStatus(subject) {
   const saved = progress[subject];
-  const chapters = worlds[subject].levels.map((_, i) => Object.hasOwn(saved.stars, i + 1));
-  const boss = saved.boss !== null;
-  return { chapters, boss, count: chapters.filter(Boolean).length + Number(boss), total: chapters.length + 1 };
+  const world = worlds[subject];
+  const available = world.levels.map((_, i) => levelReady(subject, i + 1));
+  const chapters = available.map((ready, i) => ready && Object.hasOwn(saved.stars, i + 1));
+  const boss = !world.partial && saved.boss !== null;
+  return { available, chapters, boss, count: chapters.filter(Boolean).length + Number(boss),
+    total: available.filter(Boolean).length + Number(!world.partial) };
 }
 
 function badges(subject) {
@@ -117,26 +137,28 @@ function badges(subject) {
   return [
     { title: '初戰告捷', symbol: '✦', goal: '答對第一題', earned: saved.correct > 0 },
     { title: '三連擊', symbol: '⚡', goal: '連續答對三題', earned: saved.xp > saved.correct * 10 },
-    { title: '浮島通關', symbol: '★', goal: '完成本科所有關卡和 Boss', earned: count === total },
+    worlds[subject].partial
+      ? { title: '完成開放章節', symbol: '★', goal: '完成目前所有開放章節', earned: total > 0 && count === total }
+      : { title: '浮島通關', symbol: '★', goal: '完成本科所有關卡和 Boss', earned: count === total },
   ];
 }
 
 function completedIslands() {
-  return Object.keys(worlds).filter(subject => {
+  return rewardSubjects.filter(subject => {
     const tasks = taskStatus(subject);
     return tasks.count === tasks.total;
   });
 }
 
 function rewards(focus) {
-  const total = Object.keys(worlds).length;
+  const total = rewardSubjects.length;
   const cleared = completedIslands().length;
   const unlocked = cleared === total;
   render(`
     <a class="back" href="#home">← 世界地圖</a>
     <section class="reward-scene">
       <h1>浮島寶箱</h1>
-      <p>完成每科所有關卡及 Boss，即可打開寶箱。</p>
+      <p>完成中史、英文、公經社及韓文的所有關卡和 Boss，即可打開寶箱。</p>
       <div class="treasure" aria-hidden="true"><i></i><b>◆</b></div>
       <p class="reward-count">已通關 ${cleared} / ${total} 科</p>
       <progress value="${cleared}" max="${total}" aria-label="已通關科目"></progress>
@@ -149,7 +171,8 @@ function rewards(focus) {
       </article>` : ''}
     </section>
     <section class="reward-trail" aria-label="科目通關進度">
-      ${Object.entries(worlds).map(([subject, world]) => {
+      ${rewardSubjects.map(subject => {
+        const world = worlds[subject];
         const tasks = taskStatus(subject);
         return `<details class="trail-stop" ${tasks.count < tasks.total ? 'open' : ''}>
           <summary><strong>${world.title}</strong><span>${tasks.count} / ${tasks.total} 個任務完成</span></summary>
@@ -194,12 +217,12 @@ function home(focus) {
       <nav class="destinations" aria-label="可探索的科目">
         ${Object.entries(worlds).map(([id, world]) => `
           <a class="destination ${world.color}" href="#${id}">
-            <span><strong>${world.title}</strong><small>${taskStatus(id).count} / ${taskStatus(id).total} 任務 · ${progress[id].xp} XP</small></span>
+            <span><strong>${world.title}</strong><small>${taskStatus(id).count} / ${taskStatus(id).total} ${world.partial ? '開放章節' : '任務'} · ${progress[id].xp} XP</small></span>
             <b aria-hidden="true">→</b>
           </a>`).join('')}
       </nav>
-      <a class="reward-link" href="#rewards">浮島寶箱 · ${cleared.length} / ${Object.keys(worlds).length} 科已通關 →</a>
-      <p class="upcoming">即將開放 · <a href="#soon/science">科學</a>、<a href="#soon/maths">數學</a></p>
+      <a class="reward-link" href="#rewards">浮島寶箱 · ${cleared.length} / ${rewardSubjects.length} 科已通關 →</a>
+      <p class="upcoming">即將開放 · <a href="#soon/maths">數學</a></p>
     </section>`, focus);
 }
 
@@ -221,7 +244,9 @@ function subjectMap(subject, focus) {
         <p class="eyebrow" lang="en">${world.english}</p>
         <h1>${world.title}</h1>
         <p class="island-intro">選擇島上的關卡，開始探索。</p>
-        <p class="chips"><span>${saved.xp} XP</span><span>${tasks.count} / ${tasks.total} 任務完成</span></p>
+        <p class="chips"><span>${saved.xp} XP</span><span>${tasks.count} / ${tasks.total} ${world.partial ? '開放章節已完成' : '任務完成'}</span></p>
+        ${world.partial ? '<p class="notice science-scope">部分考試範圍 · 目前只有標示開放的章節可練習。解說及來源為初步整理，手寫答案尚未全部核對。</p>' : ''}
+        ${!cloudSubjects.includes(subject) ? '<p class="science-storage">科學進度只儲存在此裝置。</p>' : ''}
       </div>
       <div class="subject-art">
         ${illustration(world.art, { alt: world.alt, sizes: heroSizes, priority: true })}
@@ -233,25 +258,30 @@ function subjectMap(subject, focus) {
     <section class="chapter-route" aria-labelledby="chapter-heading">
       <h2 id="chapter-heading">島上路線</h2>
       <div class="level-grid">
-        ${world.levels.map((title, i) => `
-          <a class="level ${['red', 'yellow', 'lime', 'teal', 'violet'][i % 5]}" href="#${subject}/level/${i + 1}">
+        ${world.levels.map((title, i) => {
+          const ready = tasks.available[i];
+          const color = ['red', 'yellow', 'lime', 'teal', 'violet'][i % 5];
+          const row = `
             <span class="level-stop" aria-hidden="true">${tasks.chapters[i] ? '✓' : i + 1}</span>
             ${illustration(chapterArt(subject, i + 1), { sizes: '(max-width: 420px) 72px, 112px', lazy: i >= 4 })}
             <div class="level-title"><h3 lang="${world.lang}">${escape(title)}</h3>
-              <span class="stars" aria-label="${saved.stars[i + 1] || 0} 顆星（共 3 顆）">${stars(saved.stars[i + 1])}</span></div>
-            ${tasks.chapters[i] ? '<span class="level-complete"><span aria-hidden="true">✓</span> 完成</span>' : ''}
-          </a>`).join('')}
+              ${ready ? `<span class="stars" aria-label="${saved.stars[i + 1] || 0} 顆星（共 3 顆）">${stars(saved.stars[i + 1])}</span>` : ''}</div>
+            ${tasks.chapters[i] ? '<span class="level-complete"><span aria-hidden="true">✓</span> 完成</span>' : ''}`;
+          return ready
+            ? `<a class="level ${color}" href="#${subject}/level/${i + 1}">${row}</a>`
+            : `<div class="level ${color} level-locked">${row}<span class="coming-soon">即將開放</span></div>`;
+        }).join('')}
       </div>
     </section>
     </div>
-    <section class="challenge" aria-labelledby="challenge-title">
+    ${world.partial ? '<p class="notice">終極 Boss 及模擬試卷會在考試範圍準備完成後開放。</p>' : `<section class="challenge" aria-labelledby="challenge-title">
       ${illustration(isHistory ? 'yuan-island' : world.art, { sizes: '96px', lazy: true })}
       <div><h2 id="challenge-title">終極 Boss</h2>${tasks.boss ? '<span class="task-done">✓ 已完成</span>' : ''}<p>從本科所有關卡抽出 20 題。${saved.boss === null ? '' : ` 最佳成績 ${saved.boss}%。`}</p></div>
       <a class="button primary" href="#${subject}/boss">挑戰 Boss →</a>
-    </section>
+    </section>`}
     <div class="actions">
       <a class="button" href="#${subject}/review">錯題重練（${wrong}）</a>
-      <a class="button" href="#${subject}/exam">模擬試卷</a>
+      ${world.partial ? '' : `<a class="button" href="#${subject}/exam">模擬試卷</a>`}
       <a class="button" href="#${subject}/report">學習報告</a>
     </div>
     ${isHistory ? `<details class="history-gallery">
@@ -290,14 +320,14 @@ function start(subject, mode, level, questions = null) {
   round = {
     subject, mode, level, pool, questions: shuffle(pool), index: 0, score: 0, streak: 0, wrong: [],
     skipped: 0, retries: [], retry: null, responses: [],
-    generation: cloud.generation(subject), connected: cloud.connected,
+    generation: cloudConnected(subject) ? cloud.generation(subject) : 0, connected: cloudConnected(subject),
   };
   play();
 }
 
 function roundTitle({ subject, mode, level }) {
   if (mode === 'level') return worlds[subject].levels[level - 1];
-  return { boss: '終極 Boss', review: '錯題重練', exam: '模擬試卷' }[mode];
+  return { boss: '終極 Boss', review: '錯題重練', exam: '模擬試卷', related: '相關練習' }[mode];
 }
 
 function chapterArt(subject, level) {
@@ -305,7 +335,8 @@ function chapterArt(subject, level) {
 }
 
 function sameGeneration(current) {
-  return current.connected === cloud.connected && current.generation === cloud.generation(current.subject);
+  const connected = cloudConnected(current.subject);
+  return current.connected === connected && (!connected || current.generation === cloud.generation(current.subject));
 }
 
 function operationFor(current, q, correct, streak) {
@@ -317,12 +348,18 @@ function operationFor(current, q, correct, streak) {
 
 async function storeAnswers(current, operations) {
   if (!operations.length) return;
-  if (cloud.connected) {
+  if (cloudConnected(current.subject)) {
     await cloud.recordMany(operations);
   } else {
     for (const operation of operations) applyAnswer(progress[current.subject], operation);
     save(current.subject);
   }
+}
+
+function questionDetails(q, selected) {
+  const related = new Set(q.relatedPracticeIds ?? []);
+  const questions = banks[q.subject].filter(item => related.has(item.id) && item.id !== q.id);
+  return answerDetails(q, { selected, related: questions });
 }
 
 function focusFeedback(element) {
@@ -359,8 +396,9 @@ function play() {
         <div class="quiz-meta"><span>${retry ? '間隔重練' : `第 ${index + 1} / ${questions.length} 題`}</span>
           <span id="score-line">${exam ? '交卷後查看答案' : `${progress[subject].xp} XP · 連對 ${current.streak} 題`}</span></div>
         <progress value="${index}" max="${questions.length}" aria-label="已完成題目"></progress>
-        <p class="question-topic">${escape(q.topic)} · ${escape(q.difficulty)}</p>
+        <p class="question-topic">${escape(q.topic)} · ${escape(q.difficulty)}${world.partial ? ' · 部分考試範圍' : ''}</p>
         <h1 lang="${world.lang}">${escape(q.question)}</h1>
+        ${questionMaterial(q)}
         ${answerControls(q, options, world.lang)}
         <div id="feedback"></div>
       </section>
@@ -374,7 +412,7 @@ function play() {
   async function submit(answer, selfGrade) {
     if (answering || current !== round || (reviewShown && selfGrade === undefined)) return;
     if (!sameGeneration(current)) {
-      start(subject, mode, level);
+      start(subject, mode, level, mode === 'related' ? current.pool : null);
       return;
     }
 
@@ -383,7 +421,7 @@ function play() {
       stopKoreanAudio();
       feedback.innerHTML = `<div class="feedback" tabindex="-1">
         <strong>對照答案及評分提示</strong>
-        ${answerDetails(q)}
+        ${questionDetails(q)}
         <p>你的答案 · ${escape(answer)}</p>
         <div class="actions"><button type="button" id="self-correct">符合要點</button>
           <button type="button" id="self-incorrect">需要重練</button></div>
@@ -452,7 +490,7 @@ function play() {
     <div class="feedback ${skipped ? '' : correct ? 'correct' : 'incorrect'}" tabindex="-1">
       <strong>${skipped ? '已略過' : correct ? '答對了！' : '答錯了。正確答案如下。'}</strong>
       ${correct ? `<span class="xp-reward">+${operation.xp} XP</span>` : ''}
-      ${answerDetails(q)}
+      ${questionDetails(q, answer)}
       ${newlyEarned.map(badge => `<span class="earned-badge">${badge.symbol} 解鎖徽章 · ${badge.title}</span>`).join('')}</div>
       ${persistent ? '' : '<p class="notice">進度只會暫存在此分頁。</p>'}
       <button class="primary next">${rating ? '查看詳情' : '下一題'} →</button>`;
@@ -477,7 +515,7 @@ function examSubmission(current) {
         return `<section class="card exam-answer">
           <h2 lang="${worlds[subject].lang}">${i + 1}. ${escape(q.question)}</h2>
           <p><strong>${verdict}</strong> · 你的答案 ${escape(Array.isArray(answer) ? answer.join(' → ') : answer ?? '—')}</p>
-          ${answerDetails(q)}
+          ${questionDetails(q, answer)}
           ${self ? `<fieldset><legend>你的答案符合要點嗎？</legend>
             <label><input required type="radio" name="q${i}" value="yes"> 符合</label>
             <label><input type="radio" name="q${i}" value="no"> 需要重練</label>
@@ -523,6 +561,7 @@ function completionTitle({ mode, skipped }) {
   if (skipped && mode !== 'exam') return '練習結束（有題目略過）';
   if (mode === 'level') return '關卡完成';
   if (mode === 'exam') return '試卷完成';
+  if (mode === 'related') return '練習完成';
   return '任務完成';
 }
 
@@ -551,7 +590,7 @@ function finish(current) {
       ${resultSummary(rating, score, questions.length - skipped)}
       <p class="result-xp">累積 ${progress[subject].xp} XP</p>
       <div class="actions">
-        ${completedIslands().length === Object.keys(worlds).length ? '<a class="button primary" href="#rewards">領取浮島大獎 →</a>' : ''}
+        ${completedIslands().length === rewardSubjects.length ? '<a class="button primary" href="#rewards">領取浮島大獎 →</a>' : ''}
         <button class="primary" id="again">再挑戰</button>
         ${wrong.length ? '<button id="retry">重練本輪錯題</button>' : ''}
         <a class="button" href="#${subject}/report">學習報告</a></div>
@@ -561,7 +600,7 @@ function finish(current) {
     </div>
     ${wrong.length ? `<section class="review-list"><h2>本輪錯題</h2>${wrong.map(q => `
       <article class="card"><h3 lang="${world.lang}">${escape(q.question)}</h3>
-      ${answerDetails(q)}</article>`).join('')}</section>` : ''}`);
+      ${questionDetails(q)}</article>`).join('')}</section>` : ''}`);
   app.querySelector('#again').onclick = () => start(subject, mode, level, mode === 'boss' || mode === 'exam' ? null : pool);
   const retry = app.querySelector('#retry');
   if (retry) retry.onclick = () => start(subject, 'review', null, wrong);
@@ -581,14 +620,15 @@ function progressCard(subject) {
         <div><dt>累積正確率</dt><dd>${accuracy}</dd></div>
         <div><dt>待重溫</dt><dd>${missed(subject).length}</dd></div>
         <div><dt>經驗值</dt><dd>${saved.xp} XP</dd></div>
-        <div><dt>Boss 最佳</dt><dd>${saved.boss === null ? '—' : `${saved.boss}%`}</dd></div>
+        ${world.partial ? '<div><dt>存檔</dt><dd>此裝置</dd></div>' :
+          `<div><dt>Boss 最佳</dt><dd>${saved.boss === null ? '—' : `${saved.boss}%`}</dd></div>`}
       </dl>
       <h3>徽章</h3>
       <ul class="badge-list">${badges(subject).map(badge => `<li class="${badge.earned ? 'earned' : ''}">
         <span aria-hidden="true">${badge.symbol}</span><div><strong>${badge.title}</strong><small>${badge.earned ? '已解鎖' : badge.goal}</small></div></li>`).join('')}</ul>
       <ul class="report-levels">${world.levels.map((title, index) => `
         <li><span lang="${world.lang}">${escape(title)}</span>
-        <span class="stars" aria-label="${saved.stars[index + 1] || 0} 顆星（共 3 顆）">${stars(saved.stars[index + 1])}</span></li>`).join('')}</ul>
+        ${levelReady(subject, index + 1) ? `<span class="stars" aria-label="${saved.stars[index + 1] || 0} 顆星（共 3 顆）">${stars(saved.stars[index + 1])}</span>` : '<span>即將開放</span>'}</li>`).join('')}</ul>
       <div class="actions"><a class="button" href="#${subject}/review">錯題重練</a>
         <button data-reset="${subject}">重設${world.title}進度</button></div>
     </section>`;
@@ -601,7 +641,7 @@ function report(subject, focus) {
     button.onclick = async () => {
       const id = button.dataset.reset;
       if (!window.confirm(`確定重設${worlds[id].title}的全部學習進度？`)) return;
-      if (cloud.connected) {
+      if (cloudConnected(id)) {
         button.disabled = true;
         try {
           await cloud.record({ kind: 'reset', subject: id, generation: cloud.generation(id) });
@@ -624,6 +664,7 @@ function route(focus = true) {
   const [subject, mode, rawLevel] = location.hash.slice(1).split('/');
   if (subject === 'rewards') return rewards(focus);
   if (subject === 'progress') return report(null, focus);
+  if (subject === 'soon' && mode === 'science') return subjectMap('science', focus);
   if (subject === 'soon' && Object.hasOwn(comingSoon, mode)) {
     const island = comingSoon[mode];
     return render(`<a class="back" href="#home">← 世界地圖</a>
@@ -636,9 +677,14 @@ function route(focus = true) {
   }
   if (!Object.hasOwn(worlds, subject)) return home(focus);
   if (mode === 'report') return report(subject, focus);
+  if (mode === 'related') {
+    const question = banks[subject].find(q => encodeURIComponent(q.id) === rawLevel);
+    return question ? start(subject, mode, question.level, [question]) : subjectMap(subject, focus);
+  }
   const level = Number(rawLevel);
-  if (mode === 'boss' || mode === 'review' || mode === 'exam' ||
-      (mode === 'level' && Number.isInteger(level) && level >= 1 && level <= worlds[subject].levels.length)) {
+  if (mode === 'review' || (!worlds[subject].partial && (mode === 'boss' || mode === 'exam')) ||
+      (mode === 'level' && Number.isInteger(level) && level >= 1 && level <= worlds[subject].levels.length &&
+        levelReady(subject, level))) {
     return start(subject, mode, level);
   }
   subjectMap(subject, focus);
@@ -650,7 +696,7 @@ try {
   const bank = await response.json();
   banks = Object.fromEntries(Object.keys(worlds).map(subject => [subject, bank.filter(q => q.subject === subject)]));
   cloud = initCloud({
-    getProgress: () => progress,
+    getProgress: () => Object.fromEntries(cloudSubjects.map(subject => [subject, progress[subject]])),
     onProgress: snapshot => {
       let changed = false;
       for (const [subject, record] of Object.entries(snapshot)) {

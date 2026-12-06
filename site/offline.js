@@ -2,7 +2,7 @@ import { artworkFiles } from './artwork.js';
 
 const scope = self.registration.scope;
 const cachePrefix = `exam-quest:${scope}:`;
-const cacheName = cachePrefix + 'hd-art-v3';
+const cacheName = cachePrefix + 'science-v1';
 const resources = new Set([
   './', './index.html', './style.css', './game.js', './cloud-save.js', './cloud-config.json',
   './data/questions.json', './question-types.js',
@@ -26,7 +26,9 @@ self.addEventListener('fetch', event => {
   const request = event.request;
   const url = new URL(request.url);
   url.hash = '';
-  if (request.method !== 'GET' || !resources.has(url.href)) return;
+  const hostedDiagram = url.href.startsWith(new URL('./assets/science/', scope).href) &&
+    /^[a-z0-9_-]+\.svg$/i.test(url.pathname.split('/').at(-1));
+  if (request.method !== 'GET' || !(resources.has(url.href) || hostedDiagram)) return;
   event.respondWith((async () => {
     const cache = await caches.open(cacheName);
     let response;

@@ -153,10 +153,62 @@ export function bindKoreanAudio(root, q, skip) {
   }
 }
 
-export function answerDetails(q) {
+// Optional material supplied by the question bank.
+export function questionMaterial(q) {
+  const { circuitDiagram, chemicalEquation, experiment, dataTable } = q;
+  const diagramPath = circuitDiagram?.src;
+  const diagram = typeof diagramPath === 'string' && /^assets\/science\/[a-z0-9_-]+\.svg$/i.test(diagramPath) &&
+    circuitDiagram.alt
+    ? `<figure><img src="./${escape(diagramPath)}" alt="${escape(circuitDiagram.alt)}">
+      ${circuitDiagram.caption ? `<figcaption>${escape(circuitDiagram.caption)}</figcaption>` : ''}</figure>` : '';
+  const equation = typeof chemicalEquation === 'string' && chemicalEquation
+    ? `<p class="science-equation"><code>${escape(chemicalEquation)}</code></p>` : '';
+  const notes = Array.isArray(experiment?.observations) ? experiment.observations : [];
+  const experimentText = experiment?.description || notes.length
+    ? `<section><h2>${escape(experiment.title ?? '實驗資料')}</h2>
+      ${experiment.description ? `<p>${escape(experiment.description)}</p>` : ''}
+      ${listItems(notes)}</section>` : '';
+  const table = Array.isArray(dataTable?.headers) && dataTable.headers.length &&
+    Array.isArray(dataTable.rows) && dataTable.rows.every(row => Array.isArray(row) && row.length === dataTable.headers.length)
+    ? `<div class="science-data" tabindex="0" role="region" aria-label="${escape(dataTable.caption ?? '資料表')}">
+      <table><caption>${escape(dataTable.caption ?? '資料表')}</caption>
+        <thead><tr>${dataTable.headers.map(cell => `<th scope="col">${escape(cell)}</th>`).join('')}</tr></thead>
+        <tbody>${dataTable.rows.map(row => `<tr>${row.map(cell => `<td>${escape(cell)}</td>`).join('')}</tr>`).join('')}</tbody>
+      </table></div>` : '';
+  const material = diagram + equation + experimentText + table;
+  return material ? `<div class="question-material">${material}</div>` : '';
+}
+
+function listItems(items, tag = 'ul') {
+  return Array.isArray(items) && items.length
+    ? `<${tag}>${items.map(item => `<li>${escape(item)}</li>`).join('')}</${tag}>` : '';
+}
+
+function explanationSections(q, selected, related) {
+  const steps = listItems(q.stepByStepExplanation, 'ol');
+  const tips = listItems(q.memoryTips);
+  const mistakes = listItems(q.commonMistakes);
+  const analyses = (q.options ?? []).filter(option => typeof q.optionExplanations?.[option] === 'string');
+  return `
+    ${steps ? `<details open><summary>逐步解說</summary>${steps}</details>` : ''}
+    ${analyses.length ? `<details><summary>選項分析</summary><dl>
+      ${analyses.map(option => `<div><dt>${escape(option)}${option === q.answer ? ' · 正確' : ' · 干擾項'}${option === selected ? ' · 你選了' : ''}</dt>
+        <dd>${escape(q.optionExplanations[option])}</dd></div>`).join('')}
+    </dl></details>` : ''}
+    ${tips ? `<details><summary>記憶提示</summary>${tips}</details>` : ''}
+    ${mistakes ? `<details><summary>常見錯誤</summary>${mistakes}</details>` : ''}
+    ${q.source ? `<details><summary>參考來源</summary><p>${escape(q.source)}</p></details>` : ''}
+    ${related.length ? `<details><summary>相關練習</summary><ul>
+      ${related.map(item => `<li><a href="#${escape(item.subject)}/related/${encodeURIComponent(item.id)}">${escape(item.question)}</a></li>`).join('')}
+    </ul></details>` : ''}`;
+}
+
+export function answerDetails(q, { selected, related = [] } = {}) {
   const model = Array.isArray(q.answer) ? q.answer.join(' → ') : q.answer;
+  const extra = explanationSections(q, selected, related);
   return `<p><strong>參考答案</strong> <span ${q.type === 'dictation' ? 'lang="ko"' : ''}>${escape(model)}</span></p>
     <p>${escape(q.explanation)}</p>
+    ${extra.trim() ? `<div class="explanation-details">${extra}</div>` : ''}
     ${q.rubric ? `<ul class="rubric">${q.rubric.map(item => `<li>${escape(item)}</li>`).join('')}</ul>` : ''}
     ${q.korean ? `<dl class="korean-notes">
       <div><dt>韓語原文</dt><dd lang="ko">${escape(q.korean.transcript)}</dd></div>

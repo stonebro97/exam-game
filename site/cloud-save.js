@@ -3,7 +3,7 @@ const lockName = 'exam-quest:cloud-storage';
 // Keep local writes independent of network latency, even across tabs.
 const uploadLock = 'exam-quest:cloud-upload';
 const batchSize = 50;
-const subjects = ['chinese-history', 'english', 'ces', 'korean'];
+export const cloudSubjects = Object.freeze(['chinese-history', 'english', 'ces', 'korean']);
 
 export const blank = () => ({ xp: 0, attempts: 0, correct: 0, last: {}, stars: {}, boss: null });
 
@@ -17,7 +17,7 @@ export function applyAnswer(progress, op) {
 }
 
 function project(state) {
-  const result = Object.fromEntries(subjects.map(subject => [
+  const result = Object.fromEntries(cloudSubjects.map(subject => [
     subject, structuredClone(state.confirmed[subject] ?? { generation: 0, progress: blank() }),
   ]));
   for (const op of state.pending) {
@@ -102,7 +102,7 @@ export function initCloud({ getProgress, onProgress }) {
     });
     if (!response.ok) throw new Error('request');
     const data = await response.json();
-    if (data && subjects.some(subject => !data[subject])) throw new Error('upgrade');
+    if (data && cloudSubjects.some(subject => !data[subject])) throw new Error('upgrade');
     return data;
   }
 
@@ -216,7 +216,7 @@ export function initCloud({ getProgress, onProgress }) {
       statusLine('請輸入完整存檔碼。');
       return;
     }
-    if (subjects.some(subject => getProgress()[subject].attempts) &&
+    if (cloudSubjects.some(subject => getProgress()[subject].attempts) &&
         !window.confirm('載入雲端存檔會取代此裝置現有嘅本機進度。繼續？')) return;
     connect(code, false);
   };

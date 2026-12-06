@@ -1,15 +1,16 @@
 # EXAM QUEST — Codex handoff
 
-EXAM QUEST is a static revision game for Chinese History, English, Citizenship, Economics and Society (CES), and beginner Korean. The approved topics are in [EXAM_SCOPE_UPDATE.md](EXAM_SCOPE_UPDATE.md). The original prototype and illustrations remain in the repository. The original textbook PDFs are unavailable in this checkout.
+EXAM QUEST is a static revision game for Chinese History, English, Citizenship, Economics and Society (CES), beginner Korean, and Science. The approved topics are in [EXAM_SCOPE_UPDATE.md](EXAM_SCOPE_UPDATE.md). The original prototype and illustrations remain in the repository. The original textbook PDFs are unavailable in this checkout.
 
 | Subject | Questions | Coverage |
 | --- | ---: | --- |
-| Chinese History | 87 | Tang, Five Dynasties, Northern and Southern Song, Song-era Hong Kong, and the existing Yuan chapters |
-| English | 53 | Units 1, 2, 4 and 19, including contextual grammar, correction and rewriting |
-| CES | 32 | Units 2.1 and 2.2, with preventive scenarios and constitutional and legal questions |
-| Korean | 28 | Lessons 1–2, including vocabulary, grammar, reading, listening, dictation and short responses |
+| Chinese History | 110 | Tang, Five Dynasties, Northern and Southern Song, Song-era Hong Kong, and the existing Yuan chapters |
+| English | 83 | Units 1, 2, 4 and 19, including contextual grammar, correction and rewriting |
+| CES | 128 | Units 2.1 and 2.2, with preventive scenarios and constitutional and legal questions |
+| Korean | 249 | Lessons 1–2, including vocabulary, grammar, reading, listening and short responses |
+| Science | 26 | Sections 7.1–7.4 only |
 
-These 200 questions are a first pass against the syllabus outline. The larger counts in the scope file are planning targets. CES governance questions identify the legal basis or dated change where relevant. For reference, see the [Basic Law](https://www.basiclaw.gov.hk/en/basiclaw/index.html) and [Hong Kong e-Legislation](https://www.elegislation.gov.hk/).
+The current bank contains 596 questions. Science is a partial release, with the initial 26 questions supplied in the bank. The larger counts in the scope file are planning targets. CES governance questions identify the legal basis or dated change where relevant. For reference, see the [Basic Law](https://www.basiclaw.gov.hk/en/basiclaw/index.html) and [Hong Kong e-Legislation](https://www.elegislation.gov.hk/).
 
 ## Play locally
 
@@ -19,7 +20,7 @@ From the repository root, run:
 python3 -m http.server 3000 --bind 0.0.0.0 --directory site
 ```
 
-Open http://localhost:3000/. The game uses plain HTML, CSS and JavaScript with no install or build command. Each subject has separate local progress, wrong-answer practice, a 20-question boss, and a mock exam. Practice gives immediate feedback and can revisit a missed concept after three intervening questions where the round allows. Mock exams reveal answers after submission. Short responses use a rubric and self-check. Each subject's report can reset that subject after confirmation.
+Open http://localhost:3000/. The game uses plain HTML, CSS and JavaScript with no install or build command. Each subject has separate local progress and wrong-answer practice. Chinese History, English, CES and Korean also have a 20-question boss and a mock exam. Practice gives immediate feedback and can revisit a missed concept after three intervening questions where the round allows. Mock exams reveal answers after submission. Short responses use a rubric and self-check. Each subject's report can reset that subject after confirmation.
 
 ## Deploy
 
@@ -29,6 +30,21 @@ Open http://localhost:3000/. The game uses plain HTML, CSS and JavaScript with n
 All Korean listening exercises use four choices, including items that ask learners to recognise the Korean word or sentence they heard. Playback uses the browser's Korean speech-synthesis voice at 1× or 0.75× and supports replay. Install or enable a Korean voice in the device language settings if playback is unavailable. The game offers an unscored skip in that case. Korean transcripts, Traditional Chinese translations, vocabulary, and grammar notes appear after answering in practice or after submitting a mock exam.
 
 Only `site/` is deployed. Update the source bank in `data/questions.json`, then copy it to `site/data/questions.json` when changing questions. Keep existing question IDs stable so saved progress continues to match them.
+
+## Science Island
+
+The 12 chapter numbers listed in [SCIENCE_CODEX_UPDATE.md](SCIENCE_CODEX_UPDATE.md) are stable. Adding a question with `subject: "science"` and one of those level numbers enables that chapter when the updated bank is deployed. For now, only 7.1–7.4 are open, and Science Boss and mock exams remain unavailable. The existing four-subject treasure criteria still apply.
+
+Science progress is saved on the current browser, including when the player has a cloud save for the other four subjects. This release requires no Supabase schema change.
+
+Future questions can supply optional `stepByStepExplanation`, `memoryTips` and `commonMistakes` arrays, an `optionExplanations` object keyed by the exact option text, a `source` string and `relatedPracticeIds` with same-subject question IDs. The existing plain explanation still works. The initial Science source page ranges and handwritten answers are only partially audited.
+
+Question material can include:
+
+- `circuitDiagram` with `src` (a reviewed SVG under `site/assets/science/`, referenced as `assets/science/name.svg`), `alt` and optional `caption`. Diagrams cache after loading online.
+- `chemicalEquation` as plain text with the required symbols or Unicode subscripts.
+- `experiment` with an optional `title`, `description` and an `observations` array.
+- `dataTable` with a `caption`, array of `headers` and array of `rows` with the same number of cells as headers.
 
 ## Optional cross-device cloud saves
 
