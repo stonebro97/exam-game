@@ -9818,5 +9818,442 @@
     "difficulty": "理解",
     "source": "V5 p11",
     "knowledgeId": "ces-第23條"
+  },
+  {
+    "id": "hist-cover-1",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？定期調動軍隊駐防，以減少將領與軍隊形成固定勢力。",
+    "options": [
+      "更戍法",
+      "禁軍",
+      "廂軍",
+      "冗官"
+    ],
+    "answer": "更戍法",
+    "explanation": "更戍法：定期調動軍隊駐防，以減少將領與軍隊形成固定勢力。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp1–4",
+    "knowledgeId": "hist-cover-1"
+  },
+  {
+    "id": "hist-cover-2",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？由中央掌握的主要精銳軍隊。",
+    "options": [
+      "禁軍",
+      "更戍法",
+      "廂軍",
+      "冗官"
+    ],
+    "answer": "禁軍",
+    "explanation": "禁軍：由中央掌握的主要精銳軍隊。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp1–4",
+    "knowledgeId": "hist-cover-2"
+  },
+  {
+    "id": "hist-cover-3",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？宋代地方軍隊。",
+    "options": [
+      "廂軍",
+      "更戍法",
+      "禁軍",
+      "冗官"
+    ],
+    "answer": "廂軍",
+    "explanation": "廂軍：宋代地方軍隊。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp1–4",
+    "knowledgeId": "hist-cover-3"
+  },
+  {
+    "id": "hist-cover-4",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？官員過多。",
+    "options": [
+      "冗官",
+      "更戍法",
+      "禁軍",
+      "廂軍"
+    ],
+    "answer": "冗官",
+    "explanation": "冗官：官員過多。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp1–4",
+    "knowledgeId": "hist-cover-4"
+  },
+  {
+    "id": "hist-cover-5",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？軍隊人數膨脹。",
+    "options": [
+      "冗兵",
+      "更戍法",
+      "禁軍",
+      "廂軍"
+    ],
+    "answer": "冗兵",
+    "explanation": "冗兵：軍隊人數膨脹。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp1–4",
+    "knowledgeId": "hist-cover-5"
+  },
+  {
+    "id": "hist-cover-6",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？政府開支龐大。",
+    "options": [
+      "冗費",
+      "更戍法",
+      "禁軍",
+      "廂軍"
+    ],
+    "answer": "冗費",
+    "explanation": "冗費：政府開支龐大。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp1–4",
+    "knowledgeId": "hist-cover-6"
+  },
+  {
+    "id": "hist-cover-7",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？政府在青黃不接時向農民提供貸款。",
+    "options": [
+      "青苗法",
+      "農田水利法",
+      "方田均稅法",
+      "免役法"
+    ],
+    "answer": "青苗法",
+    "explanation": "青苗法：政府在青黃不接時向農民提供貸款。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp11–12",
+    "knowledgeId": "hist-cover-7"
+  },
+  {
+    "id": "hist-cover-8",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？鼓勵興修水利以發展農業。",
+    "options": [
+      "農田水利法",
+      "青苗法",
+      "方田均稅法",
+      "免役法"
+    ],
+    "answer": "農田水利法",
+    "explanation": "農田水利法：鼓勵興修水利以發展農業。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp11–12",
+    "knowledgeId": "hist-cover-8"
+  },
+  {
+    "id": "hist-cover-9",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？丈量土地並按土地情況徵收田稅。",
+    "options": [
+      "方田均稅法",
+      "青苗法",
+      "農田水利法",
+      "免役法"
+    ],
+    "answer": "方田均稅法",
+    "explanation": "方田均稅法：丈量土地並按土地情況徵收田稅。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp11–12",
+    "knowledgeId": "hist-cover-9"
+  },
+  {
+    "id": "hist-cover-10",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？以繳納免役錢代替服役並由政府募人應役。",
+    "options": [
+      "免役法",
+      "青苗法",
+      "農田水利法",
+      "方田均稅法"
+    ],
+    "answer": "免役法",
+    "explanation": "免役法：以繳納免役錢代替服役並由政府募人應役。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp11–12",
+    "knowledgeId": "hist-cover-10"
+  },
+  {
+    "id": "hist-cover-11",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？由政府介入商品收購和貸款以調節市場。",
+    "options": [
+      "市易法",
+      "青苗法",
+      "農田水利法",
+      "方田均稅法"
+    ],
+    "answer": "市易法",
+    "explanation": "市易法：由政府介入商品收購和貸款以調節市場。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp11–12",
+    "knowledgeId": "hist-cover-11"
+  },
+  {
+    "id": "hist-cover-12",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？調整政府物資採購和運輸以節省開支。",
+    "options": [
+      "均輸法",
+      "青苗法",
+      "農田水利法",
+      "方田均稅法"
+    ],
+    "answer": "均輸法",
+    "explanation": "均輸法：調整政府物資採購和運輸以節省開支。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp11–12",
+    "knowledgeId": "hist-cover-12"
+  },
+  {
+    "id": "hist-cover-13",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？組織民戶維持治安和接受軍事訓練。",
+    "options": [
+      "保甲法",
+      "青苗法",
+      "農田水利法",
+      "方田均稅法"
+    ],
+    "answer": "保甲法",
+    "explanation": "保甲法：組織民戶維持治安和接受軍事訓練。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp11–12",
+    "knowledgeId": "hist-cover-13"
+  },
+  {
+    "id": "hist-cover-14",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？鼓勵民戶飼養馬匹以補充軍馬。",
+    "options": [
+      "保馬法",
+      "青苗法",
+      "農田水利法",
+      "方田均稅法"
+    ],
+    "answer": "保馬法",
+    "explanation": "保馬法：鼓勵民戶飼養馬匹以補充軍馬。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp11–12",
+    "knowledgeId": "hist-cover-14"
+  },
+  {
+    "id": "hist-cover-15",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？在太學以分舍考核及升級制度培養人才。",
+    "options": [
+      "太學三舍法",
+      "青苗法",
+      "農田水利法",
+      "方田均稅法"
+    ],
+    "answer": "太學三舍法",
+    "explanation": "太學三舍法：在太學以分舍考核及升級制度培養人才。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp11–12",
+    "knowledgeId": "hist-cover-15"
+  },
+  {
+    "id": "hist-cover-16",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？以儒家思想培養治國人才。",
+    "options": [
+      "提倡儒學",
+      "科舉取士",
+      "文臣執政",
+      "優禮士人"
+    ],
+    "answer": "提倡儒學",
+    "explanation": "提倡儒學：以儒家思想培養治國人才。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp6–8",
+    "knowledgeId": "hist-cover-16"
+  },
+  {
+    "id": "hist-cover-17",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？透過考試選拔官員。",
+    "options": [
+      "科舉取士",
+      "提倡儒學",
+      "文臣執政",
+      "優禮士人"
+    ],
+    "answer": "科舉取士",
+    "explanation": "科舉取士：透過考試選拔官員。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp6–8",
+    "knowledgeId": "hist-cover-17"
+  },
+  {
+    "id": "hist-cover-18",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？由文官擔任重要政務職位。",
+    "options": [
+      "文臣執政",
+      "提倡儒學",
+      "科舉取士",
+      "優禮士人"
+    ],
+    "answer": "文臣執政",
+    "explanation": "文臣執政：由文官擔任重要政務職位。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp6–8",
+    "knowledgeId": "hist-cover-18"
+  },
+  {
+    "id": "hist-cover-19",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？給予讀書人尊重和優待。",
+    "options": [
+      "優禮士人",
+      "提倡儒學",
+      "科舉取士",
+      "文臣執政"
+    ],
+    "answer": "優禮士人",
+    "explanation": "優禮士人：給予讀書人尊重和優待。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp6–8",
+    "knowledgeId": "hist-cover-19"
+  },
+  {
+    "id": "hist-cover-20",
+    "subject": "chinese-history",
+    "level": 11,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？以北宋都城及北方地區為主要活動範圍。",
+    "options": [
+      "北方市場",
+      "東南市場",
+      "四川市場",
+      "西北市場"
+    ],
+    "answer": "北方市場",
+    "explanation": "北方市場：以北宋都城及北方地區為主要活動範圍。",
+    "topic": "宋代商業與海外貿易",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp17–19",
+    "knowledgeId": "hist-cover-20"
+  },
+  {
+    "id": "hist-cover-21",
+    "subject": "chinese-history",
+    "level": 11,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？長江下游及東南地區的區域市場。",
+    "options": [
+      "東南市場",
+      "北方市場",
+      "四川市場",
+      "西北市場"
+    ],
+    "answer": "東南市場",
+    "explanation": "東南市場：長江下游及東南地區的區域市場。",
+    "topic": "宋代商業與海外貿易",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp17–19",
+    "knowledgeId": "hist-cover-21"
+  },
+  {
+    "id": "hist-cover-22",
+    "subject": "chinese-history",
+    "level": 11,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？交子最初興起的區域市場。",
+    "options": [
+      "四川市場",
+      "北方市場",
+      "東南市場",
+      "西北市場"
+    ],
+    "answer": "四川市場",
+    "explanation": "四川市場：交子最初興起的區域市場。",
+    "topic": "宋代商業與海外貿易",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp17–19",
+    "knowledgeId": "hist-cover-22"
+  },
+  {
+    "id": "hist-cover-23",
+    "subject": "chinese-history",
+    "level": 11,
+    "type": "multiple-choice",
+    "question": "哪個名詞或措施最符合以下描述？與西北地區貿易活動相關的區域市場。",
+    "options": [
+      "西北市場",
+      "北方市場",
+      "東南市場",
+      "四川市場"
+    ],
+    "answer": "西北市場",
+    "explanation": "西北市場：與西北地區貿易活動相關的區域市場。",
+    "topic": "宋代商業與海外貿易",
+    "difficulty": "理解",
+    "source": "95  1.60 E 1.7.pdf pp17–19",
+    "knowledgeId": "hist-cover-23"
   }
 ]
