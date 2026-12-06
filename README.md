@@ -8,9 +8,9 @@ EXAM QUEST is a static revision game for Chinese History, English, Citizenship, 
 | English | 83 | Units 1, 2, 4 and 19, including contextual grammar, correction and rewriting |
 | CES | 128 | Units 2.1 and 2.2, with preventive scenarios and constitutional and legal questions |
 | Korean | 249 | Lessons 1–2, including vocabulary, grammar, reading, listening and short responses |
-| Science | 26 | Sections 7.1–7.4 only |
+| Science | 38 | Sections 7.1–7.4 and 8.6 |
 
-The current bank contains 596 questions. Science is a partial release, with the initial 26 questions supplied in the bank. The larger counts in the scope file are planning targets. CES governance questions identify the legal basis or dated change where relevant. For reference, see the [Basic Law](https://www.basiclaw.gov.hk/en/basiclaw/index.html) and [Hong Kong e-Legislation](https://www.elegislation.gov.hk/).
+The current bank contains 608 questions. Science is a partial release. The larger counts in the scope file are planning targets. CES governance questions identify the legal basis or dated change where relevant. For reference, see the [Basic Law](https://www.basiclaw.gov.hk/en/basiclaw/index.html) and [Hong Kong e-Legislation](https://www.elegislation.gov.hk/).
 
 ## Play locally
 
@@ -24,16 +24,18 @@ Open http://localhost:3000/. The game uses plain HTML, CSS and JavaScript with n
 
 ## Deploy
 
-- **GitHub Pages** — Merge the changes into the default branch, then choose **Settings → Pages → Source → GitHub Actions**. Run **Deploy Exam Quest to GitHub Pages** manually from the Actions tab.
+- **GitHub Pages** — Merge the changes into the default branch, then choose **Settings → Pages → Source → GitHub Actions**. Updates merged or pushed to `main` deploy automatically. The workflow also offers **Run workflow** in Actions for manual recovery.
 - **Netlify** — Import the repository with no build command. `netlify.toml` sets the publish directory to `site`. For a manual deploy, upload the `site` directory.
 
 All Korean listening exercises use four choices, including items that ask learners to recognise the Korean word or sentence they heard. Playback uses the browser's Korean speech-synthesis voice at 1× or 0.75× and supports replay. Install or enable a Korean voice in the device language settings if playback is unavailable. The game offers an unscored skip in that case. Korean transcripts, Traditional Chinese translations, vocabulary, and grammar notes appear after answering in practice or after submitting a mock exam.
 
-Only `site/` is deployed. Update the source bank in `data/questions.json`, then copy it to `site/data/questions.json` when changing questions. Keep existing question IDs stable so saved progress continues to match them.
+For GitHub Pages, edit the official bank in `data/questions.json` and merge or push it to `main`. The workflow validates existing question IDs, copies the official bank into the site artifact, and checks that the public bank matches the source after publishing. There is no separate Pages copy to update manually. For local or Netlify deploys that serve `site/` directly, refresh the copy with `python3 scripts/stage_pages_bank.py data/questions.json site/data/questions.json`.
+
+Keep existing IDs, subjects, and level assignments stable so saved progress still matches. A chapter opens as soon as its configured level appears in the published bank. Reload the game online to fetch a published update. The most recently fetched bank is available offline.
 
 ## Science Island
 
-The 12 chapter numbers listed in [SCIENCE_CODEX_UPDATE.md](SCIENCE_CODEX_UPDATE.md) are stable. Adding a question with `subject: "science"` and one of those level numbers enables that chapter when the updated bank is deployed. For now, only 7.1–7.4 are open, and Science Boss and mock exams remain unavailable. The existing four-subject treasure criteria still apply.
+The 13 chapter numbers listed in [SCIENCE_CODEX_UPDATE.md](SCIENCE_CODEX_UPDATE.md) are stable. Adding a question with `subject: "science"` and one of those level numbers enables that chapter when the updated bank is deployed. For now, 7.1–7.4 and 8.6 are open, and Science Boss and mock exams remain unavailable. The existing four-subject treasure criteria still apply.
 
 Science progress is saved on the current browser, including when the player has a cloud save for the other four subjects. This release requires no Supabase schema change.
 
@@ -59,7 +61,7 @@ Local play works with the empty, checked-in `site/cloud-config.json`. Players ca
    If both earlier migrations are already applied, run only the third. Queued answers retry automatically or when players choose **立即同步**.
 3. In the project's **Connect** dialog, copy the **Project URL** and the **Publishable key** (starts with `sb_publishable_`). These two values are designed to be public. Keep the database password, `sb_secret_` key, and legacy `service_role` key out of the site and repository.
 4. In GitHub, open **Settings → Secrets and variables → Actions → Variables → New repository variable**. Add `SUPABASE_URL` for the Project URL and `SUPABASE_PUBLISHABLE_KEY` for the publishable key.
-5. After merging, open **Actions → Deploy Exam Quest to GitHub Pages → Run workflow** and select `main`. The workflow generates the public configuration for that deployment. For local development or a manual Netlify deploy, supply the same public values as `{"url":"https://YOUR_PROJECT.supabase.co","key":"sb_publishable_..."}` in `site/cloud-config.json` before serving or uploading `site/`.
+5. The next push to `main` applies the variables at deployment. To apply changes to variables immediately, use **Actions → Deploy Exam Quest to GitHub Pages → Run workflow** on `main`. The workflow generates the public configuration for that deployment. For local development or a manual Netlify deploy, supply the same public values as `{"url":"https://YOUR_PROJECT.supabase.co","key":"sb_publishable_..."}` in `site/cloud-config.json` before serving or uploading `site/`.
 
 To verify the setup, open **雲端存檔 → 開啟雲端存檔** in one browser, save the private code, then open an independent browser profile and choose **載入存檔** using that code. Existing local progress is included when creating a save. Loading a save onto a browser with unrelated progress requires confirmation and replaces the active local profile.
 

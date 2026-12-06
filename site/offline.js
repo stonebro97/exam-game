@@ -2,7 +2,7 @@ import { artworkFiles } from './artwork.js';
 
 const scope = self.registration.scope;
 const cachePrefix = `exam-quest:${scope}:`;
-const cacheName = cachePrefix + 'science-v1';
+const cacheName = cachePrefix + 'automatic-bank-v1';
 const resources = new Set([
   './', './index.html', './style.css', './game.js', './cloud-save.js', './cloud-config.json',
   './data/questions.json', './question-types.js',

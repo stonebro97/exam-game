@@ -1,25 +1,46 @@
 name: Deploy Exam Quest to GitHub Pages
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      artifact_name: ${{ steps.bank.outputs.artifact_name }}
+      bank_sha: ${{ steps.bank.outputs.bank_sha }}
+      commit: ${{ steps.bank.outputs.commit }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Stage the official question bank
+        id: bank
+        env:
+          PREVIOUS_SHA: ${{ github.event.before }}
+        run: |
+          previous=()
+          if [[ -n "$PREVIOUS_SHA" && "$PREVIOUS_SHA" != 0000000000000000000000000000000000000000 ]]; then
+            git show "$PREVIOUS_SHA:data/questions.json" > "$RUNNER_TEMP/previous-questions.json"
+            previous=(--previous "$RUNNER_TEMP/previous-questions.json")
+          fi
+          bank_sha=$(python3 scripts/stage_pages_bank.py data/questions.json site/data/questions.json "${previous[@]}")
+          {
+            echo "bank_sha=$bank_sha"
+            echo "commit=$(git rev-parse HEAD)"
+            echo "artifact_name=github-pages-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          } >> "$GITHUB_OUTPUT"
       - name: Configure optional cloud saves
         env:
           SUPABASE_URL: ${{ vars.SUPABASE_URL }}
@@ -37,9 +58,44 @@ jobs:
                   raise SystemExit("Set a Supabase HTTPS Project URL and an sb_publishable_ key.")
               Path("site/cloud-config.json").write_text(json.dumps({"url": url, "key": key}) + "\n")
           PYCODE
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
+          name: ${{ steps.bank.outputs.artifact_name }}
           path: site
-      - uses: actions/deploy-pages@v4
+          retention-days: 7
+          include-hidden-files: true
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5
         id: deployment
+        with:
+          artifact_name: ${{ needs.build.outputs.artifact_name }}
+      - name: Verify the published question bank
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          EXPECTED_SHA: ${{ needs.build.outputs.bank_sha }}
+          SOURCE_COMMIT: ${{ needs.build.outputs.commit }}
+        run: |
+          for attempt in {1..18}; do
+            if curl --fail --silent --show-error --max-time 10 \
+              "${PAGE_URL%/}/data/questions.json?revision=$SOURCE_COMMIT&check=$attempt" \
+              -o "$RUNNER_TEMP/published-questions.json"; then
+              actual_sha=$(sha256sum "$RUNNER_TEMP/published-questions.json" | cut -d' ' -f1)
+              if [[ "$actual_sha" == "$EXPECTED_SHA" ]]; then
+                echo "Verified live question bank from main commit $SOURCE_COMMIT (SHA-256 $actual_sha)."
+                exit 0
+              fi
+            fi
+            sleep 5
+          done
+          echo "::error::The live question bank did not match the official bank from $SOURCE_COMMIT."
+          exit 1

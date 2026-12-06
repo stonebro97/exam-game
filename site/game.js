@@ -41,7 +41,7 @@ const worlds = {
     levels: [
       '7.1 空氣', '7.2 光合作用', '7.3 呼吸作用', '7.4 植物的氣體交換',
       '7.5 動物的氣體交換', '7.6 大自然中氧和二氧化碳的平衡', '7.7 空氣質素',
-      '8.1 簡單電路', '8.2 電流', '8.3 電壓', '8.4 電阻', '8.5 電路（串聯與並聯）',
+      '8.1 簡單電路', '8.2 電流', '8.3 電壓', '8.4 電阻', '8.5 電路（串聯與並聯）', '8.6 家居用電',
     ],
   },
   korean: {
@@ -691,7 +691,7 @@ function route(focus = true) {
 }
 
 try {
-  const response = await fetch('./data/questions.json');
+  const response = await fetch('./data/questions.json', { cache: 'no-cache' });
   if (!response.ok) throw new Error(`Question bank HTTP ${response.status}`);
   const bank = await response.json();
   banks = Object.fromEntries(Object.keys(worlds).map(subject => [subject, bank.filter(q => q.subject === subject)]));
