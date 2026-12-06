@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "h-000",
+    "subject": "chinese-history",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "誰統一蒙古各部？",
+    "options": [
+      "鐵木真",
+      "忽必烈",
+      "拔都",
+      "王禎"
+    ],
+    "answer": "鐵木真",
+    "explanation": "鐵木真於1206年建立蒙古政權。"
+  },
+  {
+    "id": "h-001",
+    "subject": "chinese-history",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "蒙古原居於哪裏？",
+    "options": [
+      "中國北方草原",
+      "中國南方沿海",
+      "西南高原",
+      "長江中游"
+    ],
+    "answer": "中國北方草原",
+    "explanation": "蒙古是北方草原游牧民族。"
+  },
+  {
+    "id": "h-002",
+    "subject": "chinese-history",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "蒙古政權建立於哪一年？",
+    "options": [
+      "1206",
+      "1227",
+      "1271",
+      "1279"
+    ],
+    "answer": "1206",
+    "explanation": "1206年建立蒙古政權。"
+  },
+  {
+    "id": "h-003",
+    "subject": "chinese-history",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "鐵木真被尊稱為甚麼？",
+    "options": [
+      "成吉思汗",
+      "元世祖",
+      "元仁宗",
+      "天子"
+    ],
+    "answer": "成吉思汗",
+    "explanation": "成吉思汗是鐵木真的尊號。"
+  },
+  {
+    "id": "h-004",
+    "subject": "chinese-history",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "蒙古先後發動多少次西征？",
+    "options": [
+      "三次",
+      "兩次",
+      "四次",
+      "五次"
+    ],
+    "answer": "三次",
+    "explanation": "1219至1260年間先後三次西征。"
+  },
+  {
+    "id": "h-005",
+    "subject": "chinese-history",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "哪個不是四大汗國？",
+    "options": [
+      "西夏汗國",
+      "欽察汗國",
+      "察合台汗國",
+      "伊兒汗國"
+    ],
+    "answer": "西夏汗國",
+    "explanation": "四大汗國另包括窩闊台汗國。"
+  },
+  {
+    "id": "h-006",
+    "subject": "chinese-history",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "1227年蒙古降服哪個政權？",
+    "options": [
+      "西夏",
+      "南宋",
+      "金",
+      "北宋"
+    ],
+    "answer": "西夏",
+    "explanation": "1227年降服西夏。"
+  },
+  {
+    "id": "h-007",
+    "subject": "chinese-history",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "蒙古聯合誰滅金？",
+    "options": [
+      "南宋",
+      "北宋",
+      "遼",
+      "西夏"
+    ],
+    "answer": "南宋",
+    "explanation": "1234年聯合南宋滅金。"
+  },
+  {
+    "id": "h-008",
+    "subject": "chinese-history",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "誰建立元朝？",
+    "options": [
+      "忽必烈",
+      "鐵木真",
+      "拔都",
+      "旭烈兀"
+    ],
+    "answer": "忽必烈",
+    "explanation": "忽必烈是元世祖。"
+  },
+  {
+    "id": "h-009",
+    "subject": "chinese-history",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "哪一年改國號為大元？",
+    "options": [
+      "1271",
+      "1206",
+      "1234",
+      "1279"
+    ],
+    "answer": "1271",
+    "explanation": "1271年改國號。"
+  },
+  {
+    "id": "h-010",
+    "subject": "chinese-history",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "南宋在哪一年滅亡？",
+    "options": [
+      "1279",
+      "1271",
+      "1234",
+      "1206"
+    ],
+    "answer": "1279",
+    "explanation": "1279年崖山之戰後南宋滅亡。"
+  },
+  {
+    "id": "h-011",
+    "subject": "chinese-history",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "哪件事最早發生？",
+    "options": [
+      "蒙古政權建立",
+      "元朝建立",
+      "滅金",
+      "南宋滅亡"
+    ],
+    "answer": "蒙古政權建立",
+    "explanation": "1206、1234、1271、1279是正確次序。"
+  },
+  {
+    "id": "h-012",
+    "subject": "chinese-history",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "哪個機構掌管軍事？",
+    "options": [
+      "樞密院",
+      "宣政院",
+      "御史台",
+      "六部"
+    ],
+    "answer": "樞密院",
+    "explanation": "樞密院掌軍事。"
+  },
+  {
+    "id": "h-013",
+    "subject": "chinese-history",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "御史台負責甚麼？",
+    "options": [
+      "監察",
+      "軍事",
+      "宗教",
+      "貿易"
+    ],
+    "answer": "監察",
+    "explanation": "御史台專職監察。"
+  },
+  {
+    "id": "h-014",
+    "subject": "chinese-history",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "宣政院負責甚麼？",
+    "options": [
+      "全國宗教及西藏事務",
+      "軍事",
+      "科舉",
+      "海上貿易"
+    ],
+    "answer": "全國宗教及西藏事務",
+    "explanation": "宣政院管理宗教及西藏地區事務。"
+  },
+  {
+    "id": "h-015",
+    "subject": "chinese-history",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "元朝地方實行甚麼制度？",
+    "options": [
+      "行省制度",
+      "井田制度",
+      "均田制度",
+      "分封制度"
+    ],
+    "answer": "行省制度",
+    "explanation": "行省制度加強地方管理。"
+  },
+  {
+    "id": "h-016",
+    "subject": "chinese-history",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "在哪裏設巡檢司管理台灣？",
+    "options": [
+      "澎湖",
+      "廣州",
+      "海南",
+      "泉州"
+    ],
+    "answer": "澎湖",
+    "explanation": "元朝設澎湖巡檢司。"
+  },
+  {
+    "id": "h-017",
+    "subject": "chinese-history",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "中央行政由誰負責？",
+    "options": [
+      "中書省和六部",
+      "御史台和樞密院",
+      "宣政院",
+      "巡檢司"
+    ],
+    "answer": "中書省和六部",
+    "explanation": "中書省和六部處理行政事務。"
+  },
+  {
+    "id": "h-018",
+    "subject": "chinese-history",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "四等人制正確次序？",
+    "options": [
+      "蒙古人、色目人、漢人、南人",
+      "蒙古人、漢人、色目人、南人",
+      "漢人、南人、蒙古人、色目人",
+      "色目人、蒙古人、南人、漢人"
+    ],
+    "answer": "蒙古人、色目人、漢人、南人",
+    "explanation": "蒙古人地位最高。"
+  },
+  {
+    "id": "h-019",
+    "subject": "chinese-history",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "哪些人應考右榜？",
+    "options": [
+      "蒙古人及色目人",
+      "漢人及南人",
+      "蒙古人及漢人",
+      "色目人及南人"
+    ],
+    "answer": "蒙古人及色目人",
+    "explanation": "右榜較容易，左榜較艱深。"
+  },
+  {
+    "id": "h-020",
+    "subject": "chinese-history",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "元朝國教是甚麼？",
+    "options": [
+      "藏傳佛教",
+      "道教",
+      "伊斯蘭教",
+      "也里可溫教"
+    ],
+    "answer": "藏傳佛教",
+    "explanation": "元朝亦寬容其他宗教。"
+  },
+  {
+    "id": "h-021",
+    "subject": "chinese-history",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "哪項政策加劇漢蒙矛盾？",
+    "options": [
+      "民族差別待遇",
+      "宗教自由",
+      "提倡儒學",
+      "民族通婚"
+    ],
+    "answer": "民族差別待遇",
+    "explanation": "四等人制造成不平等待遇。"
+  },
+  {
+    "id": "h-022",
+    "subject": "chinese-history",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "哪項措施加強民族聯繫？",
+    "options": [
+      "統一行政區劃管理",
+      "禁止通婚",
+      "限制交往",
+      "取消地方機構"
+    ],
+    "answer": "統一行政區劃管理",
+    "explanation": "邊疆納入統一行政管理。"
+  },
+  {
+    "id": "h-023",
+    "subject": "chinese-history",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "元朝提倡哪種學說？",
+    "options": [
+      "儒學",
+      "墨學",
+      "法家",
+      "兵家"
+    ],
+    "answer": "儒學",
+    "explanation": "設學校傳授儒家經典。"
+  },
+  {
+    "id": "h-024",
+    "subject": "chinese-history",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "回回人主要信奉甚麼？",
+    "options": [
+      "伊斯蘭教",
+      "道教",
+      "佛教",
+      "儒學"
+    ],
+    "answer": "伊斯蘭教",
+    "explanation": "西征後大批穆斯林東遷。"
+  },
+  {
+    "id": "h-025",
+    "subject": "chinese-history",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "回回人與當地人通婚形成哪個族羣？",
+    "options": [
+      "回族",
+      "契丹族",
+      "女真族",
+      "蒙古族"
+    ],
+    "answer": "回族",
+    "explanation": "聚居及通婚逐漸形成回族。"
+  },
+  {
+    "id": "h-026",
+    "subject": "chinese-history",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "哪項措施有利民族融合？",
+    "options": [
+      "容許不同民族通婚",
+      "禁止通婚",
+      "禁止傳教",
+      "限制流動"
+    ],
+    "answer": "容許不同民族通婚",
+    "explanation": "通婚及宗教自由促進融合。"
+  },
+  {
+    "id": "h-027",
+    "subject": "chinese-history",
+    "level": 5,
+    "type": "multiple-choice",
+    "question": "戰國時期利用磁力製成甚麼？",
+    "options": [
+      "司南",
+      "火銃",
+      "羅盤",
+      "活字"
+    ],
+    "answer": "司南",
+    "explanation": "戰國時期已有司南。"
+  },
+  {
+    "id": "h-028",
+    "subject": "chinese-history",
+    "level": 5,
+    "type": "multiple-choice",
+    "question": "指南針西傳促進甚麼？",
+    "options": [
+      "航海",
+      "印刷",
+      "戲曲",
+      "畜牧"
+    ],
+    "answer": "航海",
+    "explanation": "有助開闢新航路。"
+  },
+  {
+    "id": "h-029",
+    "subject": "chinese-history",
+    "level": 5,
+    "type": "multiple-choice",
+    "question": "哪個朝代已有火藥？",
+    "options": [
+      "唐代",
+      "漢代",
+      "元代",
+      "明代"
+    ],
+    "answer": "唐代",
+    "explanation": "唐代出現火藥。"
+  },
+  {
+    "id": "h-030",
+    "subject": "chinese-history",
+    "level": 5,
+    "type": "multiple-choice",
+    "question": "誰發明活字印刷術？",
+    "options": [
+      "畢昇",
+      "王禎",
+      "蔡倫",
+      "忽必烈"
+    ],
+    "answer": "畢昇",
+    "explanation": "北宋畢昇發明活字印刷術。"
+  },
+  {
+    "id": "h-031",
+    "subject": "chinese-history",
+    "level": 5,
+    "type": "multiple-choice",
+    "question": "王禎發明甚麼？",
+    "options": [
+      "轉輪貯字盤",
+      "羅盤",
+      "司南",
+      "火銃"
+    ],
+    "answer": "轉輪貯字盤",
+    "explanation": "使排字更方便快捷。"
+  },
+  {
+    "id": "h-032",
+    "subject": "chinese-history",
+    "level": 5,
+    "type": "multiple-choice",
+    "question": "印刷術西傳的影響？",
+    "options": [
+      "普及知識和推動教育",
+      "提高書價",
+      "減少書籍流通",
+      "阻礙交流"
+    ],
+    "answer": "普及知識和推動教育",
+    "explanation": "降低書籍成本，推動教育。"
+  },
+  {
+    "id": "h-033",
+    "subject": "chinese-history",
+    "level": 6,
+    "type": "multiple-choice",
+    "question": "角觝與甚麼運動相似？",
+    "options": [
+      "摔跤",
+      "游泳",
+      "足球",
+      "跑步"
+    ],
+    "answer": "摔跤",
+    "explanation": "角觝與摔跤相似。"
+  },
+  {
+    "id": "h-034",
+    "subject": "chinese-history",
+    "level": 6,
+    "type": "multiple-choice",
+    "question": "貴由赤放走與甚麼運動相似？",
+    "options": [
+      "馬拉松",
+      "高爾夫球",
+      "籃球",
+      "游泳"
+    ],
+    "answer": "馬拉松",
+    "explanation": "是一項長跑比賽。"
+  },
+  {
+    "id": "h-035",
+    "subject": "chinese-history",
+    "level": 6,
+    "type": "multiple-choice",
+    "question": "捶丸與甚麼運動相似？",
+    "options": [
+      "高爾夫球",
+      "足球",
+      "籃球",
+      "羽毛球"
+    ],
+    "answer": "高爾夫球",
+    "explanation": "以球杖擊球入洞。"
+  },
+  {
+    "id": "h-036",
+    "subject": "chinese-history",
+    "level": 6,
+    "type": "multiple-choice",
+    "question": "誰不是元曲四大家？",
+    "options": [
+      "畢昇",
+      "關漢卿",
+      "白樸",
+      "馬致遠"
+    ],
+    "answer": "畢昇",
+    "explanation": "另有鄭光祖。"
+  },
+  {
+    "id": "h-037",
+    "subject": "chinese-history",
+    "level": 6,
+    "type": "multiple-choice",
+    "question": "哪部是元代戲曲名作？",
+    "options": [
+      "竇娥冤",
+      "史記",
+      "論語",
+      "資治通鑑"
+    ],
+    "answer": "竇娥冤",
+    "explanation": "《竇娥冤》是元代戲曲名作。"
+  },
+  {
+    "id": "h-038",
+    "subject": "chinese-history",
+    "level": 6,
+    "type": "multiple-choice",
+    "question": "《趙氏孤兒》作者是誰？",
+    "options": [
+      "紀君祥",
+      "王禎",
+      "白樸",
+      "馬致遠"
+    ],
+    "answer": "紀君祥",
+    "explanation": "紀君祥的作品後來被譯成法文。"
+  },
+  {
+    "id": "e-039",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "My brother usually ___ to school by bus.",
+    "options": [
+      "goes",
+      "go",
+      "is going",
+      "went"
+    ],
+    "answer": "goes",
+    "explanation": "Present simple for habits."
+  },
+  {
+    "id": "e-040",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "Listen! Someone ___ at the door.",
+    "options": [
+      "is knocking",
+      "knocks",
+      "knocked",
+      "will knock"
+    ],
+    "answer": "is knocking",
+    "explanation": "Present continuous for an action happening now."
+  },
+  {
+    "id": "e-041",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "I ___ dinner when the phone rang.",
+    "options": [
+      "was cooking",
+      "cook",
+      "have cooked",
+      "will cook"
+    ],
+    "answer": "was cooking",
+    "explanation": "Past continuous for an ongoing past action."
+  },
+  {
+    "id": "e-042",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "Look at the dark clouds! It ___.",
+    "options": [
+      "is going to rain",
+      "rained",
+      "has rained",
+      "was raining"
+    ],
+    "answer": "is going to rain",
+    "explanation": "Be going to: prediction based on evidence."
+  },
+  {
+    "id": "e-043",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "The timetable says the train ___ at 9 tomorrow.",
+    "options": [
+      "leaves",
+      "left",
+      "has left",
+      "was leaving"
+    ],
+    "answer": "leaves",
+    "explanation": "Present simple for fixed timetables."
+  },
+  {
+    "id": "e-044",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "I promise I ___ you after school.",
+    "options": [
+      "will help",
+      "helped",
+      "have helped",
+      "was helping"
+    ],
+    "answer": "will help",
+    "explanation": "Will for promises."
+  },
+  {
+    "id": "e-045",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "We ___ our cousins tonight. Everything is arranged.",
+    "options": [
+      "are visiting",
+      "visited",
+      "had visited",
+      "visit yesterday"
+    ],
+    "answer": "are visiting",
+    "explanation": "Present continuous for future arrangements."
+  },
+  {
+    "id": "e-046",
+    "subject": "english",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "I have known Jason ___ five years.",
+    "options": [
+      "for",
+      "since",
+      "yet",
+      "ago"
+    ],
+    "answer": "for",
+    "explanation": "For introduces a period of time."
+  },
+  {
+    "id": "e-047",
+    "subject": "english",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "She has lived here ___ 2020.",
+    "options": [
+      "since",
+      "for",
+      "during",
+      "yet"
+    ],
+    "answer": "since",
+    "explanation": "Since introduces a starting point."
+  },
+  {
+    "id": "e-048",
+    "subject": "english",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "Have you finished your homework ___?",
+    "options": [
+      "yet",
+      "since",
+      "for",
+      "ago"
+    ],
+    "answer": "yet",
+    "explanation": "Yet is used in present perfect questions and negatives."
+  },
+  {
+    "id": "e-049",
+    "subject": "english",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "By the time we arrived, the film ___.",
+    "options": [
+      "had begun",
+      "begins",
+      "has begun",
+      "will begin"
+    ],
+    "answer": "had begun",
+    "explanation": "Past perfect for the earlier past action."
+  },
+  {
+    "id": "e-050",
+    "subject": "english",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "I ___ my grandparents last Sunday.",
+    "options": [
+      "visited",
+      "have visited",
+      "visit",
+      "had visit"
+    ],
+    "answer": "visited",
+    "explanation": "Past simple for a finished past time."
+  },
+  {
+    "id": "e-051",
+    "subject": "english",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "Amy cannot find her keys. She ___ them.",
+    "options": [
+      "has lost",
+      "will lose",
+      "had lose",
+      "lose"
+    ],
+    "answer": "has lost",
+    "explanation": "Present perfect for a present result."
+  },
+  {
+    "id": "e-052",
+    "subject": "english",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "He was hungry because he ___ breakfast before leaving.",
+    "options": [
+      "had not eaten",
+      "has not eaten",
+      "does not eat",
+      "will not eat"
+    ],
+    "answer": "had not eaten",
+    "explanation": "Past perfect for an earlier past action."
+  },
+  {
+    "id": "e-053",
+    "subject": "english",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "If you heat ice above its melting point, it ___.",
+    "options": [
+      "melts",
+      "melted",
+      "would melt",
+      "had melted"
+    ],
+    "answer": "melts",
+    "explanation": "Type 0: present simple in both clauses."
+  },
+  {
+    "id": "e-054",
+    "subject": "english",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "If it rains tomorrow, we ___ at home.",
+    "options": [
+      "will stay",
+      "stayed",
+      "would stayed",
+      "had stayed"
+    ],
+    "answer": "will stay",
+    "explanation": "Type 1: present simple + will."
+  },
+  {
+    "id": "e-055",
+    "subject": "english",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "If I ___ you, I would apologise.",
+    "options": [
+      "were",
+      "will be",
+      "have been",
+      "am"
+    ],
+    "answer": "were",
+    "explanation": "Type 2 advice: If I were you."
+  },
+  {
+    "id": "e-056",
+    "subject": "english",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "Unless you hurry, you ___ the bus.",
+    "options": [
+      "will miss",
+      "missed",
+      "would missed",
+      "had missed"
+    ],
+    "answer": "will miss",
+    "explanation": "Unless means if not."
+  },
+  {
+    "id": "e-057",
+    "subject": "english",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "If I had more time, I ___ the guitar.",
+    "options": [
+      "would learn",
+      "will learn",
+      "learned",
+      "have learned"
+    ],
+    "answer": "would learn",
+    "explanation": "Type 2: imaginary situation."
+  },
+  {
+    "id": "e-058",
+    "subject": "english",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "If you finish your work, you ___ go out.",
+    "options": [
+      "may",
+      "had",
+      "were",
+      "would have"
+    ],
+    "answer": "may",
+    "explanation": "May expresses permission."
+  },
+  {
+    "id": "e-059",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "We stayed indoors ___ the heavy rain.",
+    "options": [
+      "because of",
+      "because",
+      "although",
+      "so that"
+    ],
+    "answer": "because of",
+    "explanation": "Because of + noun phrase."
+  },
+  {
+    "id": "e-060",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "___ he was tired, he finished his homework.",
+    "options": [
+      "Although",
+      "Despite",
+      "Because of",
+      "Therefore"
+    ],
+    "answer": "Although",
+    "explanation": "Although + clause."
+  },
+  {
+    "id": "e-061",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "___ the bad weather, we enjoyed the trip.",
+    "options": [
+      "Despite",
+      "Although",
+      "Because",
+      "So that"
+    ],
+    "answer": "Despite",
+    "explanation": "Despite + noun phrase."
+  },
+  {
+    "id": "e-062",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "The bag was ___ heavy that I could not lift it.",
+    "options": [
+      "so",
+      "such",
+      "so much",
+      "such a"
+    ],
+    "answer": "so",
+    "explanation": "So + adjective + that."
+  },
+  {
+    "id": "e-063",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "It was ___ interesting book that I read it twice.",
+    "options": [
+      "such an",
+      "so an",
+      "such",
+      "so"
+    ],
+    "answer": "such an",
+    "explanation": "Such + an + adjective + noun."
+  },
+  {
+    "id": "e-064",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "There were ___ people that we could not find a seat.",
+    "options": [
+      "so many",
+      "so much",
+      "such much",
+      "such a"
+    ],
+    "answer": "so many",
+    "explanation": "So many + plural countable noun."
+  },
+  {
+    "id": "e-065",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "She spoke slowly ___ everyone could understand her.",
+    "options": [
+      "so that",
+      "although",
+      "despite",
+      "such that"
+    ],
+    "answer": "so that",
+    "explanation": "So that introduces purpose."
+  },
+  {
+    "id": "e-066",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "He enjoys activities ___ hiking and cycling.",
+    "options": [
+      "such as",
+      "therefore",
+      "however",
+      "although"
+    ],
+    "answer": "such as",
+    "explanation": "Such as introduces examples."
+  },
+  {
+    "id": "e-067",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "The road was flooded. ___, the bus service stopped.",
+    "options": [
+      "Consequently",
+      "Similarly",
+      "For instance",
+      "Moreover"
+    ],
+    "answer": "Consequently",
+    "explanation": "Consequently introduces a result."
+  },
+  {
+    "id": "e-068",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "She had ___ homework that she could not go out.",
+    "options": [
+      "so much",
+      "so many",
+      "such a",
+      "so"
+    ],
+    "answer": "so much",
+    "explanation": "Homework is uncountable."
+  },
+  {
+    "id": "e-069",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "___ English, he also studies French.",
+    "options": [
+      "In addition to",
+      "In addition",
+      "However",
+      "Therefore"
+    ],
+    "answer": "In addition to",
+    "explanation": "In addition to + noun phrase."
+  }
+]
