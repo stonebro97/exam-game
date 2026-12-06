@@ -12324,5 +12324,1097 @@
     "difficulty": "理解",
     "source": "V4 p8",
     "knowledgeId": "ces-audit-科技安全"
+  },
+  {
+    "id": "science-air-n",
+    "subject": "science",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "空氣中含量最多的是哪種氣體？",
+    "answer": "氮",
+    "options": [
+      "氮",
+      "氧",
+      "二氧化碳",
+      "水汽"
+    ],
+    "explanation": "氮約佔78%，氧約佔21%，二氧化碳約佔0.04%，水汽含量不定。",
+    "topic": "7.1",
+    "difficulty": "理解",
+    "knowledgeId": "science-air-n",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 2–13",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "2–13",
+      "section": "7.1"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "氮約78%；氧約21%。"
+    ],
+    "commonMistakes": [
+      "氮約78%；氧約21%。"
+    ],
+    "stepByStepExplanation": [
+      "氮約佔78%，氧約佔21%，二氧化碳約佔0.04%，水汽含量不定。",
+      "因此正確答案是「氮」。"
+    ],
+    "optionExplanations": {
+      "氮": "正確。氮約佔78%，氧約佔21%，二氧化碳約佔0.04%，水汽含量不定。",
+      "氧": "錯誤。氮約佔78%，氧約佔21%，二氧化碳約佔0.04%，水汽含量不定。",
+      "二氧化碳": "錯誤。氮約佔78%，氧約佔21%，二氧化碳約佔0.04%，水汽含量不定。",
+      "水汽": "錯誤。氮約佔78%，氧約佔21%，二氧化碳約佔0.04%，水汽含量不定。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-air-o",
+    "subject": "science",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "空氣中氧約佔多少？",
+    "answer": "21%",
+    "options": [
+      "21%",
+      "78%",
+      "0.04%",
+      "0.9%"
+    ],
+    "explanation": "氧約21%；78%是氮，0.04%是二氧化碳，0.9%是貴氣體。",
+    "topic": "7.1",
+    "difficulty": "理解",
+    "knowledgeId": "science-air-o",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 2–13",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "2–13",
+      "section": "7.1"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "不要把氮和氧的比例倒轉。"
+    ],
+    "commonMistakes": [
+      "不要把氮和氧的比例倒轉。"
+    ],
+    "stepByStepExplanation": [
+      "氧約21%；78%是氮，0.04%是二氧化碳，0.9%是貴氣體。",
+      "因此正確答案是「21%」。"
+    ],
+    "optionExplanations": {
+      "21%": "正確。氧約21%；78%是氮，0.04%是二氧化碳，0.9%是貴氣體。",
+      "78%": "錯誤。氧約21%；78%是氮，0.04%是二氧化碳，0.9%是貴氣體。",
+      "0.04%": "錯誤。氧約21%；78%是氮，0.04%是二氧化碳，0.9%是貴氣體。",
+      "0.9%": "錯誤。氧約21%；78%是氮，0.04%是二氧化碳，0.9%是貴氣體。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-air-mix",
+    "subject": "science",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "空氣屬於哪類物質？",
+    "answer": "混合物",
+    "options": [
+      "混合物",
+      "單一元素",
+      "純氧",
+      "單一化合物"
+    ],
+    "explanation": "空氣含多種氣體，並非單一物質，這些成分沒有以化學方式結合。",
+    "topic": "7.1",
+    "difficulty": "理解",
+    "knowledgeId": "science-air-mix",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 2–13",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "2–13",
+      "section": "7.1"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "混合物含多種物質。"
+    ],
+    "commonMistakes": [
+      "混合物含多種物質。"
+    ],
+    "stepByStepExplanation": [
+      "空氣含多種氣體，並非單一物質，這些成分沒有以化學方式結合。",
+      "因此正確答案是「混合物」。"
+    ],
+    "optionExplanations": {
+      "混合物": "正確。空氣含多種氣體，並非單一物質，這些成分沒有以化學方式結合。",
+      "單一元素": "錯誤。空氣含多種氣體，並非單一物質，這些成分沒有以化學方式結合。",
+      "純氧": "錯誤。空氣含多種氣體，並非單一物質，這些成分沒有以化學方式結合。",
+      "單一化合物": "錯誤。空氣含多種氣體，並非單一物質，這些成分沒有以化學方式結合。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-gas-o",
+    "subject": "science",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "哪個現象可以檢測氧？",
+    "answer": "有餘燼的木棒重燃",
+    "options": [
+      "有餘燼的木棒重燃",
+      "石灰水變乳白",
+      "氯化鈷試紙變粉紅",
+      "碳酸氫鹽指示劑變黃"
+    ],
+    "explanation": "氧能助燃；石灰水和碳酸氫鹽指示劑可檢測二氧化碳，氯化鈷試紙檢測水。",
+    "topic": "7.1",
+    "difficulty": "理解",
+    "knowledgeId": "science-gas-o",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 2–13",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "2–13",
+      "section": "7.1"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "氧助燃，不等於氧是燃料。"
+    ],
+    "commonMistakes": [
+      "氧助燃，不等於氧是燃料。"
+    ],
+    "stepByStepExplanation": [
+      "氧能助燃；石灰水和碳酸氫鹽指示劑可檢測二氧化碳，氯化鈷試紙檢測水。",
+      "因此正確答案是「有餘燼的木棒重燃」。"
+    ],
+    "optionExplanations": {
+      "有餘燼的木棒重燃": "正確。氧能助燃；石灰水和碳酸氫鹽指示劑可檢測二氧化碳，氯化鈷試紙檢測水。",
+      "石灰水變乳白": "錯誤。氧能助燃；石灰水和碳酸氫鹽指示劑可檢測二氧化碳，氯化鈷試紙檢測水。",
+      "氯化鈷試紙變粉紅": "錯誤。氧能助燃；石灰水和碳酸氫鹽指示劑可檢測二氧化碳，氯化鈷試紙檢測水。",
+      "碳酸氫鹽指示劑變黃": "錯誤。氧能助燃；石灰水和碳酸氫鹽指示劑可檢測二氧化碳，氯化鈷試紙檢測水。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-gas-c",
+    "subject": "science",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "哪個現象表示有二氧化碳？",
+    "answer": "澄清石灰水變乳白",
+    "options": [
+      "澄清石灰水變乳白",
+      "有餘燼木棒重燃",
+      "乾燥氯化鈷試紙變粉紅",
+      "石灰水保持澄清"
+    ],
+    "explanation": "二氧化碳使石灰水變乳白；木棒重燃檢測氧，氯化鈷試紙檢測水，保持澄清並非陽性結果。",
+    "topic": "7.1",
+    "difficulty": "理解",
+    "knowledgeId": "science-gas-c",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 2–13",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "2–13",
+      "section": "7.1"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "二氧化碳：石灰水變乳白。"
+    ],
+    "commonMistakes": [
+      "二氧化碳：石灰水變乳白。"
+    ],
+    "stepByStepExplanation": [
+      "二氧化碳使石灰水變乳白；木棒重燃檢測氧，氯化鈷試紙檢測水，保持澄清並非陽性結果。",
+      "因此正確答案是「澄清石灰水變乳白」。"
+    ],
+    "optionExplanations": {
+      "澄清石灰水變乳白": "正確。二氧化碳使石灰水變乳白；木棒重燃檢測氧，氯化鈷試紙檢測水，保持澄清並非陽性結果。",
+      "有餘燼木棒重燃": "錯誤。二氧化碳使石灰水變乳白；木棒重燃檢測氧，氯化鈷試紙檢測水，保持澄清並非陽性結果。",
+      "乾燥氯化鈷試紙變粉紅": "錯誤。二氧化碳使石灰水變乳白；木棒重燃檢測氧，氯化鈷試紙檢測水，保持澄清並非陽性結果。",
+      "石灰水保持澄清": "錯誤。二氧化碳使石灰水變乳白；木棒重燃檢測氧，氯化鈷試紙檢測水，保持澄清並非陽性結果。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-gas-water",
+    "subject": "science",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "乾燥氯化鈷試紙遇水會怎樣？",
+    "answer": "藍色變粉紅色",
+    "options": [
+      "藍色變粉紅色",
+      "粉紅色變藍色",
+      "紅色變黃色",
+      "無色變乳白"
+    ],
+    "explanation": "乾燥氯化鈷試紙呈藍色，遇水變粉紅；其餘不是這項測試的顏色變化。",
+    "topic": "7.1",
+    "difficulty": "理解",
+    "knowledgeId": "science-gas-water",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 2–13",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "2–13",
+      "section": "7.1"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "乾藍濕粉紅。"
+    ],
+    "commonMistakes": [
+      "乾藍濕粉紅。"
+    ],
+    "stepByStepExplanation": [
+      "乾燥氯化鈷試紙呈藍色，遇水變粉紅；其餘不是這項測試的顏色變化。",
+      "因此正確答案是「藍色變粉紅色」。"
+    ],
+    "optionExplanations": {
+      "藍色變粉紅色": "正確。乾燥氯化鈷試紙呈藍色，遇水變粉紅；其餘不是這項測試的顏色變化。",
+      "粉紅色變藍色": "錯誤。乾燥氯化鈷試紙呈藍色，遇水變粉紅；其餘不是這項測試的顏色變化。",
+      "紅色變黃色": "錯誤。乾燥氯化鈷試紙呈藍色，遇水變粉紅；其餘不是這項測試的顏色變化。",
+      "無色變乳白": "錯誤。乾燥氯化鈷試紙呈藍色，遇水變粉紅；其餘不是這項測試的顏色變化。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-gas-n-use",
+    "subject": "science",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "食品包裝充入氮的主要原因是甚麼？",
+    "answer": "氮不活躍，可減少食物與氧接觸",
+    "options": [
+      "氮不活躍，可減少食物與氧接觸",
+      "氮能助燃",
+      "氮可使石灰水變乳白",
+      "氮是食物中的水分"
+    ],
+    "explanation": "氮不活躍，能減少食物與氧接觸；助燃是氧的性質，石灰水變乳白與二氧化碳有關，氮不是水。",
+    "topic": "7.1",
+    "difficulty": "理解",
+    "knowledgeId": "science-gas-n-use",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 2–13",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "2–13",
+      "section": "7.1"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "氮不活躍。"
+    ],
+    "commonMistakes": [
+      "氮不活躍。"
+    ],
+    "stepByStepExplanation": [
+      "氮不活躍，能減少食物與氧接觸；助燃是氧的性質，石灰水變乳白與二氧化碳有關，氮不是水。",
+      "因此正確答案是「氮不活躍，可減少食物與氧接觸」。"
+    ],
+    "optionExplanations": {
+      "氮不活躍，可減少食物與氧接觸": "正確。氮不活躍，能減少食物與氧接觸；助燃是氧的性質，石灰水變乳白與二氧化碳有關，氮不是水。",
+      "氮能助燃": "錯誤。氮不活躍，能減少食物與氧接觸；助燃是氧的性質，石灰水變乳白與二氧化碳有關，氮不是水。",
+      "氮可使石灰水變乳白": "錯誤。氮不活躍，能減少食物與氧接觸；助燃是氧的性質，石灰水變乳白與二氧化碳有關，氮不是水。",
+      "氮是食物中的水分": "錯誤。氮不活躍，能減少食物與氧接觸；助燃是氧的性質，石灰水變乳白與二氧化碳有關，氮不是水。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-gas-co2-use",
+    "subject": "science",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "二氧化碳可用於滅火，與哪項性質有關？",
+    "answer": "不助燃且密度比空氣高",
+    "options": [
+      "不助燃且密度比空氣高",
+      "能助燃",
+      "能提供燃料",
+      "能令木棒重燃"
+    ],
+    "explanation": "二氧化碳不助燃且密度較空氣高，可隔絕燃燒物與空氣；其餘描述不能解釋滅火。",
+    "topic": "7.1",
+    "difficulty": "理解",
+    "knowledgeId": "science-gas-co2-use",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 2–13",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "2–13",
+      "section": "7.1"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "不助燃與不可燃是不同概念。"
+    ],
+    "commonMistakes": [
+      "不助燃與不可燃是不同概念。"
+    ],
+    "stepByStepExplanation": [
+      "二氧化碳不助燃且密度較空氣高，可隔絕燃燒物與空氣；其餘描述不能解釋滅火。",
+      "因此正確答案是「不助燃且密度比空氣高」。"
+    ],
+    "optionExplanations": {
+      "不助燃且密度比空氣高": "正確。二氧化碳不助燃且密度較空氣高，可隔絕燃燒物與空氣；其餘描述不能解釋滅火。",
+      "能助燃": "錯誤。二氧化碳不助燃且密度較空氣高，可隔絕燃燒物與空氣；其餘描述不能解釋滅火。",
+      "能提供燃料": "錯誤。二氧化碳不助燃且密度較空氣高，可隔絕燃燒物與空氣；其餘描述不能解釋滅火。",
+      "能令木棒重燃": "錯誤。二氧化碳不助燃且密度較空氣高，可隔絕燃燒物與空氣；其餘描述不能解釋滅火。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-photo-site",
+    "subject": "science",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "植物葉片內哪種色素吸收光能？",
+    "answer": "葉綠素",
+    "options": [
+      "葉綠素",
+      "澱粉",
+      "葡萄糖",
+      "二氧化碳"
+    ],
+    "explanation": "葉綠素吸收光能；澱粉是儲存物質，葡萄糖是生成物，二氧化碳是反應物。",
+    "topic": "7.2",
+    "difficulty": "理解",
+    "knowledgeId": "science-photo-site",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 15–35",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "15–35",
+      "section": "7.2"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "葉綠體是構造，葉綠素是色素。"
+    ],
+    "commonMistakes": [
+      "葉綠體是構造，葉綠素是色素。"
+    ],
+    "stepByStepExplanation": [
+      "葉綠素吸收光能；澱粉是儲存物質，葡萄糖是生成物，二氧化碳是反應物。",
+      "因此正確答案是「葉綠素」。"
+    ],
+    "optionExplanations": {
+      "葉綠素": "正確。葉綠素吸收光能；澱粉是儲存物質，葡萄糖是生成物，二氧化碳是反應物。",
+      "澱粉": "錯誤。葉綠素吸收光能；澱粉是儲存物質，葡萄糖是生成物，二氧化碳是反應物。",
+      "葡萄糖": "錯誤。葉綠素吸收光能；澱粉是儲存物質，葡萄糖是生成物，二氧化碳是反應物。",
+      "二氧化碳": "錯誤。葉綠素吸收光能；澱粉是儲存物質，葡萄糖是生成物，二氧化碳是反應物。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-photo-react",
+    "subject": "science",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "光合作用的反應物是哪一組？",
+    "answer": "二氧化碳和水",
+    "options": [
+      "二氧化碳和水",
+      "葡萄糖和氧",
+      "氧和水",
+      "澱粉和氧"
+    ],
+    "explanation": "植物利用光能將二氧化碳和水轉化成葡萄糖和氧；其他組合不是兩種反應物。",
+    "topic": "7.2",
+    "difficulty": "理解",
+    "knowledgeId": "science-photo-react",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 15–35",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "15–35",
+      "section": "7.2"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "反應物在箭嘴左面。"
+    ],
+    "commonMistakes": [
+      "反應物在箭嘴左面。"
+    ],
+    "stepByStepExplanation": [
+      "植物利用光能將二氧化碳和水轉化成葡萄糖和氧；其他組合不是兩種反應物。",
+      "因此正確答案是「二氧化碳和水」。"
+    ],
+    "optionExplanations": {
+      "二氧化碳和水": "正確。植物利用光能將二氧化碳和水轉化成葡萄糖和氧；其他組合不是兩種反應物。",
+      "葡萄糖和氧": "錯誤。植物利用光能將二氧化碳和水轉化成葡萄糖和氧；其他組合不是兩種反應物。",
+      "氧和水": "錯誤。植物利用光能將二氧化碳和水轉化成葡萄糖和氧；其他組合不是兩種反應物。",
+      "澱粉和氧": "錯誤。植物利用光能將二氧化碳和水轉化成葡萄糖和氧；其他組合不是兩種反應物。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-photo-product",
+    "subject": "science",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "光合作用的生成物是哪一組？",
+    "answer": "葡萄糖和氧",
+    "options": [
+      "葡萄糖和氧",
+      "二氧化碳和水",
+      "氮和氧",
+      "水和澱粉"
+    ],
+    "explanation": "光合作用直接生成葡萄糖和氧；二氧化碳和水是反應物，氮不在反應式中，澱粉可由葡萄糖轉化而成。",
+    "topic": "7.2",
+    "difficulty": "理解",
+    "knowledgeId": "science-photo-product",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 15–35",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "15–35",
+      "section": "7.2"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "直接生成葡萄糖，之後可轉為澱粉。"
+    ],
+    "commonMistakes": [
+      "直接生成葡萄糖，之後可轉為澱粉。"
+    ],
+    "stepByStepExplanation": [
+      "光合作用直接生成葡萄糖和氧；二氧化碳和水是反應物，氮不在反應式中，澱粉可由葡萄糖轉化而成。",
+      "因此正確答案是「葡萄糖和氧」。"
+    ],
+    "optionExplanations": {
+      "葡萄糖和氧": "正確。光合作用直接生成葡萄糖和氧；二氧化碳和水是反應物，氮不在反應式中，澱粉可由葡萄糖轉化而成。",
+      "二氧化碳和水": "錯誤。光合作用直接生成葡萄糖和氧；二氧化碳和水是反應物，氮不在反應式中，澱粉可由葡萄糖轉化而成。",
+      "氮和氧": "錯誤。光合作用直接生成葡萄糖和氧；二氧化碳和水是反應物，氮不在反應式中，澱粉可由葡萄糖轉化而成。",
+      "水和澱粉": "錯誤。光合作用直接生成葡萄糖和氧；二氧化碳和水是反應物，氮不在反應式中，澱粉可由葡萄糖轉化而成。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-photo-energy",
+    "subject": "science",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "光合作用涉及哪種能量轉換？",
+    "answer": "光能轉為化學能",
+    "options": [
+      "光能轉為化學能",
+      "化學能轉為光能",
+      "熱能轉為電能",
+      "動能轉為熱能"
+    ],
+    "explanation": "葉綠素吸收光能，能量儲存在食物的化學能中；其他轉換不是光合作用的主要能量轉換。",
+    "topic": "7.2",
+    "difficulty": "理解",
+    "knowledgeId": "science-photo-energy",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 15–35",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "15–35",
+      "section": "7.2"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "光→食物的化學能。"
+    ],
+    "commonMistakes": [
+      "光→食物的化學能。"
+    ],
+    "stepByStepExplanation": [
+      "葉綠素吸收光能，能量儲存在食物的化學能中；其他轉換不是光合作用的主要能量轉換。",
+      "因此正確答案是「光能轉為化學能」。"
+    ],
+    "optionExplanations": {
+      "光能轉為化學能": "正確。葉綠素吸收光能，能量儲存在食物的化學能中；其他轉換不是光合作用的主要能量轉換。",
+      "化學能轉為光能": "錯誤。葉綠素吸收光能，能量儲存在食物的化學能中；其他轉換不是光合作用的主要能量轉換。",
+      "熱能轉為電能": "錯誤。葉綠素吸收光能，能量儲存在食物的化學能中；其他轉換不是光合作用的主要能量轉換。",
+      "動能轉為熱能": "錯誤。葉綠素吸收光能，能量儲存在食物的化學能中；其他轉換不是光合作用的主要能量轉換。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-photo-iodine",
+    "subject": "science",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "含有澱粉的葉片加入碘液後會呈甚麼顏色？",
+    "answer": "藍黑色",
+    "options": [
+      "藍黑色",
+      "粉紅色",
+      "乳白色",
+      "紫色"
+    ],
+    "explanation": "碘液遇澱粉由棕色變藍黑；粉紅是氯化鈷遇水的顏色，乳白與石灰水測試有關，紫色不是澱粉陽性結果。",
+    "topic": "7.2",
+    "difficulty": "理解",
+    "knowledgeId": "science-photo-iodine",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 15–35",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "15–35",
+      "section": "7.2"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "碘液測澱粉：棕→藍黑。"
+    ],
+    "commonMistakes": [
+      "碘液測澱粉：棕→藍黑。"
+    ],
+    "stepByStepExplanation": [
+      "碘液遇澱粉由棕色變藍黑；粉紅是氯化鈷遇水的顏色，乳白與石灰水測試有關，紫色不是澱粉陽性結果。",
+      "因此正確答案是「藍黑色」。"
+    ],
+    "optionExplanations": {
+      "藍黑色": "正確。碘液遇澱粉由棕色變藍黑；粉紅是氯化鈷遇水的顏色，乳白與石灰水測試有關，紫色不是澱粉陽性結果。",
+      "粉紅色": "錯誤。碘液遇澱粉由棕色變藍黑；粉紅是氯化鈷遇水的顏色，乳白與石灰水測試有關，紫色不是澱粉陽性結果。",
+      "乳白色": "錯誤。碘液遇澱粉由棕色變藍黑；粉紅是氯化鈷遇水的顏色，乳白與石灰水測試有關，紫色不是澱粉陽性結果。",
+      "紫色": "錯誤。碘液遇澱粉由棕色變藍黑；粉紅是氯化鈷遇水的顏色，乳白與石灰水測試有關，紫色不是澱粉陽性結果。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-photo-destarch",
+    "subject": "science",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "光合作用實驗前將植物置於黑暗中，目的是甚麼？",
+    "answer": "消耗原有澱粉",
+    "options": [
+      "消耗原有澱粉",
+      "增加葉綠素",
+      "增加光合作用",
+      "製造更多氧"
+    ],
+    "explanation": "黑暗中不能進行光合作用，植物仍呼吸並消耗儲存食物；這可減少原有澱粉干擾結果。其他選項不是脫澱粉目的。",
+    "topic": "7.2",
+    "difficulty": "理解",
+    "knowledgeId": "science-photo-destarch",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 15–35",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "15–35",
+      "section": "7.2"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "先脫澱粉，才判斷新生成的澱粉。"
+    ],
+    "commonMistakes": [
+      "先脫澱粉，才判斷新生成的澱粉。"
+    ],
+    "stepByStepExplanation": [
+      "黑暗中不能進行光合作用，植物仍呼吸並消耗儲存食物；這可減少原有澱粉干擾結果。其他選項不是脫澱粉目的。",
+      "因此正確答案是「消耗原有澱粉」。"
+    ],
+    "optionExplanations": {
+      "消耗原有澱粉": "正確。黑暗中不能進行光合作用，植物仍呼吸並消耗儲存食物；這可減少原有澱粉干擾結果。其他選項不是脫澱粉目的。",
+      "增加葉綠素": "錯誤。黑暗中不能進行光合作用，植物仍呼吸並消耗儲存食物；這可減少原有澱粉干擾結果。其他選項不是脫澱粉目的。",
+      "增加光合作用": "錯誤。黑暗中不能進行光合作用，植物仍呼吸並消耗儲存食物；這可減少原有澱粉干擾結果。其他選項不是脫澱粉目的。",
+      "製造更多氧": "錯誤。黑暗中不能進行光合作用，植物仍呼吸並消耗儲存食物；這可減少原有澱粉干擾結果。其他選項不是脫澱粉目的。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-photo-alcohol",
+    "subject": "science",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "檢測葉片澱粉時，用熱酒精處理葉片的目的是甚麼？",
+    "answer": "溶解葉綠素",
+    "options": [
+      "溶解葉綠素",
+      "製造澱粉",
+      "檢測氧",
+      "增加二氧化碳"
+    ],
+    "explanation": "酒精溶解葉綠素，使碘液顏色變化更易觀察；其他選項不是酒精的用途。",
+    "topic": "7.2",
+    "difficulty": "理解",
+    "knowledgeId": "science-photo-alcohol",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 15–35",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "15–35",
+      "section": "7.2"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "酒精去色，碘液檢測。"
+    ],
+    "commonMistakes": [
+      "酒精去色，碘液檢測。"
+    ],
+    "stepByStepExplanation": [
+      "酒精溶解葉綠素，使碘液顏色變化更易觀察；其他選項不是酒精的用途。",
+      "因此正確答案是「溶解葉綠素」。"
+    ],
+    "optionExplanations": {
+      "溶解葉綠素": "正確。酒精溶解葉綠素，使碘液顏色變化更易觀察；其他選項不是酒精的用途。",
+      "製造澱粉": "錯誤。酒精溶解葉綠素，使碘液顏色變化更易觀察；其他選項不是酒精的用途。",
+      "檢測氧": "錯誤。酒精溶解葉綠素，使碘液顏色變化更易觀察；其他選項不是酒精的用途。",
+      "增加二氧化碳": "錯誤。酒精溶解葉綠素，使碘液顏色變化更易觀察；其他選項不是酒精的用途。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-photo-light",
+    "subject": "science",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "已脫澱粉葉片部分被不透光物料遮蓋，其他條件相同。自變量是甚麼？",
+    "answer": "光的存在",
+    "options": [
+      "光的存在",
+      "澱粉的存在",
+      "水的供應",
+      "溫度"
+    ],
+    "explanation": "研究者刻意改變的是光；澱粉是觀察結果，水和溫度應保持相同。",
+    "topic": "7.2",
+    "difficulty": "理解",
+    "knowledgeId": "science-photo-light",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 15–35",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "15–35",
+      "section": "7.2"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "自變量＝刻意改變；因變量＝量度結果。"
+    ],
+    "commonMistakes": [
+      "自變量＝刻意改變；因變量＝量度結果。"
+    ],
+    "stepByStepExplanation": [
+      "研究者刻意改變的是光；澱粉是觀察結果，水和溫度應保持相同。",
+      "因此正確答案是「光的存在」。"
+    ],
+    "optionExplanations": {
+      "光的存在": "正確。研究者刻意改變的是光；澱粉是觀察結果，水和溫度應保持相同。",
+      "澱粉的存在": "錯誤。研究者刻意改變的是光；澱粉是觀察結果，水和溫度應保持相同。",
+      "水的供應": "錯誤。研究者刻意改變的是光；澱粉是觀察結果，水和溫度應保持相同。",
+      "溫度": "錯誤。研究者刻意改變的是光；澱粉是觀察結果，水和溫度應保持相同。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-photo-chl",
+    "subject": "science",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "已脫澱粉斑葉經光照後，哪部分預期在碘液測試呈藍黑？",
+    "answer": "原本綠色部分",
+    "options": [
+      "原本綠色部分",
+      "原本非綠色部分",
+      "全部部分",
+      "所有部分均不變"
+    ],
+    "explanation": "綠色部分有葉綠素，可進行光合作用製造食物；非綠部分缺葉綠素，因此其餘結果不符此實驗預期。",
+    "topic": "7.2",
+    "difficulty": "理解",
+    "knowledgeId": "science-photo-chl",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 15–35",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "15–35",
+      "section": "7.2"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "同一葉片可比較有無葉綠素。"
+    ],
+    "commonMistakes": [
+      "同一葉片可比較有無葉綠素。"
+    ],
+    "stepByStepExplanation": [
+      "綠色部分有葉綠素，可進行光合作用製造食物；非綠部分缺葉綠素，因此其餘結果不符此實驗預期。",
+      "因此正確答案是「原本綠色部分」。"
+    ],
+    "optionExplanations": {
+      "原本綠色部分": "正確。綠色部分有葉綠素，可進行光合作用製造食物；非綠部分缺葉綠素，因此其餘結果不符此實驗預期。",
+      "原本非綠色部分": "錯誤。綠色部分有葉綠素，可進行光合作用製造食物；非綠部分缺葉綠素，因此其餘結果不符此實驗預期。",
+      "全部部分": "錯誤。綠色部分有葉綠素，可進行光合作用製造食物；非綠部分缺葉綠素，因此其餘結果不符此實驗預期。",
+      "所有部分均不變": "錯誤。綠色部分有葉綠素，可進行光合作用製造食物；非綠部分缺葉綠素，因此其餘結果不符此實驗預期。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-photo-soda",
+    "subject": "science",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "探究光合作用是否需要二氧化碳時，鹼石灰有甚麼用途？",
+    "answer": "吸收二氧化碳",
+    "options": [
+      "吸收二氧化碳",
+      "提供光能",
+      "製造葉綠素",
+      "檢測澱粉"
+    ],
+    "explanation": "鹼石灰吸收二氧化碳，以改變該實驗條件；其他功能由光源、植物構造或碘液負責。",
+    "topic": "7.2",
+    "difficulty": "理解",
+    "knowledgeId": "science-photo-soda",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 15–35",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "15–35",
+      "section": "7.2"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "鹼石灰吸收二氧化碳。"
+    ],
+    "commonMistakes": [
+      "鹼石灰吸收二氧化碳。"
+    ],
+    "stepByStepExplanation": [
+      "鹼石灰吸收二氧化碳，以改變該實驗條件；其他功能由光源、植物構造或碘液負責。",
+      "因此正確答案是「吸收二氧化碳」。"
+    ],
+    "optionExplanations": {
+      "吸收二氧化碳": "正確。鹼石灰吸收二氧化碳，以改變該實驗條件；其他功能由光源、植物構造或碘液負責。",
+      "提供光能": "錯誤。鹼石灰吸收二氧化碳，以改變該實驗條件；其他功能由光源、植物構造或碘液負責。",
+      "製造葉綠素": "錯誤。鹼石灰吸收二氧化碳，以改變該實驗條件；其他功能由光源、植物構造或碘液負責。",
+      "檢測澱粉": "錯誤。鹼石灰吸收二氧化碳，以改變該實驗條件；其他功能由光源、植物構造或碘液負責。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-food-chain",
+    "subject": "science",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "在草→兔→狐狸的食物鏈中，生產者是誰？",
+    "answer": "草",
+    "options": [
+      "草",
+      "兔",
+      "狐狸",
+      "兔和狐狸"
+    ],
+    "explanation": "草可透過光合作用自行製造食物；兔與狐狸須進食其他生物，屬消費者。",
+    "topic": "7.2",
+    "difficulty": "理解",
+    "knowledgeId": "science-food-chain",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 15–35",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "15–35",
+      "section": "7.2"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "箭嘴表示食物能量傳遞方向。"
+    ],
+    "commonMistakes": [
+      "箭嘴表示食物能量傳遞方向。"
+    ],
+    "stepByStepExplanation": [
+      "草可透過光合作用自行製造食物；兔與狐狸須進食其他生物，屬消費者。",
+      "因此正確答案是「草」。"
+    ],
+    "optionExplanations": {
+      "草": "正確。草可透過光合作用自行製造食物；兔與狐狸須進食其他生物，屬消費者。",
+      "兔": "錯誤。草可透過光合作用自行製造食物；兔與狐狸須進食其他生物，屬消費者。",
+      "狐狸": "錯誤。草可透過光合作用自行製造食物；兔與狐狸須進食其他生物，屬消費者。",
+      "兔和狐狸": "錯誤。草可透過光合作用自行製造食物；兔與狐狸須進食其他生物，屬消費者。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-resp-react",
+    "subject": "science",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "呼吸作用的反應物是哪一組？",
+    "answer": "葡萄糖和氧",
+    "options": [
+      "葡萄糖和氧",
+      "二氧化碳和水",
+      "氮和水",
+      "氧和二氧化碳"
+    ],
+    "explanation": "細胞分解葡萄糖並利用氧，釋放能量，生成二氧化碳和水；其他組合並非反應物。",
+    "topic": "7.3",
+    "difficulty": "理解",
+    "knowledgeId": "science-resp-react",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 38–41",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "38–41",
+      "section": "7.3"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "呼吸作用與光合作用的反應物、生成物相反。"
+    ],
+    "commonMistakes": [
+      "呼吸作用與光合作用的反應物、生成物相反。"
+    ],
+    "stepByStepExplanation": [
+      "細胞分解葡萄糖並利用氧，釋放能量，生成二氧化碳和水；其他組合並非反應物。",
+      "因此正確答案是「葡萄糖和氧」。"
+    ],
+    "optionExplanations": {
+      "葡萄糖和氧": "正確。細胞分解葡萄糖並利用氧，釋放能量，生成二氧化碳和水；其他組合並非反應物。",
+      "二氧化碳和水": "錯誤。細胞分解葡萄糖並利用氧，釋放能量，生成二氧化碳和水；其他組合並非反應物。",
+      "氮和水": "錯誤。細胞分解葡萄糖並利用氧，釋放能量，生成二氧化碳和水；其他組合並非反應物。",
+      "氧和二氧化碳": "錯誤。細胞分解葡萄糖並利用氧，釋放能量，生成二氧化碳和水；其他組合並非反應物。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-resp-product",
+    "subject": "science",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "呼吸作用生成哪兩種物質？",
+    "answer": "二氧化碳和水",
+    "options": [
+      "二氧化碳和水",
+      "葡萄糖和氧",
+      "氮和氧",
+      "澱粉和水"
+    ],
+    "explanation": "葡萄糖和氧反應生成二氧化碳與水；葡萄糖和氧是反應物，其他組合不符反應式。",
+    "topic": "7.3",
+    "difficulty": "理解",
+    "knowledgeId": "science-resp-product",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 38–41",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "38–41",
+      "section": "7.3"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "能量是釋放的，不是物質生成物。"
+    ],
+    "commonMistakes": [
+      "能量是釋放的，不是物質生成物。"
+    ],
+    "stepByStepExplanation": [
+      "葡萄糖和氧反應生成二氧化碳與水；葡萄糖和氧是反應物，其他組合不符反應式。",
+      "因此正確答案是「二氧化碳和水」。"
+    ],
+    "optionExplanations": {
+      "二氧化碳和水": "正確。葡萄糖和氧反應生成二氧化碳與水；葡萄糖和氧是反應物，其他組合不符反應式。",
+      "葡萄糖和氧": "錯誤。葡萄糖和氧反應生成二氧化碳與水；葡萄糖和氧是反應物，其他組合不符反應式。",
+      "氮和氧": "錯誤。葡萄糖和氧反應生成二氧化碳與水；葡萄糖和氧是反應物，其他組合不符反應式。",
+      "澱粉和水": "錯誤。葡萄糖和氧反應生成二氧化碳與水；葡萄糖和氧是反應物，其他組合不符反應式。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-resp-energy",
+    "subject": "science",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "呼吸作用對生物有甚麼重要性？",
+    "answer": "釋放食物儲存的能量",
+    "options": [
+      "釋放食物儲存的能量",
+      "只在有光時製造食物",
+      "吸收光能製造澱粉",
+      "令所有能量消失"
+    ],
+    "explanation": "呼吸作用釋放食物的化學能供生命活動使用；第二、三項描述光合作用，能量並非消失。",
+    "topic": "7.3",
+    "difficulty": "理解",
+    "knowledgeId": "science-resp-energy",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 38–41",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "38–41",
+      "section": "7.3"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "植物和動物都進行呼吸作用。"
+    ],
+    "commonMistakes": [
+      "植物和動物都進行呼吸作用。"
+    ],
+    "stepByStepExplanation": [
+      "呼吸作用釋放食物的化學能供生命活動使用；第二、三項描述光合作用，能量並非消失。",
+      "因此正確答案是「釋放食物儲存的能量」。"
+    ],
+    "optionExplanations": {
+      "釋放食物儲存的能量": "正確。呼吸作用釋放食物的化學能供生命活動使用；第二、三項描述光合作用，能量並非消失。",
+      "只在有光時製造食物": "錯誤。呼吸作用釋放食物的化學能供生命活動使用；第二、三項描述光合作用，能量並非消失。",
+      "吸收光能製造澱粉": "錯誤。呼吸作用釋放食物的化學能供生命活動使用；第二、三項描述光合作用，能量並非消失。",
+      "令所有能量消失": "錯誤。呼吸作用釋放食物的化學能供生命活動使用；第二、三項描述光合作用，能量並非消失。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-plant-stoma",
+    "subject": "science",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "植物葉片主要透過甚麼構造進行氣體交換？",
+    "answer": "氣孔",
+    "options": [
+      "氣孔",
+      "葉脈",
+      "花瓣",
+      "根毛"
+    ],
+    "explanation": "氣孔是葉表小孔，氣體可進出；葉脈主要運輸物質，花瓣和根毛不是葉片氣體交換的主要構造。",
+    "topic": "7.4",
+    "difficulty": "理解",
+    "knowledgeId": "science-plant-stoma",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 42–48",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "42–48",
+      "section": "7.4"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "氣孔是小孔，不是葉綠體。"
+    ],
+    "commonMistakes": [
+      "氣孔是小孔，不是葉綠體。"
+    ],
+    "stepByStepExplanation": [
+      "氣孔是葉表小孔，氣體可進出；葉脈主要運輸物質，花瓣和根毛不是葉片氣體交換的主要構造。",
+      "因此正確答案是「氣孔」。"
+    ],
+    "optionExplanations": {
+      "氣孔": "正確。氣孔是葉表小孔，氣體可進出；葉脈主要運輸物質，花瓣和根毛不是葉片氣體交換的主要構造。",
+      "葉脈": "錯誤。氣孔是葉表小孔，氣體可進出；葉脈主要運輸物質，花瓣和根毛不是葉片氣體交換的主要構造。",
+      "花瓣": "錯誤。氣孔是葉表小孔，氣體可進出；葉脈主要運輸物質，花瓣和根毛不是葉片氣體交換的主要構造。",
+      "根毛": "錯誤。氣孔是葉表小孔，氣體可進出；葉脈主要運輸物質，花瓣和根毛不是葉片氣體交換的主要構造。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-plant-dark",
+    "subject": "science",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "黑暗中綠色植物的淨氣體交換是甚麼？",
+    "answer": "吸入氧、釋出二氧化碳",
+    "options": [
+      "吸入氧、釋出二氧化碳",
+      "吸入二氧化碳、釋出氧",
+      "只吸入氮",
+      "沒有氣體交換"
+    ],
+    "explanation": "黑暗中光合作用停止，呼吸作用仍進行，消耗氧並釋出二氧化碳；其餘不符呼吸作用。",
+    "topic": "7.4",
+    "difficulty": "理解",
+    "knowledgeId": "science-plant-dark",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 42–48",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "42–48",
+      "section": "7.4"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "黑暗不等於植物停止呼吸。"
+    ],
+    "commonMistakes": [
+      "黑暗不等於植物停止呼吸。"
+    ],
+    "stepByStepExplanation": [
+      "黑暗中光合作用停止，呼吸作用仍進行，消耗氧並釋出二氧化碳；其餘不符呼吸作用。",
+      "因此正確答案是「吸入氧、釋出二氧化碳」。"
+    ],
+    "optionExplanations": {
+      "吸入氧、釋出二氧化碳": "正確。黑暗中光合作用停止，呼吸作用仍進行，消耗氧並釋出二氧化碳；其餘不符呼吸作用。",
+      "吸入二氧化碳、釋出氧": "錯誤。黑暗中光合作用停止，呼吸作用仍進行，消耗氧並釋出二氧化碳；其餘不符呼吸作用。",
+      "只吸入氮": "錯誤。黑暗中光合作用停止，呼吸作用仍進行，消耗氧並釋出二氧化碳；其餘不符呼吸作用。",
+      "沒有氣體交換": "錯誤。黑暗中光合作用停止，呼吸作用仍進行，消耗氧並釋出二氧化碳；其餘不符呼吸作用。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-plant-light",
+    "subject": "science",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "光合作用速率高於呼吸作用時，植物淨釋出甚麼？",
+    "answer": "氧",
+    "options": [
+      "氧",
+      "二氧化碳",
+      "氮",
+      "沒有氣體"
+    ],
+    "explanation": "光合作用生成的氧多於呼吸消耗的氧，因此淨釋出氧；二氧化碳此時淨吸入，氮不涉及這兩個反應。",
+    "topic": "7.4",
+    "difficulty": "理解",
+    "knowledgeId": "science-plant-light",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 42–48",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "42–48",
+      "section": "7.4"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "有光時看兩種作用的相對速率。"
+    ],
+    "commonMistakes": [
+      "有光時看兩種作用的相對速率。"
+    ],
+    "stepByStepExplanation": [
+      "光合作用生成的氧多於呼吸消耗的氧，因此淨釋出氧；二氧化碳此時淨吸入，氮不涉及這兩個反應。",
+      "因此正確答案是「氧」。"
+    ],
+    "optionExplanations": {
+      "氧": "正確。光合作用生成的氧多於呼吸消耗的氧，因此淨釋出氧；二氧化碳此時淨吸入，氮不涉及這兩個反應。",
+      "二氧化碳": "錯誤。光合作用生成的氧多於呼吸消耗的氧，因此淨釋出氧；二氧化碳此時淨吸入，氮不涉及這兩個反應。",
+      "氮": "錯誤。光合作用生成的氧多於呼吸消耗的氧，因此淨釋出氧；二氧化碳此時淨吸入，氮不涉及這兩個反應。",
+      "沒有氣體": "錯誤。光合作用生成的氧多於呼吸消耗的氧，因此淨釋出氧；二氧化碳此時淨吸入，氮不涉及這兩個反應。"
+    },
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-indicator",
+    "subject": "science",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "碳酸氫鹽指示劑在二氧化碳含量高於正常大氣水平時呈甚麼顏色？",
+    "answer": "黃色",
+    "options": [
+      "黃色",
+      "紫色",
+      "紅色",
+      "藍黑色"
+    ],
+    "explanation": "黃色代表二氧化碳較高，紫色較低，紅色為正常水平；藍黑色屬澱粉測試。",
+    "topic": "7.4",
+    "difficulty": "理解",
+    "knowledgeId": "science-indicator",
+    "source": "IMG_4695.jpeg.pdf PDF pp. 42–48",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": "42–48",
+      "section": "7.4"
+    },
+    "verificationStatus": "source-reviewed-concept; handwritten answers not exhaustively checked",
+    "memoryTips": [
+      "高黃、正常紅、低紫。"
+    ],
+    "commonMistakes": [
+      "高黃、正常紅、低紫。"
+    ],
+    "stepByStepExplanation": [
+      "黃色代表二氧化碳較高，紫色較低，紅色為正常水平；藍黑色屬澱粉測試。",
+      "因此正確答案是「黃色」。"
+    ],
+    "optionExplanations": {
+      "黃色": "正確。黃色代表二氧化碳較高，紫色較低，紅色為正常水平；藍黑色屬澱粉測試。",
+      "紫色": "錯誤。黃色代表二氧化碳較高，紫色較低，紅色為正常水平；藍黑色屬澱粉測試。",
+      "紅色": "錯誤。黃色代表二氧化碳較高，紫色較低，紅色為正常水平；藍黑色屬澱粉測試。",
+      "藍黑色": "錯誤。黃色代表二氧化碳較高，紫色較低，紅色為正常水平；藍黑色屬澱粉測試。"
+    },
+    "relatedPracticeIds": []
   }
 ]
