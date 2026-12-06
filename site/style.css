@@ -161,3 +161,27 @@ progress { width: 100%; accent-color: #267752; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+#open-cloud {
+  padding: 0; border: 0; background: transparent; font-size: inherit;
+}
+#cloud-dialog {
+  width: min(30rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--paper);
+  color: var(--ink);
+}
+#cloud-dialog::backdrop { background: #27231e85; }
+.cloud-close { float: right; margin-left: .75rem; }
+.cloud-close button { min-width: 44px; }
+#cloud-join { border-top: 1px solid #39302740; margin-top: 1rem; padding-top: 1rem; }
+#cloud-dialog label { display: block; font-weight: 700; }
+#cloud-dialog input {
+  display: block; width: 100%; min-height: 44px; padding: .5rem;
+  margin: .3rem 0 .65rem; border-radius: .45rem; border: 1px solid var(--line); font: inherit;
+}
+.cloud-status { margin: .8rem 0 0; color: var(--muted); }
+.cloud-status:empty { display: none; }

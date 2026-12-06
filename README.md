@@ -24,3 +24,17 @@ Open http://localhost:3000/. The game uses plain HTML, CSS and JavaScript with n
 - **Netlify** — Import the repository with no build command. `netlify.toml` sets the publish directory to `site`. For a manual deploy, upload the `site` directory.
 
 Only `site/` is deployed. Update the source bank in `data/questions.json`, then copy it to `site/data/questions.json` when changing questions. Keep existing question IDs stable so saved progress continues to match them.
+
+## Optional cross-device cloud saves
+
+Local play works with the empty, checked-in `site/cloud-config.json`. Players can keep using local saves without a Supabase project or game account.
+
+1. In the [Supabase Dashboard](https://supabase.com/dashboard), choose **New project** and create a Free plan project. Keep the database password in your password manager.
+2. Open **SQL Editor → New query**, paste the contents of [the cloud-save migration](supabase/migrations/202612060001_cloud_saves.sql) and click **Run** once. The migration grants the public API access to a single save-code-checked function. The save tables are private.
+3. In the project's **Connect** dialog, copy the **Project URL** and the **Publishable key** (starts with `sb_publishable_`). These two values are designed to be public. Keep the database password, `sb_secret_` key, and legacy `service_role` key out of the site and repository.
+4. In GitHub, open **Settings → Secrets and variables → Actions → Variables → New repository variable**. Add `SUPABASE_URL` for the Project URL and `SUPABASE_PUBLISHABLE_KEY` for the publishable key.
+5. After merging, open **Actions → Deploy Exam Quest to GitHub Pages → Run workflow** and select `main`. The workflow generates the public configuration for that deployment. For local development or a manual Netlify deploy, supply the same public values as `{"url":"https://YOUR_PROJECT.supabase.co","key":"sb_publishable_..."}` in `site/cloud-config.json` before serving or uploading `site/`.
+
+To verify the setup, open **雲端存檔 → 開啟雲端存檔** in one browser, save the private code, then open an independent browser profile and choose **載入存檔** using that code. Existing local progress is included when creating a save. Loading a save onto a browser with unrelated progress requires confirmation and replaces the active local profile.
+
+The game can reopen offline after the first online visit finishes caching its files. Each answer is queued locally, then uploaded automatically on reconnection, when the tab becomes visible, or via **立即同步**. The backend applies each operation once, keeps the best chapter and boss scores, and tracks the last answer in server application order. A subject reset discards earlier-generation offline operations for that subject. Each private code grants read and write access to its save, so store it like a password. There is no email recovery.
