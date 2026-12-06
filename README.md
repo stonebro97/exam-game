@@ -35,7 +35,12 @@ Only `site/` is deployed. Update the source bank in `data/questions.json`, then 
 Local play works with the empty, checked-in `site/cloud-config.json`. Players can keep using local saves without a Supabase project or game account.
 
 1. In the [Supabase Dashboard](https://supabase.com/dashboard), choose **New project** and create a Free plan project. Keep the database password in your password manager.
-2. Open **SQL Editor → New query**, paste the contents of [the cloud-save migration](supabase/migrations/202612060001_cloud_saves.sql) and click **Run** once. Then run the [four-subject migration](supabase/migrations/202612060002_four_subject_cloud_saves.sql). If cloud saves were already set up, run only the four-subject migration before deploying the new game. Existing codes and records carry over. The migrations grant the public API access to a single save-code-checked function. The save tables are private.
+2. Open **SQL Editor → New query** and use **Run** to apply each migration below that you have yet to run, in order. Existing save codes and progress carry over.
+   - [Initial cloud-save migration](supabase/migrations/202612060001_cloud_saves.sql)
+   - [Four-subject migration](supabase/migrations/202612060002_four_subject_cloud_saves.sql)
+   - [Expanded question ID migration](supabase/migrations/202612060003_expanded_question_ids.sql)
+
+   If both earlier migrations are already applied, run only the third. Queued answers retry automatically or when players choose **立即同步**.
 3. In the project's **Connect** dialog, copy the **Project URL** and the **Publishable key** (starts with `sb_publishable_`). These two values are designed to be public. Keep the database password, `sb_secret_` key, and legacy `service_role` key out of the site and repository.
 4. In GitHub, open **Settings → Secrets and variables → Actions → Variables → New repository variable**. Add `SUPABASE_URL` for the Project URL and `SUPABASE_PUBLISHABLE_KEY` for the publishable key.
 5. After merging, open **Actions → Deploy Exam Quest to GitHub Pages → Run workflow** and select `main`. The workflow generates the public configuration for that deployment. For local development or a manual Netlify deploy, supply the same public values as `{"url":"https://YOUR_PROJECT.supabase.co","key":"sb_publishable_..."}` in `site/cloud-config.json` before serving or uploading `site/`.

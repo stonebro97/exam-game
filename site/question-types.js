@@ -52,8 +52,18 @@ export function bindControls(root, q, options, submit) {
       undo.disabled = chosen.length === 0;
       send.disabled = chosen.length !== buttons.length;
     }
-    buttons.forEach((button, i) => { button.onclick = () => { chosen.push(i); update(); }; });
-    undo.onclick = () => { chosen.pop(); update(); };
+    buttons.forEach((button, i) => {
+      button.onclick = event => {
+        chosen.push(i);
+        update();
+        if (event.detail === 0) (buttons.find(option => !option.disabled) ?? send).focus({ preventScroll: true });
+      };
+    });
+    undo.onclick = event => {
+      const restored = buttons[chosen.pop()];
+      update();
+      if (event.detail === 0) restored.focus({ preventScroll: true });
+    };
     send.onclick = () => submit(chosen.map(i => q.shuffledOrder[i]));
   } else {
     root.querySelector('#written-answer').onsubmit = event => {
