@@ -26,7 +26,7 @@ Open http://localhost:3000/. The game uses plain HTML, CSS and JavaScript with n
 - **GitHub Pages** — Merge the changes into the default branch, then choose **Settings → Pages → Source → GitHub Actions**. Run **Deploy Exam Quest to GitHub Pages** manually from the Actions tab.
 - **Netlify** — Import the repository with no build command. `netlify.toml` sets the publish directory to `site`. For a manual deploy, upload the `site` directory.
 
-Korean listening uses the browser's Korean speech-synthesis voice at 1× or 0.75× and supports replay. Install or enable a Korean voice in the device language settings if playback is unavailable. The game offers an unscored skip in that case. Korean transcripts, Traditional Chinese translations, vocabulary, and grammar notes appear after answering in practice or after submitting a mock exam.
+All Korean listening exercises use four choices, including items that ask learners to recognise the Korean word or sentence they heard. Playback uses the browser's Korean speech-synthesis voice at 1× or 0.75× and supports replay. Install or enable a Korean voice in the device language settings if playback is unavailable. The game offers an unscored skip in that case. Korean transcripts, Traditional Chinese translations, vocabulary, and grammar notes appear after answering in practice or after submitting a mock exam.
 
 Only `site/` is deployed. Update the source bank in `data/questions.json`, then copy it to `site/data/questions.json` when changing questions. Keep existing question IDs stable so saved progress continues to match them.
 
