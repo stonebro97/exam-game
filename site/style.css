@@ -185,3 +185,69 @@ progress { width: 100%; accent-color: #267752; }
 }
 .cloud-status { margin: .8rem 0 0; color: var(--muted); }
 .cloud-status:empty { display: none; }
+
+.reward-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: .5rem; font-weight: 750; }
+.hotspot[href="#rewards"] { background: #ffe49a; border-color: #624414; }
+.task-done { color: #285f41; font-size: .82rem; font-weight: 800; margin-right: .4rem; }
+.xp-reward, .earned-badge {
+  display: inline-block; margin-left: .5rem; padding: .1rem .5rem;
+  border-radius: 999px; background: #ffe39b; color: #553812; font-weight: 800;
+}
+.earned-badge { margin: .5rem .4rem 0 0; }
+.badge-list { display: flex; flex-wrap: wrap; gap: .5rem 1rem; list-style: none; padding: 0; }
+.badge-list li { display: flex; gap: .4rem; align-items: center; color: var(--muted); }
+.badge-list li > span {
+  display: grid; place-items: center; width: 2rem; height: 2rem;
+  border: 1px solid #978873; border-radius: 50%; background: #f1eadb;
+}
+.badge-list .earned { color: var(--ink); }
+.badge-list .earned > span { background: #ffe39b; color: #553812; }
+.badge-list small { display: block; }
+.reward-scene {
+  padding: clamp(1rem, 4vw, 2.5rem); text-align: center;
+  background: radial-gradient(ellipse at 50% 40%, #fff0bd, transparent 66%);
+}
+.reward-count { margin: 0; font-weight: 850; }
+.reward-scene progress { display: block; width: min(100%, 17rem); margin: .4rem auto .85rem; }
+.treasure {
+  position: relative; width: 6rem; height: 3.8rem; margin: 3rem auto 1rem;
+  border: 2px solid #6b461e; border-radius: .2rem .2rem .65rem .65rem;
+  background: linear-gradient(90deg, #e9ae43 0 16%, #9a542c 16% 84%, #e9ae43 84%);
+  box-shadow: 0 .3rem 0 #683e1e2b;
+}
+.treasure i {
+  position: absolute; left: -2px; right: -2px; bottom: calc(100% - 2px); height: 1.8rem;
+  border: 2px solid #6b461e; border-radius: 1rem 1rem 0 0; background: #ffc766;
+  transform-origin: center bottom;
+}
+.treasure b {
+  position: absolute; top: -.4rem; left: 50%; transform: translateX(-50%); padding: 0 .3rem;
+  border: 1px solid #6b461e; border-radius: .25rem; color: #6b461e; background: #ffe09b;
+}
+.treasure.is-open i { transform: rotate(-22deg) translateY(-.25rem); }
+.treasure i { transition: transform .24s ease; }
+.certificate {
+  max-width: 32rem; margin: 1rem auto 0; padding: 1.25rem;
+  border: 4px double #a47a36; border-radius: .55rem; background: var(--paper);
+}
+.certificate img { width: 4rem; margin: 0 auto .75rem; }
+.reward-trail { max-width: 44rem; margin-inline: auto; }
+.trail-stop { border-block-start: 1px solid #39302742; }
+.trail-stop:last-child { border-block-end: 1px solid #39302742; }
+.trail-stop summary { min-height: 44px; padding: .7rem 0; cursor: pointer; }
+.trail-stop summary strong { margin-right: .5rem; }
+.trail-stop summary span { color: var(--muted); font-size: .9rem; }
+.trail-stop ul { list-style: none; margin: 0; padding: 0 0 .45rem .9rem; }
+.trail-stop a { display: flex; align-items: center; justify-content: space-between; min-height: 44px; gap: .5rem; }
+.trail-stop a span:last-child { flex-shrink: 0; color: #285f41; font-size: .85rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .xp-reward, .earned-badge { animation: reward-in .24s ease-out; }
+  @keyframes reward-in { from { opacity: 0; transform: translateY(5px); } }
+}
+@media (prefers-reduced-motion: reduce) {
+  .treasure i { transition: none; }
+}
+@media print {
+  body:has(.certificate:not([hidden])) :is(.top, footer, .back, .reward-trail, .reward-scene > :not(.certificate), #print-certificate) { display: none; }
+  .certificate { color: black; }
+}
