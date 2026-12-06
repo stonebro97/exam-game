@@ -13416,5 +13416,605 @@
       "藍黑色": "錯誤。黃色代表二氧化碳較高，紫色較低，紅色為正常水平；藍黑色屬澱粉測試。"
     },
     "relatedPracticeIds": []
+  },
+  {
+    "id": "science-86-mains",
+    "subject": "science",
+    "level": 13,
+    "type": "multiple-choice",
+    "question": "香港的市電電壓是多少？",
+    "answer": "220 V",
+    "options": [
+      "220 V",
+      "1.5 V",
+      "9 V",
+      "220 A"
+    ],
+    "explanation": "課文所述香港市電為220伏特。",
+    "topic": "8.6 家居用電",
+    "difficulty": "理解",
+    "knowledgeId": "science-86-mains",
+    "source": "IMG_4695.jpeg.pdf PDF p.154",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        154
+      ],
+      "section": "8.6"
+    },
+    "verificationStatus": "source-reviewed-concept; full handwriting audit pending",
+    "stepByStepExplanation": [
+      "課文所述香港市電為220伏特。",
+      "所以答案是「220 V」。"
+    ],
+    "optionExplanations": {
+      "220 V": "課文所述香港市電為220伏特。",
+      "1.5 V": "1.5 V是常見乾電池電壓。",
+      "9 V": "9 V是某些電池的電壓。",
+      "220 A": "A是電流單位，不是電壓單位。"
+    },
+    "memoryTips": [
+      "電壓用V，電流用A。"
+    ],
+    "commonMistakes": [
+      "勿把電池電壓當成市電。"
+    ],
+    "relatedPractice": [
+      {
+        "question": "香港市電的電壓單位是甚麼？",
+        "answer": "伏特（V）"
+      }
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-86-heat",
+    "subject": "science",
+    "level": 13,
+    "type": "multiple-choice",
+    "question": "多士爐主要利用電流的哪種效應？",
+    "answer": "熱效應",
+    "options": [
+      "磁效應",
+      "光合作用",
+      "呼吸作用",
+      "熱效應"
+    ],
+    "explanation": "發熱元件有電流通過時產生熱能，用以烘烤食物。",
+    "topic": "8.6 家居用電",
+    "difficulty": "理解",
+    "knowledgeId": "science-86-heat",
+    "source": "IMG_4695.jpeg.pdf PDF p.155",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        155
+      ],
+      "section": "8.6"
+    },
+    "verificationStatus": "source-reviewed-concept; full handwriting audit pending",
+    "stepByStepExplanation": [
+      "發熱元件有電流通過時產生熱能，用以烘烤食物。",
+      "所以答案是「熱效應」。"
+    ],
+    "optionExplanations": {
+      "熱效應": "發熱元件有電流通過時產生熱能，用以烘烤食物。",
+      "磁效應": "磁效應主要與磁場或電動機有關。",
+      "光合作用": "光合作用是植物製造食物的過程。",
+      "呼吸作用": "呼吸作用是細胞釋放食物能量的過程。"
+    },
+    "memoryTips": [
+      "發熱元件：電能轉為熱能。"
+    ],
+    "commonMistakes": [
+      "不要把電動機與發熱元件混淆。"
+    ],
+    "relatedPractice": [
+      {
+        "question": "電暖爐主要利用哪種電流效應？",
+        "answer": "熱效應"
+      }
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-86-motor",
+    "subject": "science",
+    "level": 13,
+    "type": "multiple-choice",
+    "question": "洗衣機的電動機主要利用電流的哪種效應？",
+    "answer": "磁效應",
+    "options": [
+      "澱粉測試",
+      "氣體交換",
+      "磁效應",
+      "熱效應"
+    ],
+    "explanation": "電動機利用電流的磁效應使部件轉動。",
+    "topic": "8.6 家居用電",
+    "difficulty": "理解",
+    "knowledgeId": "science-86-motor",
+    "source": "IMG_4695.jpeg.pdf PDF p.155",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        155
+      ],
+      "section": "8.6"
+    },
+    "verificationStatus": "source-reviewed-concept; full handwriting audit pending",
+    "stepByStepExplanation": [
+      "電動機利用電流的磁效應使部件轉動。",
+      "所以答案是「磁效應」。"
+    ],
+    "optionExplanations": {
+      "磁效應": "電動機利用電流的磁效應使部件轉動。",
+      "熱效應": "熱效應使元件發熱，並非電動機轉動的主要原理。",
+      "澱粉測試": "澱粉測試是檢測食物成分。",
+      "氣體交換": "氣體交換不是電動機的工作原理。"
+    },
+    "memoryTips": [
+      "電動機：電能轉為動能。"
+    ],
+    "commonMistakes": [
+      "不要將所有電器都歸為發熱器。"
+    ],
+    "relatedPractice": [
+      {
+        "question": "電風扇的電動機主要利用甚麼效應？",
+        "answer": "磁效應"
+      }
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-86-live-colour",
+    "subject": "science",
+    "level": 13,
+    "type": "multiple-choice",
+    "question": "按教材三腳插頭的電線顏色，火線是哪種顏色？",
+    "answer": "棕色",
+    "options": [
+      "白色",
+      "棕色",
+      "藍色",
+      "黃綠相間"
+    ],
+    "explanation": "教材表格列明火線為棕色。",
+    "topic": "8.6 家居用電",
+    "difficulty": "理解",
+    "knowledgeId": "science-86-live-colour",
+    "source": "IMG_4695.jpeg.pdf PDF p.175",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        175
+      ],
+      "section": "8.6"
+    },
+    "verificationStatus": "source-reviewed-concept; full handwriting audit pending",
+    "stepByStepExplanation": [
+      "教材表格列明火線為棕色。",
+      "所以答案是「棕色」。"
+    ],
+    "optionExplanations": {
+      "棕色": "教材表格列明火線為棕色。",
+      "藍色": "藍色代表中線。",
+      "黃綠相間": "黃綠相間代表地線。",
+      "白色": "白色不是教材列出的火線顏色。"
+    },
+    "memoryTips": [
+      "火棕、中藍、地黃綠。"
+    ],
+    "commonMistakes": [
+      "只作辨認，不自行拆接市電插頭。"
+    ],
+    "relatedPractice": [
+      {
+        "question": "中線是甚麼顏色？",
+        "answer": "藍色"
+      }
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-86-parallel-home",
+    "subject": "science",
+    "level": 13,
+    "type": "multiple-choice",
+    "question": "家居電路的插座採用哪種連接方式？",
+    "answer": "並聯",
+    "options": [
+      "並聯",
+      "串聯",
+      "斷路",
+      "短路"
+    ],
+    "explanation": "並聯讓各插座獨立運作並獲得相同電壓。",
+    "topic": "8.6 家居用電",
+    "difficulty": "理解",
+    "knowledgeId": "science-86-parallel-home",
+    "source": "IMG_4695.jpeg.pdf PDF p.176",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        176
+      ],
+      "section": "8.6"
+    },
+    "verificationStatus": "source-reviewed-concept; full handwriting audit pending",
+    "stepByStepExplanation": [
+      "並聯讓各插座獨立運作並獲得相同電壓。",
+      "所以答案是「並聯」。"
+    ],
+    "optionExplanations": {
+      "並聯": "並聯讓各插座獨立運作並獲得相同電壓。",
+      "串聯": "串聯中斷一處會影響整條路徑。",
+      "斷路": "斷路不能正常供電。",
+      "短路": "短路是危險的低電阻路徑。"
+    },
+    "memoryTips": [
+      "家居插座並聯，彼此獨立。"
+    ],
+    "commonMistakes": [
+      "不要以為所有電器必須同時開啟。"
+    ],
+    "relatedPractice": [
+      {
+        "question": "一個家居電器關掉，其他並聯電器是否必須停止？",
+        "answer": "不必。"
+      }
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-86-overload",
+    "subject": "science",
+    "level": 13,
+    "type": "multiple-choice",
+    "question": "同一插座接駁過多高電流電器，主要可能造成甚麼？",
+    "answer": "超負荷",
+    "options": [
+      "電流必然變為零",
+      "所有電器自動節能",
+      "電路電壓必然倍增",
+      "超負荷"
+    ],
+    "explanation": "同時使用多個電器可使總電流超過安全限度，造成超負荷。",
+    "topic": "8.6 家居用電",
+    "difficulty": "理解",
+    "knowledgeId": "science-86-overload",
+    "source": "IMG_4695.jpeg.pdf PDF p.166",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        166
+      ],
+      "section": "8.6"
+    },
+    "verificationStatus": "source-reviewed-concept; full handwriting audit pending",
+    "stepByStepExplanation": [
+      "同時使用多個電器可使總電流超過安全限度，造成超負荷。",
+      "所以答案是「超負荷」。"
+    ],
+    "optionExplanations": {
+      "超負荷": "同時使用多個電器可使總電流超過安全限度，造成超負荷。",
+      "電流必然變為零": "增加負荷並不表示電流變零。",
+      "所有電器自動節能": "增加電器不代表節能。",
+      "電路電壓必然倍增": "並聯分支增加不代表市電電壓倍增。"
+    },
+    "memoryTips": [
+      "超負荷：總電流過大。"
+    ],
+    "commonMistakes": [
+      "不要把超負荷和短路視為完全相同。"
+    ],
+    "relatedPractice": [
+      {
+        "question": "避免在同一插座接駁過多電器的原因是甚麼？",
+        "answer": "避免超負荷。"
+      }
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-86-short",
+    "subject": "science",
+    "level": 13,
+    "type": "multiple-choice",
+    "question": "短路的主要特徵是甚麼？",
+    "answer": "出現電阻極低的分支，令電流很大",
+    "options": [
+      "所有電流必然消失",
+      "電器必然正常運作",
+      "出現電阻極低的分支，令電流很大",
+      "出現電阻極高的分支"
+    ],
+    "explanation": "低電阻的分支可令電流急增，導致過熱。",
+    "topic": "8.6 家居用電",
+    "difficulty": "理解",
+    "knowledgeId": "science-86-short",
+    "source": "IMG_4695.jpeg.pdf PDF p.168",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        168
+      ],
+      "section": "8.6"
+    },
+    "verificationStatus": "source-reviewed-concept; full handwriting audit pending",
+    "stepByStepExplanation": [
+      "低電阻的分支可令電流急增，導致過熱。",
+      "所以答案是「出現電阻極低的分支，令電流很大」。"
+    ],
+    "optionExplanations": {
+      "出現電阻極低的分支，令電流很大": "低電阻的分支可令電流急增，導致過熱。",
+      "出現電阻極高的分支": "高電阻不是短路的特徵。",
+      "所有電流必然消失": "短路並不表示電流消失。",
+      "電器必然正常運作": "短路可能損壞電路或引致火警。"
+    },
+    "memoryTips": [
+      "短路：低電阻、大電流。"
+    ],
+    "commonMistakes": [
+      "短路與斷路相反，並非沒有電流。"
+    ],
+    "relatedPractice": [
+      {
+        "question": "短路會令電線過熱的原因是甚麼？",
+        "answer": "電流過大。"
+      }
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-86-fuse",
+    "subject": "science",
+    "level": 13,
+    "type": "multiple-choice",
+    "question": "保險絲的主要保護原理是甚麼？",
+    "answer": "電流超過額定值時熔斷電路",
+    "options": [
+      "儲存電能",
+      "電流超過額定值時熔斷電路",
+      "增加電源電壓",
+      "令電流永久增大"
+    ],
+    "explanation": "電流過大時保險絲發熱熔斷，切斷電路。",
+    "topic": "8.6 家居用電",
+    "difficulty": "理解",
+    "knowledgeId": "science-86-fuse",
+    "source": "IMG_4695.jpeg.pdf PDF p.171",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        171
+      ],
+      "section": "8.6"
+    },
+    "verificationStatus": "source-reviewed-concept; full handwriting audit pending",
+    "stepByStepExplanation": [
+      "電流過大時保險絲發熱熔斷，切斷電路。",
+      "所以答案是「電流超過額定值時熔斷電路」。"
+    ],
+    "optionExplanations": {
+      "電流超過額定值時熔斷電路": "電流過大時保險絲發熱熔斷，切斷電路。",
+      "增加電源電壓": "保險絲不是升壓器。",
+      "令電流永久增大": "增大電流不能解釋其保護作用。",
+      "儲存電能": "保險絲不是儲能裝置。"
+    },
+    "memoryTips": [
+      "保險絲熔斷＝切斷電路。"
+    ],
+    "commonMistakes": [
+      "不要用不合額定值的保險絲。"
+    ],
+    "relatedPractice": [
+      {
+        "question": "保險絲熔斷後電路是否仍閉合？",
+        "answer": "否。"
+      }
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-86-breaker",
+    "subject": "science",
+    "level": 13,
+    "type": "multiple-choice",
+    "question": "斷路器與保險絲的主要分別之一是甚麼？",
+    "answer": "斷路器跳掣後可重設",
+    "options": [
+      "斷路器跳掣後可重設",
+      "斷路器只增加電壓",
+      "保險絲熔斷後可自行復原",
+      "兩者都不能截斷電流"
+    ],
+    "explanation": "斷路器在電流過大時切斷電流，排除故障後可重設。",
+    "topic": "8.6 家居用電",
+    "difficulty": "理解",
+    "knowledgeId": "science-86-breaker",
+    "source": "IMG_4695.jpeg.pdf PDF p.172",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        172
+      ],
+      "section": "8.6"
+    },
+    "verificationStatus": "source-reviewed-concept; full handwriting audit pending",
+    "stepByStepExplanation": [
+      "斷路器在電流過大時切斷電流，排除故障後可重設。",
+      "所以答案是「斷路器跳掣後可重設」。"
+    ],
+    "optionExplanations": {
+      "斷路器跳掣後可重設": "斷路器在電流過大時切斷電流，排除故障後可重設。",
+      "斷路器只增加電壓": "增加電壓不是其用途。",
+      "保險絲熔斷後可自行復原": "熔斷的保險絲須更換。",
+      "兩者都不能截斷電流": "兩者均用於切斷過大電流。"
+    },
+    "memoryTips": [
+      "保險絲熔斷；斷路器跳掣。"
+    ],
+    "commonMistakes": [
+      "故障未排除前不應自行反覆重設。"
+    ],
+    "relatedPractice": [
+      {
+        "question": "哪種安全裝置熔斷後需更換？",
+        "answer": "保險絲。"
+      }
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-86-earth",
+    "subject": "science",
+    "level": 13,
+    "type": "multiple-choice",
+    "question": "地線接駁金屬外殼的主要目的為何？",
+    "answer": "讓故障電流流向地面，減低觸電風險",
+    "options": [
+      "正常運作時代替火線供電",
+      "增加電器功率",
+      "令外殼變熱",
+      "讓故障電流流向地面，減低觸電風險"
+    ],
+    "explanation": "地線提供故障電流的安全路徑，減低金屬外殼帶電的危險。",
+    "topic": "8.6 家居用電",
+    "difficulty": "理解",
+    "knowledgeId": "science-86-earth",
+    "source": "IMG_4695.jpeg.pdf PDF p.176",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        176
+      ],
+      "section": "8.6"
+    },
+    "verificationStatus": "source-reviewed-concept; full handwriting audit pending",
+    "stepByStepExplanation": [
+      "地線提供故障電流的安全路徑，減低金屬外殼帶電的危險。",
+      "所以答案是「讓故障電流流向地面，減低觸電風險」。"
+    ],
+    "optionExplanations": {
+      "讓故障電流流向地面，減低觸電風險": "地線提供故障電流的安全路徑，減低金屬外殼帶電的危險。",
+      "正常運作時代替火線供電": "正常供電由火線和中線負責。",
+      "增加電器功率": "地線不是為增加功率。",
+      "令外殼變熱": "令外殼發熱不是安全目的。"
+    },
+    "memoryTips": [
+      "地線保護使用者。"
+    ],
+    "commonMistakes": [
+      "地線不是正常供電的替代線。"
+    ],
+    "relatedPractice": [
+      {
+        "question": "哪種電線與金屬外殼的安全保護有關？",
+        "answer": "地線。"
+      }
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-86-wet",
+    "subject": "science",
+    "level": 13,
+    "type": "multiple-choice",
+    "question": "以下哪項是安全用電習慣？",
+    "answer": "抹乾雙手才操作插頭或開關",
+    "options": [
+      "讓插座超負荷",
+      "讓水濺入電器",
+      "抹乾雙手才操作插頭或開關",
+      "濕手接觸插頭"
+    ],
+    "explanation": "保持雙手乾爽可減低觸電風險。",
+    "topic": "8.6 家居用電",
+    "difficulty": "理解",
+    "knowledgeId": "science-86-wet",
+    "source": "IMG_4695.jpeg.pdf PDF p.174",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        174
+      ],
+      "section": "8.6"
+    },
+    "verificationStatus": "source-reviewed-concept; full handwriting audit pending",
+    "stepByStepExplanation": [
+      "保持雙手乾爽可減低觸電風險。",
+      "所以答案是「抹乾雙手才操作插頭或開關」。"
+    ],
+    "optionExplanations": {
+      "抹乾雙手才操作插頭或開關": "保持雙手乾爽可減低觸電風險。",
+      "濕手接觸插頭": "濕手操作電器有觸電風險。",
+      "讓插座超負荷": "超負荷可能使電路過熱。",
+      "讓水濺入電器": "水進入電器可造成電氣危險。"
+    },
+    "memoryTips": [
+      "乾手、遠離水、避免超負荷。"
+    ],
+    "commonMistakes": [
+      "不自行維修市電設備。"
+    ],
+    "relatedPractice": [
+      {
+        "question": "發現電線損壞，應由誰處理？",
+        "answer": "合資格電業工程人員。"
+      }
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "science-86-fuse-load",
+    "subject": "science",
+    "level": 13,
+    "type": "multiple-choice",
+    "question": "一個額定13 A的拖板，同時接駁三個各需5 A的電器，總電流是多少？",
+    "answer": "15 A，超過13 A",
+    "options": [
+      "13 A，剛好等於額定值",
+      "15 A，超過13 A",
+      "5 A，低於13 A",
+      "10 A，低於13 A"
+    ],
+    "explanation": "並聯分支的電流相加：5+5+5=15 A。15 A大於13 A，超過額定值。",
+    "topic": "8.6 家居用電",
+    "difficulty": "理解",
+    "knowledgeId": "science-86-fuse-load",
+    "source": "IMG_4695.jpeg.pdf PDF p.234",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        234
+      ],
+      "section": "8.6"
+    },
+    "verificationStatus": "source-reviewed-concept; full handwriting audit pending",
+    "stepByStepExplanation": [
+      "並聯分支的電流相加：5+5+5=15 A。15 A大於13 A，超過額定值。",
+      "所以答案是「15 A，超過13 A」。"
+    ],
+    "optionExplanations": {
+      "15 A，超過13 A": "並聯分支的電流相加：5+5+5=15 A。15 A大於13 A，超過額定值。",
+      "5 A，低於13 A": "5 A只計了一個電器。",
+      "10 A，低於13 A": "10 A只計了兩個電器。",
+      "13 A，剛好等於額定值": "13 A是額定值，不是三個電器的總電流。"
+    },
+    "memoryTips": [
+      "主電流＝各分支電流之和。"
+    ],
+    "commonMistakes": [
+      "額定值不是實際總電流。"
+    ],
+    "relatedPractice": [
+      {
+        "question": "兩個各需4 A的電器同時運作，總電流是多少？",
+        "answer": "8 A。"
+      }
+    ],
+    "relatedPracticeIds": []
   }
 ]
