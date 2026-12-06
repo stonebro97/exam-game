@@ -7,7 +7,7 @@ const normalize = text => text.normalize('NFKC').replace(/[.!?,。？！、]/g, 
 
 export function gradeAnswer(q, answer) {
   if (q.type === 'ordering') return q.answer.every((item, index) => item === answer[index]);
-  if (q.type === 'dictation') return normalize(q.answer) === normalize(answer);
+  if (q.type === 'dictation' && !q.options) return normalize(q.answer) === normalize(answer);
   return q.answer === answer;
 }
 
@@ -19,7 +19,7 @@ export function answerControls(q, options, lang) {
     <p id="audio-status" role="status"></p>
     <button type="button" id="skip-audio" hidden>略過這道聆聽題</button>
   </div>` : '';
-  if (options) return audio + `<div class="answers" lang="${lang}">
+  if (options) return audio + `<div class="answers" lang="${q.type === 'dictation' ? 'ko' : lang}">
     ${options.map((option, i) => `<button class="answer" type="button"><span aria-hidden="true">${'ABCD'[i]}</span>${escape(option)}</button>`).join('')}
   </div>`;
   if (q.type === 'ordering') return `<div class="ordering">

@@ -3097,7 +3097,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聽錄音後，寫出自我介紹中的完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "저는 학생입니다.",
     "explanation": "는 標示主題；名詞後的 입니다 表示正式的「是」。",
     "topic": "自我介紹與身分",
@@ -3110,7 +3110,13 @@
         "학생：學生"
       ],
       "grammar": "는 標示主題；名詞後的 입니다 表示正式的「是」。"
-    }
+    },
+    "options": [
+      "저는 학생입니다.",
+      "저는 군인입니다.",
+      "저는 회사원입니다.",
+      "저는 선생님입니다."
+    ]
   },
   {
     "id": "k-112",
@@ -3413,7 +3419,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聽錄音後，寫出顧客提出請求的完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "이거 주세요.",
     "explanation": "이거 指近說話者的物件；名詞或指示代詞加 주세요 是禮貌的請求。",
     "topic": "物件、位置與購物",
@@ -3426,7 +3432,13 @@
         "주세요：請給我"
       ],
       "grammar": "이거 指近說話者的物件；名詞或指示代詞加 주세요 是禮貌的請求。"
-    }
+    },
+    "options": [
+      "이거 주세요.",
+      "그거 주세요.",
+      "저거 주세요.",
+      "이거 있어요."
+    ]
   },
   {
     "id": "k-124",
@@ -3691,7 +3703,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "중국",
     "explanation": "중국 是「中國」。",
     "topic": "自我介紹與身分",
@@ -3704,7 +3716,13 @@
         "중국：中國"
       ],
       "grammar": "중국 是「中國」。"
-    }
+    },
+    "options": [
+      "중국",
+      "일본",
+      "미국",
+      "한국"
+    ]
   },
   {
     "id": "ko-nationality-2-mc",
@@ -3766,7 +3784,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "일본",
     "explanation": "일본 是「日本」。",
     "topic": "自我介紹與身分",
@@ -3779,7 +3797,13 @@
         "일본：日本"
       ],
       "grammar": "일본 是「日本」。"
-    }
+    },
+    "options": [
+      "일본",
+      "미국",
+      "한국",
+      "프랑스"
+    ]
   },
   {
     "id": "ko-nationality-3-mc",
@@ -3841,7 +3865,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "미국",
     "explanation": "미국 是「美國」。",
     "topic": "自我介紹與身分",
@@ -3854,7 +3878,13 @@
         "미국：美國"
       ],
       "grammar": "미국 是「美國」。"
-    }
+    },
+    "options": [
+      "미국",
+      "한국",
+      "프랑스",
+      "독일"
+    ]
   },
   {
     "id": "ko-nationality-4-mc",
@@ -3916,7 +3946,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "한국",
     "explanation": "한국 是「韓國」。",
     "topic": "自我介紹與身分",
@@ -3929,7 +3959,13 @@
         "한국：韓國"
       ],
       "grammar": "한국 是「韓國」。"
-    }
+    },
+    "options": [
+      "한국",
+      "프랑스",
+      "독일",
+      "호주"
+    ]
   },
   {
     "id": "ko-nationality-5-mc",
@@ -3991,7 +4027,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "프랑스",
     "explanation": "프랑스 是「法國」。",
     "topic": "自我介紹與身分",
@@ -4004,7 +4040,13 @@
         "프랑스：法國"
       ],
       "grammar": "프랑스 是「法國」。"
-    }
+    },
+    "options": [
+      "프랑스",
+      "독일",
+      "호주",
+      "영국"
+    ]
   },
   {
     "id": "ko-nationality-6-mc",
@@ -4066,7 +4108,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "독일",
     "explanation": "독일 是「德國」。",
     "topic": "自我介紹與身分",
@@ -4079,7 +4121,13 @@
         "독일：德國"
       ],
       "grammar": "독일 是「德國」。"
-    }
+    },
+    "options": [
+      "독일",
+      "호주",
+      "영국",
+      "캐나다"
+    ]
   },
   {
     "id": "ko-nationality-7-mc",
@@ -4141,7 +4189,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "호주",
     "explanation": "호주 是「澳洲」。",
     "topic": "自我介紹與身分",
@@ -4154,7 +4202,13 @@
         "호주：澳洲"
       ],
       "grammar": "호주 是「澳洲」。"
-    }
+    },
+    "options": [
+      "호주",
+      "영국",
+      "캐나다",
+      "인도"
+    ]
   },
   {
     "id": "ko-nationality-8-mc",
@@ -4216,7 +4270,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "영국",
     "explanation": "영국 是「英國」。",
     "topic": "自我介紹與身分",
@@ -4229,7 +4283,13 @@
         "영국：英國"
       ],
       "grammar": "영국 是「英國」。"
-    }
+    },
+    "options": [
+      "영국",
+      "캐나다",
+      "인도",
+      "러시아"
+    ]
   },
   {
     "id": "ko-nationality-9-mc",
@@ -4291,7 +4351,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "캐나다",
     "explanation": "캐나다 是「加拿大」。",
     "topic": "自我介紹與身分",
@@ -4304,7 +4364,13 @@
         "캐나다：加拿大"
       ],
       "grammar": "캐나다 是「加拿大」。"
-    }
+    },
+    "options": [
+      "캐나다",
+      "인도",
+      "러시아",
+      "파키스탄"
+    ]
   },
   {
     "id": "ko-nationality-10-mc",
@@ -4366,7 +4432,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "인도",
     "explanation": "인도 是「印度」。",
     "topic": "自我介紹與身分",
@@ -4379,7 +4445,13 @@
         "인도：印度"
       ],
       "grammar": "인도 是「印度」。"
-    }
+    },
+    "options": [
+      "인도",
+      "러시아",
+      "파키스탄",
+      "중국"
+    ]
   },
   {
     "id": "ko-nationality-11-mc",
@@ -4441,7 +4513,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "러시아",
     "explanation": "러시아 是「俄羅斯」。",
     "topic": "自我介紹與身分",
@@ -4454,7 +4526,13 @@
         "러시아：俄羅斯"
       ],
       "grammar": "러시아 是「俄羅斯」。"
-    }
+    },
+    "options": [
+      "러시아",
+      "파키스탄",
+      "중국",
+      "일본"
+    ]
   },
   {
     "id": "ko-nationality-12-mc",
@@ -4516,7 +4594,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "파키스탄",
     "explanation": "파키스탄 是「巴基斯坦」。",
     "topic": "自我介紹與身分",
@@ -4529,7 +4607,13 @@
         "파키스탄：巴基斯坦"
       ],
       "grammar": "파키스탄 是「巴基斯坦」。"
-    }
+    },
+    "options": [
+      "파키스탄",
+      "중국",
+      "일본",
+      "미국"
+    ]
   },
   {
     "id": "ko-occupation-1-mc",
@@ -4591,7 +4675,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "가수",
     "explanation": "가수 是「歌手」。",
     "topic": "自我介紹與身分",
@@ -4604,7 +4688,13 @@
         "가수：歌手"
       ],
       "grammar": "가수 是「歌手」。"
-    }
+    },
+    "options": [
+      "가수",
+      "군인",
+      "기자",
+      "선생님"
+    ]
   },
   {
     "id": "ko-occupation-2-mc",
@@ -4666,7 +4756,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "군인",
     "explanation": "군인 是「軍人」。",
     "topic": "自我介紹與身分",
@@ -4679,7 +4769,13 @@
         "군인：軍人"
       ],
       "grammar": "군인 是「軍人」。"
-    }
+    },
+    "options": [
+      "군인",
+      "기자",
+      "선생님",
+      "요리사"
+    ]
   },
   {
     "id": "ko-occupation-3-mc",
@@ -4741,7 +4837,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "기자",
     "explanation": "기자 是「記者」。",
     "topic": "自我介紹與身分",
@@ -4754,7 +4850,13 @@
         "기자：記者"
       ],
       "grammar": "기자 是「記者」。"
-    }
+    },
+    "options": [
+      "기자",
+      "선생님",
+      "요리사",
+      "의사"
+    ]
   },
   {
     "id": "ko-occupation-4-mc",
@@ -4816,7 +4918,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "선생님",
     "explanation": "선생님 是「老師」。",
     "topic": "自我介紹與身分",
@@ -4829,7 +4931,13 @@
         "선생님：老師"
       ],
       "grammar": "선생님 是「老師」。"
-    }
+    },
+    "options": [
+      "선생님",
+      "요리사",
+      "의사",
+      "학생"
+    ]
   },
   {
     "id": "ko-occupation-5-mc",
@@ -4891,7 +4999,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "요리사",
     "explanation": "요리사 是「廚師」。",
     "topic": "自我介紹與身分",
@@ -4904,7 +5012,13 @@
         "요리사：廚師"
       ],
       "grammar": "요리사 是「廚師」。"
-    }
+    },
+    "options": [
+      "요리사",
+      "의사",
+      "학생",
+      "회사원"
+    ]
   },
   {
     "id": "ko-occupation-6-mc",
@@ -4966,7 +5080,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "의사",
     "explanation": "의사 是「醫生」。",
     "topic": "自我介紹與身分",
@@ -4979,7 +5093,13 @@
         "의사：醫生"
       ],
       "grammar": "의사 是「醫生」。"
-    }
+    },
+    "options": [
+      "의사",
+      "학생",
+      "회사원",
+      "주부"
+    ]
   },
   {
     "id": "ko-occupation-7-mc",
@@ -5041,7 +5161,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "학생",
     "explanation": "학생 是「學生」。",
     "topic": "自我介紹與身分",
@@ -5054,7 +5174,13 @@
         "학생：學生"
       ],
       "grammar": "학생 是「學生」。"
-    }
+    },
+    "options": [
+      "학생",
+      "회사원",
+      "주부",
+      "가수"
+    ]
   },
   {
     "id": "ko-occupation-8-mc",
@@ -5116,7 +5242,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "회사원",
     "explanation": "회사원 是「公司職員」。",
     "topic": "自我介紹與身分",
@@ -5129,7 +5255,13 @@
         "회사원：公司職員"
       ],
       "grammar": "회사원 是「公司職員」。"
-    }
+    },
+    "options": [
+      "회사원",
+      "주부",
+      "가수",
+      "군인"
+    ]
   },
   {
     "id": "ko-occupation-9-mc",
@@ -5191,7 +5323,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "주부",
     "explanation": "주부 是「家庭主婦」。",
     "topic": "自我介紹與身分",
@@ -5204,7 +5336,13 @@
         "주부：家庭主婦"
       ],
       "grammar": "주부 是「家庭主婦」。"
-    }
+    },
+    "options": [
+      "주부",
+      "가수",
+      "군인",
+      "기자"
+    ]
   },
   {
     "id": "ko-objects-1-mc",
@@ -5266,7 +5404,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "가방",
     "explanation": "가방 是「書包」。",
     "topic": "物件、位置與購物",
@@ -5279,7 +5417,13 @@
         "가방：書包"
       ],
       "grammar": "가방 是「書包」。"
-    }
+    },
+    "options": [
+      "가방",
+      "공책",
+      "볼펜",
+      "연필"
+    ]
   },
   {
     "id": "ko-objects-2-mc",
@@ -5341,7 +5485,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "공책",
     "explanation": "공책 是「筆記本」。",
     "topic": "物件、位置與購物",
@@ -5354,7 +5498,13 @@
         "공책：筆記本"
       ],
       "grammar": "공책 是「筆記本」。"
-    }
+    },
+    "options": [
+      "공책",
+      "볼펜",
+      "연필",
+      "의자"
+    ]
   },
   {
     "id": "ko-objects-3-mc",
@@ -5416,7 +5566,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "볼펜",
     "explanation": "볼펜 是「原子筆」。",
     "topic": "物件、位置與購物",
@@ -5429,7 +5579,13 @@
         "볼펜：原子筆"
       ],
       "grammar": "볼펜 是「原子筆」。"
-    }
+    },
+    "options": [
+      "볼펜",
+      "연필",
+      "의자",
+      "지우개"
+    ]
   },
   {
     "id": "ko-objects-4-mc",
@@ -5491,7 +5647,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "연필",
     "explanation": "연필 是「鉛筆」。",
     "topic": "物件、位置與購物",
@@ -5504,7 +5660,13 @@
         "연필：鉛筆"
       ],
       "grammar": "연필 是「鉛筆」。"
-    }
+    },
+    "options": [
+      "연필",
+      "의자",
+      "지우개",
+      "책"
+    ]
   },
   {
     "id": "ko-objects-5-mc",
@@ -5566,7 +5728,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "의자",
     "explanation": "의자 是「椅子」。",
     "topic": "物件、位置與購物",
@@ -5579,7 +5741,13 @@
         "의자：椅子"
       ],
       "grammar": "의자 是「椅子」。"
-    }
+    },
+    "options": [
+      "의자",
+      "지우개",
+      "책",
+      "책상"
+    ]
   },
   {
     "id": "ko-objects-6-mc",
@@ -5641,7 +5809,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "지우개",
     "explanation": "지우개 是「橡皮擦」。",
     "topic": "物件、位置與購物",
@@ -5654,7 +5822,13 @@
         "지우개：橡皮擦"
       ],
       "grammar": "지우개 是「橡皮擦」。"
-    }
+    },
+    "options": [
+      "지우개",
+      "책",
+      "책상",
+      "모자"
+    ]
   },
   {
     "id": "ko-objects-7-mc",
@@ -5716,7 +5890,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "책",
     "explanation": "책 是「書本」。",
     "topic": "物件、位置與購物",
@@ -5729,7 +5903,13 @@
         "책：書本"
       ],
       "grammar": "책 是「書本」。"
-    }
+    },
+    "options": [
+      "책",
+      "책상",
+      "모자",
+      "사전"
+    ]
   },
   {
     "id": "ko-objects-8-mc",
@@ -5791,7 +5971,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "책상",
     "explanation": "책상 是「書桌」。",
     "topic": "物件、位置與購物",
@@ -5804,7 +5984,13 @@
         "책상：書桌"
       ],
       "grammar": "책상 是「書桌」。"
-    }
+    },
+    "options": [
+      "책상",
+      "모자",
+      "사전",
+      "시계"
+    ]
   },
   {
     "id": "ko-objects-9-mc",
@@ -5866,7 +6052,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "모자",
     "explanation": "모자 是「帽子」。",
     "topic": "物件、位置與購物",
@@ -5879,7 +6065,13 @@
         "모자：帽子"
       ],
       "grammar": "모자 是「帽子」。"
-    }
+    },
+    "options": [
+      "모자",
+      "사전",
+      "시계",
+      "신문"
+    ]
   },
   {
     "id": "ko-objects-10-mc",
@@ -5941,7 +6133,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "사전",
     "explanation": "사전 是「字典」。",
     "topic": "物件、位置與購物",
@@ -5954,7 +6146,13 @@
         "사전：字典"
       ],
       "grammar": "사전 是「字典」。"
-    }
+    },
+    "options": [
+      "사전",
+      "시계",
+      "신문",
+      "안경"
+    ]
   },
   {
     "id": "ko-objects-11-mc",
@@ -6016,7 +6214,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "시계",
     "explanation": "시계 是「時鐘」。",
     "topic": "物件、位置與購物",
@@ -6029,7 +6227,13 @@
         "시계：時鐘"
       ],
       "grammar": "시계 是「時鐘」。"
-    }
+    },
+    "options": [
+      "시계",
+      "신문",
+      "안경",
+      "우산"
+    ]
   },
   {
     "id": "ko-objects-12-mc",
@@ -6091,7 +6295,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "신문",
     "explanation": "신문 是「報紙」。",
     "topic": "物件、位置與購物",
@@ -6104,7 +6308,13 @@
         "신문：報紙"
       ],
       "grammar": "신문 是「報紙」。"
-    }
+    },
+    "options": [
+      "신문",
+      "안경",
+      "우산",
+      "카메라"
+    ]
   },
   {
     "id": "ko-objects-13-mc",
@@ -6166,7 +6376,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "안경",
     "explanation": "안경 是「眼鏡」。",
     "topic": "物件、位置與購物",
@@ -6179,7 +6389,13 @@
         "안경：眼鏡"
       ],
       "grammar": "안경 是「眼鏡」。"
-    }
+    },
+    "options": [
+      "안경",
+      "우산",
+      "카메라",
+      "휴대폰"
+    ]
   },
   {
     "id": "ko-objects-14-mc",
@@ -6241,7 +6457,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "우산",
     "explanation": "우산 是「雨傘」。",
     "topic": "物件、位置與購物",
@@ -6254,7 +6470,13 @@
         "우산：雨傘"
       ],
       "grammar": "우산 是「雨傘」。"
-    }
+    },
+    "options": [
+      "우산",
+      "카메라",
+      "휴대폰",
+      "전자사전"
+    ]
   },
   {
     "id": "ko-objects-15-mc",
@@ -6316,7 +6538,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "카메라",
     "explanation": "카메라 是「相機」。",
     "topic": "物件、位置與購物",
@@ -6329,7 +6551,13 @@
         "카메라：相機"
       ],
       "grammar": "카메라 是「相機」。"
-    }
+    },
+    "options": [
+      "카메라",
+      "휴대폰",
+      "전자사전",
+      "지도"
+    ]
   },
   {
     "id": "ko-objects-16-mc",
@@ -6391,7 +6619,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "휴대폰",
     "explanation": "휴대폰 是「手機」。",
     "topic": "物件、位置與購物",
@@ -6404,7 +6632,13 @@
         "휴대폰：手機"
       ],
       "grammar": "휴대폰 是「手機」。"
-    }
+    },
+    "options": [
+      "휴대폰",
+      "전자사전",
+      "지도",
+      "필통"
+    ]
   },
   {
     "id": "ko-objects-17-mc",
@@ -6466,7 +6700,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "전자사전",
     "explanation": "전자사전 是「電子字典」。",
     "topic": "物件、位置與購物",
@@ -6479,7 +6713,13 @@
         "전자사전：電子字典"
       ],
       "grammar": "전자사전 是「電子字典」。"
-    }
+    },
+    "options": [
+      "전자사전",
+      "지도",
+      "필통",
+      "잡지"
+    ]
   },
   {
     "id": "ko-objects-18-mc",
@@ -6541,7 +6781,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "지도",
     "explanation": "지도 是「地圖」。",
     "topic": "物件、位置與購物",
@@ -6554,7 +6794,13 @@
         "지도：地圖"
       ],
       "grammar": "지도 是「地圖」。"
-    }
+    },
+    "options": [
+      "지도",
+      "필통",
+      "잡지",
+      "지갑"
+    ]
   },
   {
     "id": "ko-objects-19-mc",
@@ -6616,7 +6862,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "필통",
     "explanation": "필통 是「筆袋」。",
     "topic": "物件、位置與購物",
@@ -6629,7 +6875,13 @@
         "필통：筆袋"
       ],
       "grammar": "필통 是「筆袋」。"
-    }
+    },
+    "options": [
+      "필통",
+      "잡지",
+      "지갑",
+      "자"
+    ]
   },
   {
     "id": "ko-objects-20-mc",
@@ -6691,7 +6943,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "잡지",
     "explanation": "잡지 是「雜誌」。",
     "topic": "物件、位置與購物",
@@ -6704,7 +6956,13 @@
         "잡지：雜誌"
       ],
       "grammar": "잡지 是「雜誌」。"
-    }
+    },
+    "options": [
+      "잡지",
+      "지갑",
+      "자",
+      "교통카드"
+    ]
   },
   {
     "id": "ko-objects-21-mc",
@@ -6766,7 +7024,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "지갑",
     "explanation": "지갑 是「錢包」。",
     "topic": "物件、位置與購物",
@@ -6779,7 +7037,13 @@
         "지갑：錢包"
       ],
       "grammar": "지갑 是「錢包」。"
-    }
+    },
+    "options": [
+      "지갑",
+      "자",
+      "교통카드",
+      "휴지"
+    ]
   },
   {
     "id": "ko-objects-22-mc",
@@ -6841,7 +7105,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "자",
     "explanation": "자 是「尺」。",
     "topic": "物件、位置與購物",
@@ -6854,7 +7118,13 @@
         "자：尺"
       ],
       "grammar": "자 是「尺」。"
-    }
+    },
+    "options": [
+      "자",
+      "교통카드",
+      "휴지",
+      "물"
+    ]
   },
   {
     "id": "ko-objects-23-mc",
@@ -6916,7 +7186,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "교통카드",
     "explanation": "교통카드 是「交通卡」。",
     "topic": "物件、位置與購物",
@@ -6929,7 +7199,13 @@
         "교통카드：交通卡"
       ],
       "grammar": "교통카드 是「交通卡」。"
-    }
+    },
+    "options": [
+      "교통카드",
+      "휴지",
+      "물",
+      "콜라"
+    ]
   },
   {
     "id": "ko-objects-24-mc",
@@ -6991,7 +7267,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "휴지",
     "explanation": "휴지 是「紙巾」。",
     "topic": "物件、位置與購物",
@@ -7004,7 +7280,13 @@
         "휴지：紙巾"
       ],
       "grammar": "휴지 是「紙巾」。"
-    }
+    },
+    "options": [
+      "휴지",
+      "물",
+      "콜라",
+      "주스"
+    ]
   },
   {
     "id": "ko-objects-25-mc",
@@ -7066,7 +7348,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "물",
     "explanation": "물 是「水」。",
     "topic": "物件、位置與購物",
@@ -7079,7 +7361,13 @@
         "물：水"
       ],
       "grammar": "물 是「水」。"
-    }
+    },
+    "options": [
+      "물",
+      "콜라",
+      "주스",
+      "텔레비전"
+    ]
   },
   {
     "id": "ko-objects-26-mc",
@@ -7141,7 +7429,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "콜라",
     "explanation": "콜라 是「可樂」。",
     "topic": "物件、位置與購物",
@@ -7154,7 +7442,13 @@
         "콜라：可樂"
       ],
       "grammar": "콜라 是「可樂」。"
-    }
+    },
+    "options": [
+      "콜라",
+      "주스",
+      "텔레비전",
+      "침대"
+    ]
   },
   {
     "id": "ko-objects-27-mc",
@@ -7216,7 +7510,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "주스",
     "explanation": "주스 是「果汁」。",
     "topic": "物件、位置與購物",
@@ -7229,7 +7523,13 @@
         "주스：果汁"
       ],
       "grammar": "주스 是「果汁」。"
-    }
+    },
+    "options": [
+      "주스",
+      "텔레비전",
+      "침대",
+      "냉장고"
+    ]
   },
   {
     "id": "ko-objects-28-mc",
@@ -7291,7 +7591,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "텔레비전",
     "explanation": "텔레비전 是「電視」。",
     "topic": "物件、位置與購物",
@@ -7304,7 +7604,13 @@
         "텔레비전：電視"
       ],
       "grammar": "텔레비전 是「電視」。"
-    }
+    },
+    "options": [
+      "텔레비전",
+      "침대",
+      "냉장고",
+      "컴퓨터"
+    ]
   },
   {
     "id": "ko-objects-29-mc",
@@ -7366,7 +7672,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "침대",
     "explanation": "침대 是「床」。",
     "topic": "物件、位置與購物",
@@ -7379,7 +7685,13 @@
         "침대：床"
       ],
       "grammar": "침대 是「床」。"
-    }
+    },
+    "options": [
+      "침대",
+      "냉장고",
+      "컴퓨터",
+      "창문"
+    ]
   },
   {
     "id": "ko-objects-30-mc",
@@ -7441,7 +7753,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "냉장고",
     "explanation": "냉장고 是「雪櫃」。",
     "topic": "物件、位置與購物",
@@ -7454,7 +7766,13 @@
         "냉장고：雪櫃"
       ],
       "grammar": "냉장고 是「雪櫃」。"
-    }
+    },
+    "options": [
+      "냉장고",
+      "컴퓨터",
+      "창문",
+      "칠판"
+    ]
   },
   {
     "id": "ko-objects-31-mc",
@@ -7516,7 +7834,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "컴퓨터",
     "explanation": "컴퓨터 是「電腦」。",
     "topic": "物件、位置與購物",
@@ -7529,7 +7847,13 @@
         "컴퓨터：電腦"
       ],
       "grammar": "컴퓨터 是「電腦」。"
-    }
+    },
+    "options": [
+      "컴퓨터",
+      "창문",
+      "칠판",
+      "가방"
+    ]
   },
   {
     "id": "ko-objects-32-mc",
@@ -7591,7 +7915,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "창문",
     "explanation": "창문 是「窗戶」。",
     "topic": "物件、位置與購物",
@@ -7604,7 +7928,13 @@
         "창문：窗戶"
       ],
       "grammar": "창문 是「窗戶」。"
-    }
+    },
+    "options": [
+      "창문",
+      "칠판",
+      "가방",
+      "공책"
+    ]
   },
   {
     "id": "ko-objects-33-mc",
@@ -7666,7 +7996,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "칠판",
     "explanation": "칠판 是「黑板」。",
     "topic": "物件、位置與購物",
@@ -7679,7 +8009,13 @@
         "칠판：黑板"
       ],
       "grammar": "칠판 是「黑板」。"
-    }
+    },
+    "options": [
+      "칠판",
+      "가방",
+      "공책",
+      "볼펜"
+    ]
   },
   {
     "id": "ko-culture-1-mc",
@@ -7722,7 +8058,8 @@
     "options": [
       "抓背器",
       "傳統小矮桌",
-      "竹夫人"
+      "竹夫人",
+      "筆袋"
     ],
     "korean": {
       "transcript": "효자손",
@@ -7739,7 +8076,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "효자손",
     "explanation": "효자손 是「抓背器」。",
     "topic": "物件、位置與購物",
@@ -7752,7 +8089,13 @@
         "효자손：抓背器"
       ],
       "grammar": "효자손 是「抓背器」。"
-    }
+    },
+    "options": [
+      "효자손",
+      "소반",
+      "죽부인",
+      "필통"
+    ]
   },
   {
     "id": "ko-culture-2-mc",
@@ -7795,7 +8138,8 @@
     "options": [
       "傳統小矮桌",
       "竹夫人",
-      "抓背器"
+      "抓背器",
+      "筆袋"
     ],
     "korean": {
       "transcript": "소반",
@@ -7812,7 +8156,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "소반",
     "explanation": "소반 是「傳統小矮桌」。",
     "topic": "物件、位置與購物",
@@ -7825,7 +8169,13 @@
         "소반：傳統小矮桌"
       ],
       "grammar": "소반 是「傳統小矮桌」。"
-    }
+    },
+    "options": [
+      "소반",
+      "죽부인",
+      "필통",
+      "효자손"
+    ]
   },
   {
     "id": "ko-culture-3-mc",
@@ -7868,7 +8218,8 @@
     "options": [
       "竹夫人",
       "抓背器",
-      "傳統小矮桌"
+      "傳統小矮桌",
+      "筆袋"
     ],
     "korean": {
       "transcript": "죽부인",
@@ -7885,7 +8236,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入韓文。",
+    "question": "聆聽韓文，選出你聽到的詞語。",
     "answer": "죽부인",
     "explanation": "죽부인 是「竹夫人」。",
     "topic": "物件、位置與購物",
@@ -7898,7 +8249,13 @@
         "죽부인：竹夫人"
       ],
       "grammar": "죽부인 是「竹夫人」。"
-    }
+    },
+    "options": [
+      "죽부인",
+      "필통",
+      "효자손",
+      "소반"
+    ]
   },
   {
     "id": "ko-greeting-mc",
@@ -7930,7 +8287,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "만나서 반가워요.",
     "explanation": "初次見面可用 만나서 반가워요。",
     "topic": "自我介紹與身分",
@@ -7941,7 +8298,13 @@
       "translation": "很高興認識你。",
       "vocabulary": [],
       "grammar": "初次見面可用 만나서 반가워요。"
-    }
+    },
+    "options": [
+      "만나서 반가워요.",
+      "처음 뵙겠습니다.",
+      "안녕히 가세요.",
+      "정말 고맙습니다."
+    ]
   },
   {
     "id": "ko-farewell-stay-mc",
@@ -7973,7 +8336,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "안녕히 계세요.",
     "explanation": "계세요 指對方留下。",
     "topic": "自我介紹與身分",
@@ -7984,7 +8347,13 @@
       "translation": "再見（對留下的人說）。",
       "vocabulary": [],
       "grammar": "계세요 指對方留下。"
-    }
+    },
+    "options": [
+      "안녕히 계세요.",
+      "안녕히 가세요.",
+      "어서 오세요.",
+      "다음에 봐요."
+    ]
   },
   {
     "id": "ko-farewell-leave-mc",
@@ -8016,7 +8385,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "안녕히 가세요.",
     "explanation": "가세요 指對方離開。",
     "topic": "自我介紹與身分",
@@ -8027,7 +8396,13 @@
       "translation": "再見（對離開的人說）。",
       "vocabulary": [],
       "grammar": "가세요 指對方離開。"
-    }
+    },
+    "options": [
+      "안녕히 가세요.",
+      "안녕히 계세요.",
+      "어서 오세요.",
+      "다음에 봐요."
+    ]
   },
   {
     "id": "ko-topic-vowel-mc",
@@ -8060,7 +8435,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "저는 학생이에요.",
     "explanation": "저 無收音，用 는。",
     "topic": "自我介紹與身分",
@@ -8071,7 +8446,13 @@
       "translation": "我是學生。",
       "vocabulary": [],
       "grammar": "저 無收音，用 는。"
-    }
+    },
+    "options": [
+      "저는 학생이에요.",
+      "저는 의사예요.",
+      "저는 선생님이에요.",
+      "저는 학생이 아니에요."
+    ]
   },
   {
     "id": "ko-topic-final-mc",
@@ -8104,7 +8485,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "학생은 한국 사람이에요.",
     "explanation": "학생 有收音，用 은。",
     "topic": "自我介紹與身分",
@@ -8115,7 +8496,13 @@
       "translation": "學生是韓國人。",
       "vocabulary": [],
       "grammar": "학생 有收音，用 은。"
-    }
+    },
+    "options": [
+      "학생은 한국 사람이에요.",
+      "선생님은 한국 사람이에요.",
+      "학생은 일본 사람이에요.",
+      "학생은 중국 사람이에요."
+    ]
   },
   {
     "id": "ko-copula-final-mc",
@@ -8148,7 +8535,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "저는 기자가 아니라 학생이에요.",
     "explanation": "학생 有收音，用 이에요。",
     "topic": "自我介紹與身分",
@@ -8159,7 +8546,13 @@
       "translation": "我不是記者，而是學生。",
       "vocabulary": [],
       "grammar": "학생 有收音，用 이에요。"
-    }
+    },
+    "options": [
+      "저는 기자가 아니라 학생이에요.",
+      "저는 학생이 아니라 기자예요.",
+      "저는 기자가 아니라 선생님이에요.",
+      "저는 군인이 아니라 학생이에요."
+    ]
   },
   {
     "id": "ko-copula-vowel-mc",
@@ -8192,7 +8585,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "저는 의사예요.",
     "explanation": "의사 無收音，用 예요。",
     "topic": "自我介紹與身分",
@@ -8203,7 +8596,13 @@
       "translation": "我是醫生。",
       "vocabulary": [],
       "grammar": "의사 無收音，用 예요。"
-    }
+    },
+    "options": [
+      "저는 의사예요.",
+      "저는 학생이에요.",
+      "저는 요리사예요.",
+      "저는 기자예요."
+    ]
   },
   {
     "id": "ko-formal-mc",
@@ -8236,7 +8635,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "저는 군인입니다.",
     "explanation": "입니다 是正式禮貌肯定句結尾。",
     "topic": "自我介紹與身分",
@@ -8247,7 +8646,13 @@
       "translation": "我是軍人。",
       "vocabulary": [],
       "grammar": "입니다 是正式禮貌肯定句結尾。"
-    }
+    },
+    "options": [
+      "저는 군인입니다.",
+      "저는 학생입니다.",
+      "저는 회사원입니다.",
+      "저는 선생님입니다."
+    ]
   },
   {
     "id": "ko-formal-question-mc",
@@ -8280,7 +8685,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "학생입니까?",
     "explanation": "입니까 用於正式疑問句。",
     "topic": "自我介紹與身分",
@@ -8291,7 +8696,13 @@
       "translation": "是學生嗎？",
       "vocabulary": [],
       "grammar": "입니까 用於正式疑問句。"
-    }
+    },
+    "options": [
+      "학생입니까?",
+      "군인입니까?",
+      "의사입니까?",
+      "회사원입니까?"
+    ]
   },
   {
     "id": "ko-negative-final-mc",
@@ -8324,7 +8735,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "저는 학생이 아닙니다.",
     "explanation": "학생 有收音，否定句使用 이 아닙니다。",
     "topic": "自我介紹與身分",
@@ -8335,7 +8746,13 @@
       "translation": "我不是學生。",
       "vocabulary": [],
       "grammar": "학생 有收音，否定句使用 이 아닙니다。"
-    }
+    },
+    "options": [
+      "저는 학생이 아닙니다.",
+      "저는 군인이 아닙니다.",
+      "저는 학생입니다.",
+      "저는 선생님이 아닙니다."
+    ]
   },
   {
     "id": "ko-negative-vowel-mc",
@@ -8368,7 +8785,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "저는 의사가 아닙니다.",
     "explanation": "의사 無收音，使用 가 아닙니다。",
     "topic": "自我介紹與身分",
@@ -8379,7 +8796,13 @@
       "translation": "我不是醫生。",
       "vocabulary": [],
       "grammar": "의사 無收音，使用 가 아닙니다。"
-    }
+    },
+    "options": [
+      "저는 의사가 아닙니다.",
+      "저는 의사입니다.",
+      "저는 기자가 아닙니다.",
+      "저는 학생이 아닙니다."
+    ]
   },
   {
     "id": "ko-exist-final-mc",
@@ -8412,7 +8835,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "우산이 있어요.",
     "explanation": "우산 有收音，用 이。",
     "topic": "物件、位置與購物",
@@ -8423,7 +8846,13 @@
       "translation": "有雨傘。",
       "vocabulary": [],
       "grammar": "우산 有收音，用 이。"
-    }
+    },
+    "options": [
+      "우산이 있어요.",
+      "우산이 없어요.",
+      "연필이 있어요.",
+      "책이 있어요."
+    ]
   },
   {
     "id": "ko-exist-vowel-mc",
@@ -8456,7 +8885,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "의자가 있어요.",
     "explanation": "의자 無收音，用 가。",
     "topic": "物件、位置與購物",
@@ -8467,7 +8896,13 @@
       "translation": "有椅子。",
       "vocabulary": [],
       "grammar": "의자 無收音，用 가。"
-    }
+    },
+    "options": [
+      "의자가 있어요.",
+      "의자가 없어요.",
+      "책상이 있어요.",
+      "지우개가 있어요."
+    ]
   },
   {
     "id": "ko-absence-mc",
@@ -8499,7 +8934,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "책이 없어요.",
     "explanation": "없어요 表示沒有；있어요 表示有。",
     "topic": "物件、位置與購物",
@@ -8510,7 +8945,13 @@
       "translation": "沒有書本。",
       "vocabulary": [],
       "grammar": "없어요 表示沒有；있어요 表示有。"
-    }
+    },
+    "options": [
+      "책이 없어요.",
+      "책이 있어요.",
+      "공책이 없어요.",
+      "연필이 없어요."
+    ]
   },
   {
     "id": "ko-near-mc",
@@ -8542,7 +8983,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "이거는 책이에요.",
     "explanation": "이거 指靠近說話者的東西。",
     "topic": "物件、位置與購物",
@@ -8553,7 +8994,13 @@
       "translation": "這是書本。",
       "vocabulary": [],
       "grammar": "이거 指靠近說話者的東西。"
-    }
+    },
+    "options": [
+      "이거는 책이에요.",
+      "그거는 책이에요.",
+      "저거는 책이에요.",
+      "이거는 공책이에요."
+    ]
   },
   {
     "id": "ko-listener-mc",
@@ -8585,7 +9032,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "그거는 책이에요.",
     "explanation": "그거 指靠近聽話者的東西。",
     "topic": "物件、位置與購物",
@@ -8596,7 +9043,13 @@
       "translation": "那是書本。",
       "vocabulary": [],
       "grammar": "그거 指靠近聽話者的東西。"
-    }
+    },
+    "options": [
+      "그거는 책이에요.",
+      "이거는 책이에요.",
+      "저거는 책이에요.",
+      "그거는 공책이에요."
+    ]
   },
   {
     "id": "ko-far-mc",
@@ -8628,7 +9081,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "저거는 책이에요.",
     "explanation": "저거 指遠離雙方的東西。",
     "topic": "物件、位置與購物",
@@ -8639,7 +9092,13 @@
       "translation": "那邊的是書本。",
       "vocabulary": [],
       "grammar": "저거 指遠離雙方的東西。"
-    }
+    },
+    "options": [
+      "저거는 책이에요.",
+      "이거는 책이에요.",
+      "그거는 책이에요.",
+      "저거는 공책이에요."
+    ]
   },
   {
     "id": "ko-request-mc",
@@ -8671,7 +9130,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "책 주세요.",
     "explanation": "名詞後加 주세요 表示請給我。",
     "topic": "物件、位置與購物",
@@ -8682,7 +9141,13 @@
       "translation": "請給我書本。",
       "vocabulary": [],
       "grammar": "名詞後加 주세요 表示請給我。"
-    }
+    },
+    "options": [
+      "책 주세요.",
+      "공책 주세요.",
+      "연필 주세요.",
+      "책이 있어요."
+    ]
   },
   {
     "id": "ko-and-hago-mc",
@@ -8714,7 +9179,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "지우개하고 연필 주세요.",
     "explanation": "하고 連接兩個名詞，不受收音限制。",
     "topic": "物件、位置與購物",
@@ -8725,7 +9190,13 @@
       "translation": "請給我橡皮擦和鉛筆。",
       "vocabulary": [],
       "grammar": "하고 連接兩個名詞，不受收音限制。"
-    }
+    },
+    "options": [
+      "지우개하고 연필 주세요.",
+      "지우개하고 공책 주세요.",
+      "책하고 연필 주세요.",
+      "지우개하고 연필이 있어요."
+    ]
   },
   {
     "id": "ko-and-wa-mc",
@@ -8758,7 +9229,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "의자와 책상이 있어요.",
     "explanation": "의자 無收音，用 와。",
     "topic": "物件、位置與購物",
@@ -8769,7 +9240,13 @@
       "translation": "有椅子和書桌。",
       "vocabulary": [],
       "grammar": "의자 無收音，用 와。"
-    }
+    },
+    "options": [
+      "의자와 책상이 있어요.",
+      "의자와 책장이 있어요.",
+      "의자와 책상이 없어요.",
+      "의자와 침대가 있어요."
+    ]
   },
   {
     "id": "ko-and-gwa-mc",
@@ -8802,7 +9279,7 @@
     "subject": "korean",
     "level": 2,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "책과 공책이 있어요.",
     "explanation": "책 有收音，用 과。",
     "topic": "物件、位置與購物",
@@ -8813,7 +9290,13 @@
       "translation": "有書本和筆記本。",
       "vocabulary": [],
       "grammar": "책 有收音，用 과。"
-    }
+    },
+    "options": [
+      "책과 공책이 있어요.",
+      "책과 공책이 없어요.",
+      "책과 연필이 있어요.",
+      "책과 지우개가 있어요."
+    ]
   },
   {
     "id": "ko-intonation-mc",
@@ -8845,7 +9328,7 @@
     "subject": "korean",
     "level": 1,
     "type": "dictation",
-    "question": "聆聽並輸入完整韓文句子。",
+    "question": "聆聽韓文，選出你聽到的句子。",
     "answer": "학생이에요?",
     "explanation": "課本指出陳述句句末下降，疑問句句末上升。",
     "topic": "自我介紹與身分",
@@ -8856,7 +9339,13 @@
       "translation": "是學生嗎？",
       "vocabulary": [],
       "grammar": "課本指出陳述句句末下降，疑問句句末上升。"
-    }
+    },
+    "options": [
+      "학생이에요?",
+      "학생이 아니에요.",
+      "선생님이에요?",
+      "군인이에요?"
+    ]
   },
   {
     "id": "ko-dialog-0-reading",
@@ -8897,7 +9386,8 @@
     "options": [
       "韓國",
       "日本",
-      "中國"
+      "中國",
+      "美國"
     ],
     "korean": {
       "transcript": "안녕하세요. 저는 미나예요. 일본 사람이에요. 의사예요.",
@@ -8945,7 +9435,8 @@
     "options": [
       "雨傘",
       "鉛筆",
-      "字典"
+      "字典",
+      "原子筆"
     ],
     "korean": {
       "transcript": "우산 있어요? 아니요, 없어요. 그럼 연필 주세요.",
@@ -8993,7 +9484,8 @@
     "options": [
       "床",
       "書桌",
-      "電視"
+      "電視",
+      "電腦"
     ],
     "korean": {
       "transcript": "제 방이에요. 침대와 책상이 있어요. 텔레비전은 없어요.",
