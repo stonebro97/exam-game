@@ -1,21 +1,12 @@
+import { artworkFiles } from './artwork.js';
+
 const scope = self.registration.scope;
 const cachePrefix = `exam-quest:${scope}:`;
-const cacheName = cachePrefix + 'v2';
+const cacheName = cachePrefix + 'hd-art-v1';
 const resources = new Set([
   './', './index.html', './style.css', './game.js', './cloud-save.js', './cloud-config.json',
   './data/questions.json', './question-types.js',
-  './assets/ces-island.webp', './assets/korean-island.webp',
-  './assets/chinese_history_decorative_elements.webp',
-  './assets/chinese_inventions_workshop_adventure.webp',
-  './assets/english-island.webp',
-  './assets/floating_chinese_imperial_island.webp',
-  './assets/imperial_government_district_in_motion.webp',
-  './assets/mongolian_grasslands_adventure.webp',
-  './assets/multicultural_silk_road_marketplace.webp',
-  './assets/quest-icon.webp',
-  './assets/vibrant_floating_islands_learning_map.webp',
-  './assets/yuan_festival_celebration_spectacular.webp',
-  './assets/yuan_imperial_palace_celebration.webp',
+  './artwork.js', ...artworkFiles,
 ].map(path => new URL(path, scope).href));
 
 self.addEventListener('install', event => {

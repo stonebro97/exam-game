@@ -61,7 +61,7 @@ footer span { margin-inline: .35rem; }
 .hero p { color: var(--muted); margin-bottom: .25rem; }
 .eyebrow { font-size: .83rem; font-weight: 850; letter-spacing: .09em; margin-bottom: .55rem; }
 .world-map { position: relative; width: min(100%, 1050px); margin-inline: auto; }
-.world-map img { width: 100%; }
+.world-map img { width: 100%; object-fit: contain; }
 .hotspot {
   display: grid; place-items: center; position: absolute; top: var(--y); left: var(--x);
   transform: translate(-50%, -50%); min-height: 44px; min-width: 44px; padding: .15rem .5rem;
@@ -70,7 +70,9 @@ footer span { margin-inline: .35rem; }
   transition: transform .15s ease;
 }
 .hotspot:hover { transform: translate(-50%, -54%); }
-.hotspot[href^="#soon"] { background: #fffdf3; box-shadow: 0 2px 0 #39302765; }
+.hotspot[href^="#soon"] { background: #fffdf3; box-shadow: 0 2px 0 #39302765; line-height: 1.15; }
+.hotspot small { display: block; color: var(--muted); font-size: .67rem; }
+.upcoming a { display: inline-flex; align-items: center; min-height: 44px; }
 .world-map .hotspot:not([href^="#soon"]) { box-shadow: 0 2px 0 var(--line), 0 0 0 3px #fffdf4ba; }
 .destinations {
   display: flex; justify-content: center; flex-wrap: wrap; gap: .25rem clamp(.85rem, 4vw, 3rem);
@@ -91,8 +93,9 @@ footer span { margin-inline: .35rem; }
 }
 .subject-hero { text-align: center; padding: .5rem 0; }
 .subject-hero .eyebrow { color: var(--muted); }
-.subject-art { position: relative; width: min(100%, 465px); margin-inline: auto; }
-.subject-art img { width: 100%; }
+.subject-art { position: relative; width: min(100%, 580px); margin-inline: auto; }
+.subject-art img { width: 100%; object-fit: contain; }
+.upcoming-island .actions { justify-content: center; margin-top: 1rem; }
 .island-intro { color: var(--muted); margin-bottom: .5rem; }
 .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin-bottom: .5rem; }
 .chips span { background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: .25rem .65rem; font-weight: 750; }
@@ -104,7 +107,7 @@ footer span { margin-inline: .35rem; }
   border-left: 2px dashed #7b665b70; pointer-events: none;
 }
 .level {
-  position: relative; display: flex; align-items: center; gap: .65rem; min-height: 70px;
+  position: relative; display: flex; align-items: center; gap: .65rem; min-height: 88px;
   border-bottom: 1px solid #39302729; padding: .35rem 0;
   text-decoration: none;
 }
@@ -112,7 +115,7 @@ footer span { margin-inline: .35rem; }
   display: grid; place-items: center; flex: 0 0 44px; height: 44px;
   border-radius: 50%; border: 1px solid var(--line); background: var(--accent); font-weight: 850;
 }
-.level img { width: 58px; flex: 0 0 58px; }
+.level img { width: 112px; height: 80px; flex: 0 0 112px; object-fit: contain; }
 .level-title { flex: 1; min-width: 0; overflow-wrap: anywhere; }
 .level-complete {
   flex-shrink: 0; padding: .15rem .5rem; border: 1px solid #719679;
@@ -122,15 +125,23 @@ footer span { margin-inline: .35rem; }
 .stars { color: #79530c; letter-spacing: .1em; white-space: nowrap; }
 .challenge { display: flex; flex-wrap: wrap; gap: .65rem 1rem; align-items: center; padding: 1rem 0; margin-block: 1.35rem .75rem; border-block: 1px solid #39302740; }
 .challenge h2, .challenge p { margin-bottom: 0; }
-.challenge img { width: 65px; }
+.challenge img { width: 96px; height: 74px; object-fit: contain; }
 .challenge .primary { margin-left: auto; }
 .actions { display: flex; flex-wrap: wrap; gap: .6rem; }
 .card { padding: clamp(.9rem, 3vw, 1.8rem); background: #fffdf7ba; border-block: 1px solid #39302740; }
-.quiz-layout { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); align-items: center; gap: clamp(1rem, 4vw, 3rem);
+.quiz-layout { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); align-items: start; gap: clamp(1rem, 4vw, 3rem);
   background: radial-gradient(ellipse at 84% 48%, color-mix(in srgb, var(--accent) 46%, transparent), transparent 63%);
 }
 .quiz h1, .results h1 { font-size: clamp(1.45rem, 3.5vw, 2.5rem); margin: .8rem 0; letter-spacing: -.02em; }
-.quiz-art { padding: .65rem; }
+.quiz-art { width: min(100%, 440px); margin: 0 auto; padding: .65rem; }
+.quiz-art img { width: 100%; object-fit: contain; }
+.result-layout { align-items: center; }
+.history-gallery { margin-top: 1.25rem; border-top: 1px solid #39302740; }
+.history-gallery summary { padding: .7rem 0; min-height: 44px; font-weight: 800; cursor: pointer; }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(132px, 1fr)); gap: .75rem; }
+.gallery-grid figure { margin: 0; text-align: center; }
+.gallery-grid img { width: 100%; max-width: 164px; height: 105px; object-fit: contain; margin: 0 auto .25rem; }
+.gallery-grid figcaption { font-size: .82rem; color: var(--muted); }
 .quiz-meta { display: flex; flex-wrap: wrap; gap: .2rem .6rem; justify-content: space-between; font-weight: 700; font-size: .88rem; }
 progress { width: 100%; accent-color: #267752; }
 .answers { display: grid; }
@@ -169,9 +180,11 @@ progress { width: 100%; accent-color: #267752; }
 @media (max-width: 650px) {
   .subject-scene, .quiz-layout { grid-template-columns: minmax(0, 1fr); }
   .hotspot { font-size: .71rem; padding-inline: .28rem; }
-  .quiz-art { max-width: 14rem; margin-inline: auto; }
+  .quiz-art { width: min(100%, 19rem); margin-inline: auto; }
+  .quiz-layout:not(.result-layout) .quiz-art { grid-row: 1; }
+  .quiz-layout:not(.result-layout) .quiz-art img { max-height: 170px; }
   .challenge .primary { margin-left: 0; }
-  .subject-art { width: min(100%, 340px); }
+  .subject-art { width: min(100%, 520px); }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
@@ -245,7 +258,7 @@ progress { width: 100%; accent-color: #267752; }
   max-width: 32rem; margin: 1rem auto 0; padding: 1.25rem;
   border: 4px double #a47a36; border-radius: .55rem; background: var(--paper);
 }
-.certificate img { width: 4rem; margin: 0 auto .75rem; }
+.certificate img { width: 6.5rem; margin: 0 auto .75rem; }
 .reward-trail { max-width: 44rem; margin-inline: auto; }
 .trail-stop { border-block-start: 1px solid #39302742; }
 .trail-stop:last-child { border-block-end: 1px solid #39302742; }
@@ -289,3 +302,8 @@ progress { width: 100%; accent-color: #267752; }
 .exam-answer { margin-bottom: .8rem; overflow-wrap: anywhere; }
 .exam-answer fieldset { margin-top: .7rem; }
 .exam-answer label { display: inline-flex; min-height: 44px; align-items: center; margin-right: 1rem; }
+
+@media (max-width: 420px) {
+  .level img { width: 72px; height: 64px; flex-basis: 72px; }
+  .level { min-height: 76px; gap: .5rem; }
+}
