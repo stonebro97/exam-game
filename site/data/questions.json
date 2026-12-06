@@ -3630,5 +3630,5376 @@
       ],
       "grammar": "그런데 引出對比；있어요 表示存在，없어요 表示不存在。"
     }
+  },
+  {
+    "id": "ko-nationality-1-mc",
+    "knowledgeId": "ko-nationality-1",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "중국 的中文意思是甚麼？",
+    "answer": "中國",
+    "explanation": "중국 是「中國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "中國",
+      "日本",
+      "美國",
+      "韓國"
+    ],
+    "korean": {
+      "transcript": "중국",
+      "translation": "中國",
+      "vocabulary": [
+        "중국：中國"
+      ],
+      "grammar": "중국 是「中國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-1-listening",
+    "knowledgeId": "ko-nationality-1",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "中國",
+    "explanation": "중국 是「中國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "中國",
+      "日本",
+      "美國",
+      "韓國"
+    ],
+    "korean": {
+      "transcript": "중국",
+      "translation": "中國",
+      "vocabulary": [
+        "중국：中國"
+      ],
+      "grammar": "중국 是「中國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-1-dictation",
+    "knowledgeId": "ko-nationality-1",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "중국",
+    "explanation": "중국 是「中國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp1,4–6",
+    "korean": {
+      "transcript": "중국",
+      "translation": "中國",
+      "vocabulary": [
+        "중국：中國"
+      ],
+      "grammar": "중국 是「中國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-2-mc",
+    "knowledgeId": "ko-nationality-2",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "일본 的中文意思是甚麼？",
+    "answer": "日本",
+    "explanation": "일본 是「日本」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "日本",
+      "美國",
+      "韓國",
+      "法國"
+    ],
+    "korean": {
+      "transcript": "일본",
+      "translation": "日本",
+      "vocabulary": [
+        "일본：日本"
+      ],
+      "grammar": "일본 是「日本」。"
+    }
+  },
+  {
+    "id": "ko-nationality-2-listening",
+    "knowledgeId": "ko-nationality-2",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "日本",
+    "explanation": "일본 是「日本」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "日本",
+      "美國",
+      "韓國",
+      "法國"
+    ],
+    "korean": {
+      "transcript": "일본",
+      "translation": "日本",
+      "vocabulary": [
+        "일본：日本"
+      ],
+      "grammar": "일본 是「日本」。"
+    }
+  },
+  {
+    "id": "ko-nationality-2-dictation",
+    "knowledgeId": "ko-nationality-2",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "일본",
+    "explanation": "일본 是「日本」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp1,4–6",
+    "korean": {
+      "transcript": "일본",
+      "translation": "日本",
+      "vocabulary": [
+        "일본：日本"
+      ],
+      "grammar": "일본 是「日本」。"
+    }
+  },
+  {
+    "id": "ko-nationality-3-mc",
+    "knowledgeId": "ko-nationality-3",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "미국 的中文意思是甚麼？",
+    "answer": "美國",
+    "explanation": "미국 是「美國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "美國",
+      "韓國",
+      "法國",
+      "德國"
+    ],
+    "korean": {
+      "transcript": "미국",
+      "translation": "美國",
+      "vocabulary": [
+        "미국：美國"
+      ],
+      "grammar": "미국 是「美國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-3-listening",
+    "knowledgeId": "ko-nationality-3",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "美國",
+    "explanation": "미국 是「美國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "美國",
+      "韓國",
+      "法國",
+      "德國"
+    ],
+    "korean": {
+      "transcript": "미국",
+      "translation": "美國",
+      "vocabulary": [
+        "미국：美國"
+      ],
+      "grammar": "미국 是「美國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-3-dictation",
+    "knowledgeId": "ko-nationality-3",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "미국",
+    "explanation": "미국 是「美國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp1,4–6",
+    "korean": {
+      "transcript": "미국",
+      "translation": "美國",
+      "vocabulary": [
+        "미국：美國"
+      ],
+      "grammar": "미국 是「美國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-4-mc",
+    "knowledgeId": "ko-nationality-4",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "한국 的中文意思是甚麼？",
+    "answer": "韓國",
+    "explanation": "한국 是「韓國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "韓國",
+      "法國",
+      "德國",
+      "澳洲"
+    ],
+    "korean": {
+      "transcript": "한국",
+      "translation": "韓國",
+      "vocabulary": [
+        "한국：韓國"
+      ],
+      "grammar": "한국 是「韓國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-4-listening",
+    "knowledgeId": "ko-nationality-4",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "韓國",
+    "explanation": "한국 是「韓國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "韓國",
+      "法國",
+      "德國",
+      "澳洲"
+    ],
+    "korean": {
+      "transcript": "한국",
+      "translation": "韓國",
+      "vocabulary": [
+        "한국：韓國"
+      ],
+      "grammar": "한국 是「韓國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-4-dictation",
+    "knowledgeId": "ko-nationality-4",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "한국",
+    "explanation": "한국 是「韓國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp1,4–6",
+    "korean": {
+      "transcript": "한국",
+      "translation": "韓國",
+      "vocabulary": [
+        "한국：韓國"
+      ],
+      "grammar": "한국 是「韓國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-5-mc",
+    "knowledgeId": "ko-nationality-5",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "프랑스 的中文意思是甚麼？",
+    "answer": "法國",
+    "explanation": "프랑스 是「法國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "法國",
+      "德國",
+      "澳洲",
+      "英國"
+    ],
+    "korean": {
+      "transcript": "프랑스",
+      "translation": "法國",
+      "vocabulary": [
+        "프랑스：法國"
+      ],
+      "grammar": "프랑스 是「法國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-5-listening",
+    "knowledgeId": "ko-nationality-5",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "法國",
+    "explanation": "프랑스 是「法國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "法國",
+      "德國",
+      "澳洲",
+      "英國"
+    ],
+    "korean": {
+      "transcript": "프랑스",
+      "translation": "法國",
+      "vocabulary": [
+        "프랑스：法國"
+      ],
+      "grammar": "프랑스 是「法國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-5-dictation",
+    "knowledgeId": "ko-nationality-5",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "프랑스",
+    "explanation": "프랑스 是「法國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp1,4–6",
+    "korean": {
+      "transcript": "프랑스",
+      "translation": "法國",
+      "vocabulary": [
+        "프랑스：法國"
+      ],
+      "grammar": "프랑스 是「法國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-6-mc",
+    "knowledgeId": "ko-nationality-6",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "독일 的中文意思是甚麼？",
+    "answer": "德國",
+    "explanation": "독일 是「德國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "德國",
+      "澳洲",
+      "英國",
+      "加拿大"
+    ],
+    "korean": {
+      "transcript": "독일",
+      "translation": "德國",
+      "vocabulary": [
+        "독일：德國"
+      ],
+      "grammar": "독일 是「德國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-6-listening",
+    "knowledgeId": "ko-nationality-6",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "德國",
+    "explanation": "독일 是「德國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "德國",
+      "澳洲",
+      "英國",
+      "加拿大"
+    ],
+    "korean": {
+      "transcript": "독일",
+      "translation": "德國",
+      "vocabulary": [
+        "독일：德國"
+      ],
+      "grammar": "독일 是「德國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-6-dictation",
+    "knowledgeId": "ko-nationality-6",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "독일",
+    "explanation": "독일 是「德國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp1,4–6",
+    "korean": {
+      "transcript": "독일",
+      "translation": "德國",
+      "vocabulary": [
+        "독일：德國"
+      ],
+      "grammar": "독일 是「德國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-7-mc",
+    "knowledgeId": "ko-nationality-7",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "호주 的中文意思是甚麼？",
+    "answer": "澳洲",
+    "explanation": "호주 是「澳洲」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "澳洲",
+      "英國",
+      "加拿大",
+      "印度"
+    ],
+    "korean": {
+      "transcript": "호주",
+      "translation": "澳洲",
+      "vocabulary": [
+        "호주：澳洲"
+      ],
+      "grammar": "호주 是「澳洲」。"
+    }
+  },
+  {
+    "id": "ko-nationality-7-listening",
+    "knowledgeId": "ko-nationality-7",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "澳洲",
+    "explanation": "호주 是「澳洲」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "澳洲",
+      "英國",
+      "加拿大",
+      "印度"
+    ],
+    "korean": {
+      "transcript": "호주",
+      "translation": "澳洲",
+      "vocabulary": [
+        "호주：澳洲"
+      ],
+      "grammar": "호주 是「澳洲」。"
+    }
+  },
+  {
+    "id": "ko-nationality-7-dictation",
+    "knowledgeId": "ko-nationality-7",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "호주",
+    "explanation": "호주 是「澳洲」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp1,4–6",
+    "korean": {
+      "transcript": "호주",
+      "translation": "澳洲",
+      "vocabulary": [
+        "호주：澳洲"
+      ],
+      "grammar": "호주 是「澳洲」。"
+    }
+  },
+  {
+    "id": "ko-nationality-8-mc",
+    "knowledgeId": "ko-nationality-8",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "영국 的中文意思是甚麼？",
+    "answer": "英國",
+    "explanation": "영국 是「英國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "英國",
+      "加拿大",
+      "印度",
+      "俄羅斯"
+    ],
+    "korean": {
+      "transcript": "영국",
+      "translation": "英國",
+      "vocabulary": [
+        "영국：英國"
+      ],
+      "grammar": "영국 是「英國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-8-listening",
+    "knowledgeId": "ko-nationality-8",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "英國",
+    "explanation": "영국 是「英國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "英國",
+      "加拿大",
+      "印度",
+      "俄羅斯"
+    ],
+    "korean": {
+      "transcript": "영국",
+      "translation": "英國",
+      "vocabulary": [
+        "영국：英國"
+      ],
+      "grammar": "영국 是「英國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-8-dictation",
+    "knowledgeId": "ko-nationality-8",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "영국",
+    "explanation": "영국 是「英國」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp1,4–6",
+    "korean": {
+      "transcript": "영국",
+      "translation": "英國",
+      "vocabulary": [
+        "영국：英國"
+      ],
+      "grammar": "영국 是「英國」。"
+    }
+  },
+  {
+    "id": "ko-nationality-9-mc",
+    "knowledgeId": "ko-nationality-9",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "캐나다 的中文意思是甚麼？",
+    "answer": "加拿大",
+    "explanation": "캐나다 是「加拿大」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "加拿大",
+      "印度",
+      "俄羅斯",
+      "巴基斯坦"
+    ],
+    "korean": {
+      "transcript": "캐나다",
+      "translation": "加拿大",
+      "vocabulary": [
+        "캐나다：加拿大"
+      ],
+      "grammar": "캐나다 是「加拿大」。"
+    }
+  },
+  {
+    "id": "ko-nationality-9-listening",
+    "knowledgeId": "ko-nationality-9",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "加拿大",
+    "explanation": "캐나다 是「加拿大」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "加拿大",
+      "印度",
+      "俄羅斯",
+      "巴基斯坦"
+    ],
+    "korean": {
+      "transcript": "캐나다",
+      "translation": "加拿大",
+      "vocabulary": [
+        "캐나다：加拿大"
+      ],
+      "grammar": "캐나다 是「加拿大」。"
+    }
+  },
+  {
+    "id": "ko-nationality-9-dictation",
+    "knowledgeId": "ko-nationality-9",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "캐나다",
+    "explanation": "캐나다 是「加拿大」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp1,4–6",
+    "korean": {
+      "transcript": "캐나다",
+      "translation": "加拿大",
+      "vocabulary": [
+        "캐나다：加拿大"
+      ],
+      "grammar": "캐나다 是「加拿大」。"
+    }
+  },
+  {
+    "id": "ko-nationality-10-mc",
+    "knowledgeId": "ko-nationality-10",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "인도 的中文意思是甚麼？",
+    "answer": "印度",
+    "explanation": "인도 是「印度」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "印度",
+      "俄羅斯",
+      "巴基斯坦",
+      "中國"
+    ],
+    "korean": {
+      "transcript": "인도",
+      "translation": "印度",
+      "vocabulary": [
+        "인도：印度"
+      ],
+      "grammar": "인도 是「印度」。"
+    }
+  },
+  {
+    "id": "ko-nationality-10-listening",
+    "knowledgeId": "ko-nationality-10",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "印度",
+    "explanation": "인도 是「印度」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "印度",
+      "俄羅斯",
+      "巴基斯坦",
+      "中國"
+    ],
+    "korean": {
+      "transcript": "인도",
+      "translation": "印度",
+      "vocabulary": [
+        "인도：印度"
+      ],
+      "grammar": "인도 是「印度」。"
+    }
+  },
+  {
+    "id": "ko-nationality-10-dictation",
+    "knowledgeId": "ko-nationality-10",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "인도",
+    "explanation": "인도 是「印度」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp1,4–6",
+    "korean": {
+      "transcript": "인도",
+      "translation": "印度",
+      "vocabulary": [
+        "인도：印度"
+      ],
+      "grammar": "인도 是「印度」。"
+    }
+  },
+  {
+    "id": "ko-nationality-11-mc",
+    "knowledgeId": "ko-nationality-11",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "러시아 的中文意思是甚麼？",
+    "answer": "俄羅斯",
+    "explanation": "러시아 是「俄羅斯」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "俄羅斯",
+      "巴基斯坦",
+      "中國",
+      "日本"
+    ],
+    "korean": {
+      "transcript": "러시아",
+      "translation": "俄羅斯",
+      "vocabulary": [
+        "러시아：俄羅斯"
+      ],
+      "grammar": "러시아 是「俄羅斯」。"
+    }
+  },
+  {
+    "id": "ko-nationality-11-listening",
+    "knowledgeId": "ko-nationality-11",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "俄羅斯",
+    "explanation": "러시아 是「俄羅斯」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "俄羅斯",
+      "巴基斯坦",
+      "中國",
+      "日本"
+    ],
+    "korean": {
+      "transcript": "러시아",
+      "translation": "俄羅斯",
+      "vocabulary": [
+        "러시아：俄羅斯"
+      ],
+      "grammar": "러시아 是「俄羅斯」。"
+    }
+  },
+  {
+    "id": "ko-nationality-11-dictation",
+    "knowledgeId": "ko-nationality-11",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "러시아",
+    "explanation": "러시아 是「俄羅斯」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp1,4–6",
+    "korean": {
+      "transcript": "러시아",
+      "translation": "俄羅斯",
+      "vocabulary": [
+        "러시아：俄羅斯"
+      ],
+      "grammar": "러시아 是「俄羅斯」。"
+    }
+  },
+  {
+    "id": "ko-nationality-12-mc",
+    "knowledgeId": "ko-nationality-12",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "파키스탄 的中文意思是甚麼？",
+    "answer": "巴基斯坦",
+    "explanation": "파키스탄 是「巴基斯坦」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "巴基斯坦",
+      "中國",
+      "日本",
+      "美國"
+    ],
+    "korean": {
+      "transcript": "파키스탄",
+      "translation": "巴基斯坦",
+      "vocabulary": [
+        "파키스탄：巴基斯坦"
+      ],
+      "grammar": "파키스탄 是「巴基斯坦」。"
+    }
+  },
+  {
+    "id": "ko-nationality-12-listening",
+    "knowledgeId": "ko-nationality-12",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "巴基斯坦",
+    "explanation": "파키스탄 是「巴基斯坦」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp1,4–6",
+    "options": [
+      "巴基斯坦",
+      "中國",
+      "日本",
+      "美國"
+    ],
+    "korean": {
+      "transcript": "파키스탄",
+      "translation": "巴基斯坦",
+      "vocabulary": [
+        "파키스탄：巴基斯坦"
+      ],
+      "grammar": "파키스탄 是「巴基斯坦」。"
+    }
+  },
+  {
+    "id": "ko-nationality-12-dictation",
+    "knowledgeId": "ko-nationality-12",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "파키스탄",
+    "explanation": "파키스탄 是「巴基斯坦」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp1,4–6",
+    "korean": {
+      "transcript": "파키스탄",
+      "translation": "巴基斯坦",
+      "vocabulary": [
+        "파키스탄：巴基斯坦"
+      ],
+      "grammar": "파키스탄 是「巴基斯坦」。"
+    }
+  },
+  {
+    "id": "ko-occupation-1-mc",
+    "knowledgeId": "ko-occupation-1",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "가수 的中文意思是甚麼？",
+    "answer": "歌手",
+    "explanation": "가수 是「歌手」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "歌手",
+      "軍人",
+      "記者",
+      "老師"
+    ],
+    "korean": {
+      "transcript": "가수",
+      "translation": "歌手",
+      "vocabulary": [
+        "가수：歌手"
+      ],
+      "grammar": "가수 是「歌手」。"
+    }
+  },
+  {
+    "id": "ko-occupation-1-listening",
+    "knowledgeId": "ko-occupation-1",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "歌手",
+    "explanation": "가수 是「歌手」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "歌手",
+      "軍人",
+      "記者",
+      "老師"
+    ],
+    "korean": {
+      "transcript": "가수",
+      "translation": "歌手",
+      "vocabulary": [
+        "가수：歌手"
+      ],
+      "grammar": "가수 是「歌手」。"
+    }
+  },
+  {
+    "id": "ko-occupation-1-dictation",
+    "knowledgeId": "ko-occupation-1",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "가수",
+    "explanation": "가수 是「歌手」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp2,4,6,8",
+    "korean": {
+      "transcript": "가수",
+      "translation": "歌手",
+      "vocabulary": [
+        "가수：歌手"
+      ],
+      "grammar": "가수 是「歌手」。"
+    }
+  },
+  {
+    "id": "ko-occupation-2-mc",
+    "knowledgeId": "ko-occupation-2",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "군인 的中文意思是甚麼？",
+    "answer": "軍人",
+    "explanation": "군인 是「軍人」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "軍人",
+      "記者",
+      "老師",
+      "廚師"
+    ],
+    "korean": {
+      "transcript": "군인",
+      "translation": "軍人",
+      "vocabulary": [
+        "군인：軍人"
+      ],
+      "grammar": "군인 是「軍人」。"
+    }
+  },
+  {
+    "id": "ko-occupation-2-listening",
+    "knowledgeId": "ko-occupation-2",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "軍人",
+    "explanation": "군인 是「軍人」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "軍人",
+      "記者",
+      "老師",
+      "廚師"
+    ],
+    "korean": {
+      "transcript": "군인",
+      "translation": "軍人",
+      "vocabulary": [
+        "군인：軍人"
+      ],
+      "grammar": "군인 是「軍人」。"
+    }
+  },
+  {
+    "id": "ko-occupation-2-dictation",
+    "knowledgeId": "ko-occupation-2",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "군인",
+    "explanation": "군인 是「軍人」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp2,4,6,8",
+    "korean": {
+      "transcript": "군인",
+      "translation": "軍人",
+      "vocabulary": [
+        "군인：軍人"
+      ],
+      "grammar": "군인 是「軍人」。"
+    }
+  },
+  {
+    "id": "ko-occupation-3-mc",
+    "knowledgeId": "ko-occupation-3",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "기자 的中文意思是甚麼？",
+    "answer": "記者",
+    "explanation": "기자 是「記者」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "記者",
+      "老師",
+      "廚師",
+      "醫生"
+    ],
+    "korean": {
+      "transcript": "기자",
+      "translation": "記者",
+      "vocabulary": [
+        "기자：記者"
+      ],
+      "grammar": "기자 是「記者」。"
+    }
+  },
+  {
+    "id": "ko-occupation-3-listening",
+    "knowledgeId": "ko-occupation-3",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "記者",
+    "explanation": "기자 是「記者」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "記者",
+      "老師",
+      "廚師",
+      "醫生"
+    ],
+    "korean": {
+      "transcript": "기자",
+      "translation": "記者",
+      "vocabulary": [
+        "기자：記者"
+      ],
+      "grammar": "기자 是「記者」。"
+    }
+  },
+  {
+    "id": "ko-occupation-3-dictation",
+    "knowledgeId": "ko-occupation-3",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "기자",
+    "explanation": "기자 是「記者」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp2,4,6,8",
+    "korean": {
+      "transcript": "기자",
+      "translation": "記者",
+      "vocabulary": [
+        "기자：記者"
+      ],
+      "grammar": "기자 是「記者」。"
+    }
+  },
+  {
+    "id": "ko-occupation-4-mc",
+    "knowledgeId": "ko-occupation-4",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "선생님 的中文意思是甚麼？",
+    "answer": "老師",
+    "explanation": "선생님 是「老師」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "老師",
+      "廚師",
+      "醫生",
+      "學生"
+    ],
+    "korean": {
+      "transcript": "선생님",
+      "translation": "老師",
+      "vocabulary": [
+        "선생님：老師"
+      ],
+      "grammar": "선생님 是「老師」。"
+    }
+  },
+  {
+    "id": "ko-occupation-4-listening",
+    "knowledgeId": "ko-occupation-4",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "老師",
+    "explanation": "선생님 是「老師」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "老師",
+      "廚師",
+      "醫生",
+      "學生"
+    ],
+    "korean": {
+      "transcript": "선생님",
+      "translation": "老師",
+      "vocabulary": [
+        "선생님：老師"
+      ],
+      "grammar": "선생님 是「老師」。"
+    }
+  },
+  {
+    "id": "ko-occupation-4-dictation",
+    "knowledgeId": "ko-occupation-4",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "선생님",
+    "explanation": "선생님 是「老師」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp2,4,6,8",
+    "korean": {
+      "transcript": "선생님",
+      "translation": "老師",
+      "vocabulary": [
+        "선생님：老師"
+      ],
+      "grammar": "선생님 是「老師」。"
+    }
+  },
+  {
+    "id": "ko-occupation-5-mc",
+    "knowledgeId": "ko-occupation-5",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "요리사 的中文意思是甚麼？",
+    "answer": "廚師",
+    "explanation": "요리사 是「廚師」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "廚師",
+      "醫生",
+      "學生",
+      "公司職員"
+    ],
+    "korean": {
+      "transcript": "요리사",
+      "translation": "廚師",
+      "vocabulary": [
+        "요리사：廚師"
+      ],
+      "grammar": "요리사 是「廚師」。"
+    }
+  },
+  {
+    "id": "ko-occupation-5-listening",
+    "knowledgeId": "ko-occupation-5",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "廚師",
+    "explanation": "요리사 是「廚師」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "廚師",
+      "醫生",
+      "學生",
+      "公司職員"
+    ],
+    "korean": {
+      "transcript": "요리사",
+      "translation": "廚師",
+      "vocabulary": [
+        "요리사：廚師"
+      ],
+      "grammar": "요리사 是「廚師」。"
+    }
+  },
+  {
+    "id": "ko-occupation-5-dictation",
+    "knowledgeId": "ko-occupation-5",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "요리사",
+    "explanation": "요리사 是「廚師」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp2,4,6,8",
+    "korean": {
+      "transcript": "요리사",
+      "translation": "廚師",
+      "vocabulary": [
+        "요리사：廚師"
+      ],
+      "grammar": "요리사 是「廚師」。"
+    }
+  },
+  {
+    "id": "ko-occupation-6-mc",
+    "knowledgeId": "ko-occupation-6",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "의사 的中文意思是甚麼？",
+    "answer": "醫生",
+    "explanation": "의사 是「醫生」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "醫生",
+      "學生",
+      "公司職員",
+      "家庭主婦"
+    ],
+    "korean": {
+      "transcript": "의사",
+      "translation": "醫生",
+      "vocabulary": [
+        "의사：醫生"
+      ],
+      "grammar": "의사 是「醫生」。"
+    }
+  },
+  {
+    "id": "ko-occupation-6-listening",
+    "knowledgeId": "ko-occupation-6",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "醫生",
+    "explanation": "의사 是「醫生」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "醫生",
+      "學生",
+      "公司職員",
+      "家庭主婦"
+    ],
+    "korean": {
+      "transcript": "의사",
+      "translation": "醫生",
+      "vocabulary": [
+        "의사：醫生"
+      ],
+      "grammar": "의사 是「醫生」。"
+    }
+  },
+  {
+    "id": "ko-occupation-6-dictation",
+    "knowledgeId": "ko-occupation-6",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "의사",
+    "explanation": "의사 是「醫生」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp2,4,6,8",
+    "korean": {
+      "transcript": "의사",
+      "translation": "醫生",
+      "vocabulary": [
+        "의사：醫生"
+      ],
+      "grammar": "의사 是「醫生」。"
+    }
+  },
+  {
+    "id": "ko-occupation-7-mc",
+    "knowledgeId": "ko-occupation-7",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "학생 的中文意思是甚麼？",
+    "answer": "學生",
+    "explanation": "학생 是「學生」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "學生",
+      "公司職員",
+      "家庭主婦",
+      "歌手"
+    ],
+    "korean": {
+      "transcript": "학생",
+      "translation": "學生",
+      "vocabulary": [
+        "학생：學生"
+      ],
+      "grammar": "학생 是「學生」。"
+    }
+  },
+  {
+    "id": "ko-occupation-7-listening",
+    "knowledgeId": "ko-occupation-7",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "學生",
+    "explanation": "학생 是「學生」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "學生",
+      "公司職員",
+      "家庭主婦",
+      "歌手"
+    ],
+    "korean": {
+      "transcript": "학생",
+      "translation": "學生",
+      "vocabulary": [
+        "학생：學生"
+      ],
+      "grammar": "학생 是「學生」。"
+    }
+  },
+  {
+    "id": "ko-occupation-7-dictation",
+    "knowledgeId": "ko-occupation-7",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "학생",
+    "explanation": "학생 是「學生」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp2,4,6,8",
+    "korean": {
+      "transcript": "학생",
+      "translation": "學生",
+      "vocabulary": [
+        "학생：學生"
+      ],
+      "grammar": "학생 是「學生」。"
+    }
+  },
+  {
+    "id": "ko-occupation-8-mc",
+    "knowledgeId": "ko-occupation-8",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "회사원 的中文意思是甚麼？",
+    "answer": "公司職員",
+    "explanation": "회사원 是「公司職員」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "公司職員",
+      "家庭主婦",
+      "歌手",
+      "軍人"
+    ],
+    "korean": {
+      "transcript": "회사원",
+      "translation": "公司職員",
+      "vocabulary": [
+        "회사원：公司職員"
+      ],
+      "grammar": "회사원 是「公司職員」。"
+    }
+  },
+  {
+    "id": "ko-occupation-8-listening",
+    "knowledgeId": "ko-occupation-8",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "公司職員",
+    "explanation": "회사원 是「公司職員」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "公司職員",
+      "家庭主婦",
+      "歌手",
+      "軍人"
+    ],
+    "korean": {
+      "transcript": "회사원",
+      "translation": "公司職員",
+      "vocabulary": [
+        "회사원：公司職員"
+      ],
+      "grammar": "회사원 是「公司職員」。"
+    }
+  },
+  {
+    "id": "ko-occupation-8-dictation",
+    "knowledgeId": "ko-occupation-8",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "회사원",
+    "explanation": "회사원 是「公司職員」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp2,4,6,8",
+    "korean": {
+      "transcript": "회사원",
+      "translation": "公司職員",
+      "vocabulary": [
+        "회사원：公司職員"
+      ],
+      "grammar": "회사원 是「公司職員」。"
+    }
+  },
+  {
+    "id": "ko-occupation-9-mc",
+    "knowledgeId": "ko-occupation-9",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "주부 的中文意思是甚麼？",
+    "answer": "家庭主婦",
+    "explanation": "주부 是「家庭主婦」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "家庭主婦",
+      "歌手",
+      "軍人",
+      "記者"
+    ],
+    "korean": {
+      "transcript": "주부",
+      "translation": "家庭主婦",
+      "vocabulary": [
+        "주부：家庭主婦"
+      ],
+      "grammar": "주부 是「家庭主婦」。"
+    }
+  },
+  {
+    "id": "ko-occupation-9-listening",
+    "knowledgeId": "ko-occupation-9",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "家庭主婦",
+    "explanation": "주부 是「家庭主婦」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "source": "K1 pp2,4,6,8",
+    "options": [
+      "家庭主婦",
+      "歌手",
+      "軍人",
+      "記者"
+    ],
+    "korean": {
+      "transcript": "주부",
+      "translation": "家庭主婦",
+      "vocabulary": [
+        "주부：家庭主婦"
+      ],
+      "grammar": "주부 是「家庭主婦」。"
+    }
+  },
+  {
+    "id": "ko-occupation-9-dictation",
+    "knowledgeId": "ko-occupation-9",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "주부",
+    "explanation": "주부 是「家庭主婦」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp2,4,6,8",
+    "korean": {
+      "transcript": "주부",
+      "translation": "家庭主婦",
+      "vocabulary": [
+        "주부：家庭主婦"
+      ],
+      "grammar": "주부 是「家庭主婦」。"
+    }
+  },
+  {
+    "id": "ko-objects-1-mc",
+    "knowledgeId": "ko-objects-1",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "가방 的中文意思是甚麼？",
+    "answer": "書包",
+    "explanation": "가방 是「書包」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "書包",
+      "筆記本",
+      "原子筆",
+      "鉛筆"
+    ],
+    "korean": {
+      "transcript": "가방",
+      "translation": "書包",
+      "vocabulary": [
+        "가방：書包"
+      ],
+      "grammar": "가방 是「書包」。"
+    }
+  },
+  {
+    "id": "ko-objects-1-listening",
+    "knowledgeId": "ko-objects-1",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "書包",
+    "explanation": "가방 是「書包」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "書包",
+      "筆記本",
+      "原子筆",
+      "鉛筆"
+    ],
+    "korean": {
+      "transcript": "가방",
+      "translation": "書包",
+      "vocabulary": [
+        "가방：書包"
+      ],
+      "grammar": "가방 是「書包」。"
+    }
+  },
+  {
+    "id": "ko-objects-1-dictation",
+    "knowledgeId": "ko-objects-1",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "가방",
+    "explanation": "가방 是「書包」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "가방",
+      "translation": "書包",
+      "vocabulary": [
+        "가방：書包"
+      ],
+      "grammar": "가방 是「書包」。"
+    }
+  },
+  {
+    "id": "ko-objects-2-mc",
+    "knowledgeId": "ko-objects-2",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "공책 的中文意思是甚麼？",
+    "answer": "筆記本",
+    "explanation": "공책 是「筆記本」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "筆記本",
+      "原子筆",
+      "鉛筆",
+      "椅子"
+    ],
+    "korean": {
+      "transcript": "공책",
+      "translation": "筆記本",
+      "vocabulary": [
+        "공책：筆記本"
+      ],
+      "grammar": "공책 是「筆記本」。"
+    }
+  },
+  {
+    "id": "ko-objects-2-listening",
+    "knowledgeId": "ko-objects-2",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "筆記本",
+    "explanation": "공책 是「筆記本」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "筆記本",
+      "原子筆",
+      "鉛筆",
+      "椅子"
+    ],
+    "korean": {
+      "transcript": "공책",
+      "translation": "筆記本",
+      "vocabulary": [
+        "공책：筆記本"
+      ],
+      "grammar": "공책 是「筆記本」。"
+    }
+  },
+  {
+    "id": "ko-objects-2-dictation",
+    "knowledgeId": "ko-objects-2",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "공책",
+    "explanation": "공책 是「筆記本」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "공책",
+      "translation": "筆記本",
+      "vocabulary": [
+        "공책：筆記本"
+      ],
+      "grammar": "공책 是「筆記本」。"
+    }
+  },
+  {
+    "id": "ko-objects-3-mc",
+    "knowledgeId": "ko-objects-3",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "볼펜 的中文意思是甚麼？",
+    "answer": "原子筆",
+    "explanation": "볼펜 是「原子筆」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "原子筆",
+      "鉛筆",
+      "椅子",
+      "橡皮擦"
+    ],
+    "korean": {
+      "transcript": "볼펜",
+      "translation": "原子筆",
+      "vocabulary": [
+        "볼펜：原子筆"
+      ],
+      "grammar": "볼펜 是「原子筆」。"
+    }
+  },
+  {
+    "id": "ko-objects-3-listening",
+    "knowledgeId": "ko-objects-3",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "原子筆",
+    "explanation": "볼펜 是「原子筆」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "原子筆",
+      "鉛筆",
+      "椅子",
+      "橡皮擦"
+    ],
+    "korean": {
+      "transcript": "볼펜",
+      "translation": "原子筆",
+      "vocabulary": [
+        "볼펜：原子筆"
+      ],
+      "grammar": "볼펜 是「原子筆」。"
+    }
+  },
+  {
+    "id": "ko-objects-3-dictation",
+    "knowledgeId": "ko-objects-3",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "볼펜",
+    "explanation": "볼펜 是「原子筆」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "볼펜",
+      "translation": "原子筆",
+      "vocabulary": [
+        "볼펜：原子筆"
+      ],
+      "grammar": "볼펜 是「原子筆」。"
+    }
+  },
+  {
+    "id": "ko-objects-4-mc",
+    "knowledgeId": "ko-objects-4",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "연필 的中文意思是甚麼？",
+    "answer": "鉛筆",
+    "explanation": "연필 是「鉛筆」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "鉛筆",
+      "椅子",
+      "橡皮擦",
+      "書本"
+    ],
+    "korean": {
+      "transcript": "연필",
+      "translation": "鉛筆",
+      "vocabulary": [
+        "연필：鉛筆"
+      ],
+      "grammar": "연필 是「鉛筆」。"
+    }
+  },
+  {
+    "id": "ko-objects-4-listening",
+    "knowledgeId": "ko-objects-4",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "鉛筆",
+    "explanation": "연필 是「鉛筆」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "鉛筆",
+      "椅子",
+      "橡皮擦",
+      "書本"
+    ],
+    "korean": {
+      "transcript": "연필",
+      "translation": "鉛筆",
+      "vocabulary": [
+        "연필：鉛筆"
+      ],
+      "grammar": "연필 是「鉛筆」。"
+    }
+  },
+  {
+    "id": "ko-objects-4-dictation",
+    "knowledgeId": "ko-objects-4",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "연필",
+    "explanation": "연필 是「鉛筆」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "연필",
+      "translation": "鉛筆",
+      "vocabulary": [
+        "연필：鉛筆"
+      ],
+      "grammar": "연필 是「鉛筆」。"
+    }
+  },
+  {
+    "id": "ko-objects-5-mc",
+    "knowledgeId": "ko-objects-5",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "의자 的中文意思是甚麼？",
+    "answer": "椅子",
+    "explanation": "의자 是「椅子」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "椅子",
+      "橡皮擦",
+      "書本",
+      "書桌"
+    ],
+    "korean": {
+      "transcript": "의자",
+      "translation": "椅子",
+      "vocabulary": [
+        "의자：椅子"
+      ],
+      "grammar": "의자 是「椅子」。"
+    }
+  },
+  {
+    "id": "ko-objects-5-listening",
+    "knowledgeId": "ko-objects-5",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "椅子",
+    "explanation": "의자 是「椅子」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "椅子",
+      "橡皮擦",
+      "書本",
+      "書桌"
+    ],
+    "korean": {
+      "transcript": "의자",
+      "translation": "椅子",
+      "vocabulary": [
+        "의자：椅子"
+      ],
+      "grammar": "의자 是「椅子」。"
+    }
+  },
+  {
+    "id": "ko-objects-5-dictation",
+    "knowledgeId": "ko-objects-5",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "의자",
+    "explanation": "의자 是「椅子」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "의자",
+      "translation": "椅子",
+      "vocabulary": [
+        "의자：椅子"
+      ],
+      "grammar": "의자 是「椅子」。"
+    }
+  },
+  {
+    "id": "ko-objects-6-mc",
+    "knowledgeId": "ko-objects-6",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "지우개 的中文意思是甚麼？",
+    "answer": "橡皮擦",
+    "explanation": "지우개 是「橡皮擦」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "橡皮擦",
+      "書本",
+      "書桌",
+      "帽子"
+    ],
+    "korean": {
+      "transcript": "지우개",
+      "translation": "橡皮擦",
+      "vocabulary": [
+        "지우개：橡皮擦"
+      ],
+      "grammar": "지우개 是「橡皮擦」。"
+    }
+  },
+  {
+    "id": "ko-objects-6-listening",
+    "knowledgeId": "ko-objects-6",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "橡皮擦",
+    "explanation": "지우개 是「橡皮擦」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "橡皮擦",
+      "書本",
+      "書桌",
+      "帽子"
+    ],
+    "korean": {
+      "transcript": "지우개",
+      "translation": "橡皮擦",
+      "vocabulary": [
+        "지우개：橡皮擦"
+      ],
+      "grammar": "지우개 是「橡皮擦」。"
+    }
+  },
+  {
+    "id": "ko-objects-6-dictation",
+    "knowledgeId": "ko-objects-6",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "지우개",
+    "explanation": "지우개 是「橡皮擦」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "지우개",
+      "translation": "橡皮擦",
+      "vocabulary": [
+        "지우개：橡皮擦"
+      ],
+      "grammar": "지우개 是「橡皮擦」。"
+    }
+  },
+  {
+    "id": "ko-objects-7-mc",
+    "knowledgeId": "ko-objects-7",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "책 的中文意思是甚麼？",
+    "answer": "書本",
+    "explanation": "책 是「書本」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "書本",
+      "書桌",
+      "帽子",
+      "字典"
+    ],
+    "korean": {
+      "transcript": "책",
+      "translation": "書本",
+      "vocabulary": [
+        "책：書本"
+      ],
+      "grammar": "책 是「書本」。"
+    }
+  },
+  {
+    "id": "ko-objects-7-listening",
+    "knowledgeId": "ko-objects-7",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "書本",
+    "explanation": "책 是「書本」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "書本",
+      "書桌",
+      "帽子",
+      "字典"
+    ],
+    "korean": {
+      "transcript": "책",
+      "translation": "書本",
+      "vocabulary": [
+        "책：書本"
+      ],
+      "grammar": "책 是「書本」。"
+    }
+  },
+  {
+    "id": "ko-objects-7-dictation",
+    "knowledgeId": "ko-objects-7",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "책",
+    "explanation": "책 是「書本」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "책",
+      "translation": "書本",
+      "vocabulary": [
+        "책：書本"
+      ],
+      "grammar": "책 是「書本」。"
+    }
+  },
+  {
+    "id": "ko-objects-8-mc",
+    "knowledgeId": "ko-objects-8",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "책상 的中文意思是甚麼？",
+    "answer": "書桌",
+    "explanation": "책상 是「書桌」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "書桌",
+      "帽子",
+      "字典",
+      "時鐘"
+    ],
+    "korean": {
+      "transcript": "책상",
+      "translation": "書桌",
+      "vocabulary": [
+        "책상：書桌"
+      ],
+      "grammar": "책상 是「書桌」。"
+    }
+  },
+  {
+    "id": "ko-objects-8-listening",
+    "knowledgeId": "ko-objects-8",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "書桌",
+    "explanation": "책상 是「書桌」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "書桌",
+      "帽子",
+      "字典",
+      "時鐘"
+    ],
+    "korean": {
+      "transcript": "책상",
+      "translation": "書桌",
+      "vocabulary": [
+        "책상：書桌"
+      ],
+      "grammar": "책상 是「書桌」。"
+    }
+  },
+  {
+    "id": "ko-objects-8-dictation",
+    "knowledgeId": "ko-objects-8",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "책상",
+    "explanation": "책상 是「書桌」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "책상",
+      "translation": "書桌",
+      "vocabulary": [
+        "책상：書桌"
+      ],
+      "grammar": "책상 是「書桌」。"
+    }
+  },
+  {
+    "id": "ko-objects-9-mc",
+    "knowledgeId": "ko-objects-9",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "모자 的中文意思是甚麼？",
+    "answer": "帽子",
+    "explanation": "모자 是「帽子」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "帽子",
+      "字典",
+      "時鐘",
+      "報紙"
+    ],
+    "korean": {
+      "transcript": "모자",
+      "translation": "帽子",
+      "vocabulary": [
+        "모자：帽子"
+      ],
+      "grammar": "모자 是「帽子」。"
+    }
+  },
+  {
+    "id": "ko-objects-9-listening",
+    "knowledgeId": "ko-objects-9",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "帽子",
+    "explanation": "모자 是「帽子」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "帽子",
+      "字典",
+      "時鐘",
+      "報紙"
+    ],
+    "korean": {
+      "transcript": "모자",
+      "translation": "帽子",
+      "vocabulary": [
+        "모자：帽子"
+      ],
+      "grammar": "모자 是「帽子」。"
+    }
+  },
+  {
+    "id": "ko-objects-9-dictation",
+    "knowledgeId": "ko-objects-9",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "모자",
+    "explanation": "모자 是「帽子」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "모자",
+      "translation": "帽子",
+      "vocabulary": [
+        "모자：帽子"
+      ],
+      "grammar": "모자 是「帽子」。"
+    }
+  },
+  {
+    "id": "ko-objects-10-mc",
+    "knowledgeId": "ko-objects-10",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "사전 的中文意思是甚麼？",
+    "answer": "字典",
+    "explanation": "사전 是「字典」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "字典",
+      "時鐘",
+      "報紙",
+      "眼鏡"
+    ],
+    "korean": {
+      "transcript": "사전",
+      "translation": "字典",
+      "vocabulary": [
+        "사전：字典"
+      ],
+      "grammar": "사전 是「字典」。"
+    }
+  },
+  {
+    "id": "ko-objects-10-listening",
+    "knowledgeId": "ko-objects-10",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "字典",
+    "explanation": "사전 是「字典」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "字典",
+      "時鐘",
+      "報紙",
+      "眼鏡"
+    ],
+    "korean": {
+      "transcript": "사전",
+      "translation": "字典",
+      "vocabulary": [
+        "사전：字典"
+      ],
+      "grammar": "사전 是「字典」。"
+    }
+  },
+  {
+    "id": "ko-objects-10-dictation",
+    "knowledgeId": "ko-objects-10",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "사전",
+    "explanation": "사전 是「字典」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "사전",
+      "translation": "字典",
+      "vocabulary": [
+        "사전：字典"
+      ],
+      "grammar": "사전 是「字典」。"
+    }
+  },
+  {
+    "id": "ko-objects-11-mc",
+    "knowledgeId": "ko-objects-11",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "시계 的中文意思是甚麼？",
+    "answer": "時鐘",
+    "explanation": "시계 是「時鐘」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "時鐘",
+      "報紙",
+      "眼鏡",
+      "雨傘"
+    ],
+    "korean": {
+      "transcript": "시계",
+      "translation": "時鐘",
+      "vocabulary": [
+        "시계：時鐘"
+      ],
+      "grammar": "시계 是「時鐘」。"
+    }
+  },
+  {
+    "id": "ko-objects-11-listening",
+    "knowledgeId": "ko-objects-11",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "時鐘",
+    "explanation": "시계 是「時鐘」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "時鐘",
+      "報紙",
+      "眼鏡",
+      "雨傘"
+    ],
+    "korean": {
+      "transcript": "시계",
+      "translation": "時鐘",
+      "vocabulary": [
+        "시계：時鐘"
+      ],
+      "grammar": "시계 是「時鐘」。"
+    }
+  },
+  {
+    "id": "ko-objects-11-dictation",
+    "knowledgeId": "ko-objects-11",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "시계",
+    "explanation": "시계 是「時鐘」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "시계",
+      "translation": "時鐘",
+      "vocabulary": [
+        "시계：時鐘"
+      ],
+      "grammar": "시계 是「時鐘」。"
+    }
+  },
+  {
+    "id": "ko-objects-12-mc",
+    "knowledgeId": "ko-objects-12",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "신문 的中文意思是甚麼？",
+    "answer": "報紙",
+    "explanation": "신문 是「報紙」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "報紙",
+      "眼鏡",
+      "雨傘",
+      "相機"
+    ],
+    "korean": {
+      "transcript": "신문",
+      "translation": "報紙",
+      "vocabulary": [
+        "신문：報紙"
+      ],
+      "grammar": "신문 是「報紙」。"
+    }
+  },
+  {
+    "id": "ko-objects-12-listening",
+    "knowledgeId": "ko-objects-12",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "報紙",
+    "explanation": "신문 是「報紙」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "報紙",
+      "眼鏡",
+      "雨傘",
+      "相機"
+    ],
+    "korean": {
+      "transcript": "신문",
+      "translation": "報紙",
+      "vocabulary": [
+        "신문：報紙"
+      ],
+      "grammar": "신문 是「報紙」。"
+    }
+  },
+  {
+    "id": "ko-objects-12-dictation",
+    "knowledgeId": "ko-objects-12",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "신문",
+    "explanation": "신문 是「報紙」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "신문",
+      "translation": "報紙",
+      "vocabulary": [
+        "신문：報紙"
+      ],
+      "grammar": "신문 是「報紙」。"
+    }
+  },
+  {
+    "id": "ko-objects-13-mc",
+    "knowledgeId": "ko-objects-13",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "안경 的中文意思是甚麼？",
+    "answer": "眼鏡",
+    "explanation": "안경 是「眼鏡」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "眼鏡",
+      "雨傘",
+      "相機",
+      "手機"
+    ],
+    "korean": {
+      "transcript": "안경",
+      "translation": "眼鏡",
+      "vocabulary": [
+        "안경：眼鏡"
+      ],
+      "grammar": "안경 是「眼鏡」。"
+    }
+  },
+  {
+    "id": "ko-objects-13-listening",
+    "knowledgeId": "ko-objects-13",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "眼鏡",
+    "explanation": "안경 是「眼鏡」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "眼鏡",
+      "雨傘",
+      "相機",
+      "手機"
+    ],
+    "korean": {
+      "transcript": "안경",
+      "translation": "眼鏡",
+      "vocabulary": [
+        "안경：眼鏡"
+      ],
+      "grammar": "안경 是「眼鏡」。"
+    }
+  },
+  {
+    "id": "ko-objects-13-dictation",
+    "knowledgeId": "ko-objects-13",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "안경",
+    "explanation": "안경 是「眼鏡」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "안경",
+      "translation": "眼鏡",
+      "vocabulary": [
+        "안경：眼鏡"
+      ],
+      "grammar": "안경 是「眼鏡」。"
+    }
+  },
+  {
+    "id": "ko-objects-14-mc",
+    "knowledgeId": "ko-objects-14",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "우산 的中文意思是甚麼？",
+    "answer": "雨傘",
+    "explanation": "우산 是「雨傘」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "雨傘",
+      "相機",
+      "手機",
+      "電子字典"
+    ],
+    "korean": {
+      "transcript": "우산",
+      "translation": "雨傘",
+      "vocabulary": [
+        "우산：雨傘"
+      ],
+      "grammar": "우산 是「雨傘」。"
+    }
+  },
+  {
+    "id": "ko-objects-14-listening",
+    "knowledgeId": "ko-objects-14",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "雨傘",
+    "explanation": "우산 是「雨傘」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "雨傘",
+      "相機",
+      "手機",
+      "電子字典"
+    ],
+    "korean": {
+      "transcript": "우산",
+      "translation": "雨傘",
+      "vocabulary": [
+        "우산：雨傘"
+      ],
+      "grammar": "우산 是「雨傘」。"
+    }
+  },
+  {
+    "id": "ko-objects-14-dictation",
+    "knowledgeId": "ko-objects-14",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "우산",
+    "explanation": "우산 是「雨傘」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "우산",
+      "translation": "雨傘",
+      "vocabulary": [
+        "우산：雨傘"
+      ],
+      "grammar": "우산 是「雨傘」。"
+    }
+  },
+  {
+    "id": "ko-objects-15-mc",
+    "knowledgeId": "ko-objects-15",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "카메라 的中文意思是甚麼？",
+    "answer": "相機",
+    "explanation": "카메라 是「相機」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "相機",
+      "手機",
+      "電子字典",
+      "地圖"
+    ],
+    "korean": {
+      "transcript": "카메라",
+      "translation": "相機",
+      "vocabulary": [
+        "카메라：相機"
+      ],
+      "grammar": "카메라 是「相機」。"
+    }
+  },
+  {
+    "id": "ko-objects-15-listening",
+    "knowledgeId": "ko-objects-15",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "相機",
+    "explanation": "카메라 是「相機」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "相機",
+      "手機",
+      "電子字典",
+      "地圖"
+    ],
+    "korean": {
+      "transcript": "카메라",
+      "translation": "相機",
+      "vocabulary": [
+        "카메라：相機"
+      ],
+      "grammar": "카메라 是「相機」。"
+    }
+  },
+  {
+    "id": "ko-objects-15-dictation",
+    "knowledgeId": "ko-objects-15",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "카메라",
+    "explanation": "카메라 是「相機」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "카메라",
+      "translation": "相機",
+      "vocabulary": [
+        "카메라：相機"
+      ],
+      "grammar": "카메라 是「相機」。"
+    }
+  },
+  {
+    "id": "ko-objects-16-mc",
+    "knowledgeId": "ko-objects-16",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "휴대폰 的中文意思是甚麼？",
+    "answer": "手機",
+    "explanation": "휴대폰 是「手機」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "手機",
+      "電子字典",
+      "地圖",
+      "筆袋"
+    ],
+    "korean": {
+      "transcript": "휴대폰",
+      "translation": "手機",
+      "vocabulary": [
+        "휴대폰：手機"
+      ],
+      "grammar": "휴대폰 是「手機」。"
+    }
+  },
+  {
+    "id": "ko-objects-16-listening",
+    "knowledgeId": "ko-objects-16",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "手機",
+    "explanation": "휴대폰 是「手機」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "手機",
+      "電子字典",
+      "地圖",
+      "筆袋"
+    ],
+    "korean": {
+      "transcript": "휴대폰",
+      "translation": "手機",
+      "vocabulary": [
+        "휴대폰：手機"
+      ],
+      "grammar": "휴대폰 是「手機」。"
+    }
+  },
+  {
+    "id": "ko-objects-16-dictation",
+    "knowledgeId": "ko-objects-16",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "휴대폰",
+    "explanation": "휴대폰 是「手機」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "휴대폰",
+      "translation": "手機",
+      "vocabulary": [
+        "휴대폰：手機"
+      ],
+      "grammar": "휴대폰 是「手機」。"
+    }
+  },
+  {
+    "id": "ko-objects-17-mc",
+    "knowledgeId": "ko-objects-17",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "전자사전 的中文意思是甚麼？",
+    "answer": "電子字典",
+    "explanation": "전자사전 是「電子字典」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "電子字典",
+      "地圖",
+      "筆袋",
+      "雜誌"
+    ],
+    "korean": {
+      "transcript": "전자사전",
+      "translation": "電子字典",
+      "vocabulary": [
+        "전자사전：電子字典"
+      ],
+      "grammar": "전자사전 是「電子字典」。"
+    }
+  },
+  {
+    "id": "ko-objects-17-listening",
+    "knowledgeId": "ko-objects-17",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "電子字典",
+    "explanation": "전자사전 是「電子字典」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "電子字典",
+      "地圖",
+      "筆袋",
+      "雜誌"
+    ],
+    "korean": {
+      "transcript": "전자사전",
+      "translation": "電子字典",
+      "vocabulary": [
+        "전자사전：電子字典"
+      ],
+      "grammar": "전자사전 是「電子字典」。"
+    }
+  },
+  {
+    "id": "ko-objects-17-dictation",
+    "knowledgeId": "ko-objects-17",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "전자사전",
+    "explanation": "전자사전 是「電子字典」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "전자사전",
+      "translation": "電子字典",
+      "vocabulary": [
+        "전자사전：電子字典"
+      ],
+      "grammar": "전자사전 是「電子字典」。"
+    }
+  },
+  {
+    "id": "ko-objects-18-mc",
+    "knowledgeId": "ko-objects-18",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "지도 的中文意思是甚麼？",
+    "answer": "地圖",
+    "explanation": "지도 是「地圖」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "地圖",
+      "筆袋",
+      "雜誌",
+      "錢包"
+    ],
+    "korean": {
+      "transcript": "지도",
+      "translation": "地圖",
+      "vocabulary": [
+        "지도：地圖"
+      ],
+      "grammar": "지도 是「地圖」。"
+    }
+  },
+  {
+    "id": "ko-objects-18-listening",
+    "knowledgeId": "ko-objects-18",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "地圖",
+    "explanation": "지도 是「地圖」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "地圖",
+      "筆袋",
+      "雜誌",
+      "錢包"
+    ],
+    "korean": {
+      "transcript": "지도",
+      "translation": "地圖",
+      "vocabulary": [
+        "지도：地圖"
+      ],
+      "grammar": "지도 是「地圖」。"
+    }
+  },
+  {
+    "id": "ko-objects-18-dictation",
+    "knowledgeId": "ko-objects-18",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "지도",
+    "explanation": "지도 是「地圖」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "지도",
+      "translation": "地圖",
+      "vocabulary": [
+        "지도：地圖"
+      ],
+      "grammar": "지도 是「地圖」。"
+    }
+  },
+  {
+    "id": "ko-objects-19-mc",
+    "knowledgeId": "ko-objects-19",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "필통 的中文意思是甚麼？",
+    "answer": "筆袋",
+    "explanation": "필통 是「筆袋」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "筆袋",
+      "雜誌",
+      "錢包",
+      "尺"
+    ],
+    "korean": {
+      "transcript": "필통",
+      "translation": "筆袋",
+      "vocabulary": [
+        "필통：筆袋"
+      ],
+      "grammar": "필통 是「筆袋」。"
+    }
+  },
+  {
+    "id": "ko-objects-19-listening",
+    "knowledgeId": "ko-objects-19",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "筆袋",
+    "explanation": "필통 是「筆袋」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "筆袋",
+      "雜誌",
+      "錢包",
+      "尺"
+    ],
+    "korean": {
+      "transcript": "필통",
+      "translation": "筆袋",
+      "vocabulary": [
+        "필통：筆袋"
+      ],
+      "grammar": "필통 是「筆袋」。"
+    }
+  },
+  {
+    "id": "ko-objects-19-dictation",
+    "knowledgeId": "ko-objects-19",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "필통",
+    "explanation": "필통 是「筆袋」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "필통",
+      "translation": "筆袋",
+      "vocabulary": [
+        "필통：筆袋"
+      ],
+      "grammar": "필통 是「筆袋」。"
+    }
+  },
+  {
+    "id": "ko-objects-20-mc",
+    "knowledgeId": "ko-objects-20",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "잡지 的中文意思是甚麼？",
+    "answer": "雜誌",
+    "explanation": "잡지 是「雜誌」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "雜誌",
+      "錢包",
+      "尺",
+      "交通卡"
+    ],
+    "korean": {
+      "transcript": "잡지",
+      "translation": "雜誌",
+      "vocabulary": [
+        "잡지：雜誌"
+      ],
+      "grammar": "잡지 是「雜誌」。"
+    }
+  },
+  {
+    "id": "ko-objects-20-listening",
+    "knowledgeId": "ko-objects-20",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "雜誌",
+    "explanation": "잡지 是「雜誌」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "雜誌",
+      "錢包",
+      "尺",
+      "交通卡"
+    ],
+    "korean": {
+      "transcript": "잡지",
+      "translation": "雜誌",
+      "vocabulary": [
+        "잡지：雜誌"
+      ],
+      "grammar": "잡지 是「雜誌」。"
+    }
+  },
+  {
+    "id": "ko-objects-20-dictation",
+    "knowledgeId": "ko-objects-20",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "잡지",
+    "explanation": "잡지 是「雜誌」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "잡지",
+      "translation": "雜誌",
+      "vocabulary": [
+        "잡지：雜誌"
+      ],
+      "grammar": "잡지 是「雜誌」。"
+    }
+  },
+  {
+    "id": "ko-objects-21-mc",
+    "knowledgeId": "ko-objects-21",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "지갑 的中文意思是甚麼？",
+    "answer": "錢包",
+    "explanation": "지갑 是「錢包」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "錢包",
+      "尺",
+      "交通卡",
+      "紙巾"
+    ],
+    "korean": {
+      "transcript": "지갑",
+      "translation": "錢包",
+      "vocabulary": [
+        "지갑：錢包"
+      ],
+      "grammar": "지갑 是「錢包」。"
+    }
+  },
+  {
+    "id": "ko-objects-21-listening",
+    "knowledgeId": "ko-objects-21",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "錢包",
+    "explanation": "지갑 是「錢包」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "錢包",
+      "尺",
+      "交通卡",
+      "紙巾"
+    ],
+    "korean": {
+      "transcript": "지갑",
+      "translation": "錢包",
+      "vocabulary": [
+        "지갑：錢包"
+      ],
+      "grammar": "지갑 是「錢包」。"
+    }
+  },
+  {
+    "id": "ko-objects-21-dictation",
+    "knowledgeId": "ko-objects-21",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "지갑",
+    "explanation": "지갑 是「錢包」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "지갑",
+      "translation": "錢包",
+      "vocabulary": [
+        "지갑：錢包"
+      ],
+      "grammar": "지갑 是「錢包」。"
+    }
+  },
+  {
+    "id": "ko-objects-22-mc",
+    "knowledgeId": "ko-objects-22",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "자 的中文意思是甚麼？",
+    "answer": "尺",
+    "explanation": "자 是「尺」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "尺",
+      "交通卡",
+      "紙巾",
+      "水"
+    ],
+    "korean": {
+      "transcript": "자",
+      "translation": "尺",
+      "vocabulary": [
+        "자：尺"
+      ],
+      "grammar": "자 是「尺」。"
+    }
+  },
+  {
+    "id": "ko-objects-22-listening",
+    "knowledgeId": "ko-objects-22",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "尺",
+    "explanation": "자 是「尺」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "尺",
+      "交通卡",
+      "紙巾",
+      "水"
+    ],
+    "korean": {
+      "transcript": "자",
+      "translation": "尺",
+      "vocabulary": [
+        "자：尺"
+      ],
+      "grammar": "자 是「尺」。"
+    }
+  },
+  {
+    "id": "ko-objects-22-dictation",
+    "knowledgeId": "ko-objects-22",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "자",
+    "explanation": "자 是「尺」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "자",
+      "translation": "尺",
+      "vocabulary": [
+        "자：尺"
+      ],
+      "grammar": "자 是「尺」。"
+    }
+  },
+  {
+    "id": "ko-objects-23-mc",
+    "knowledgeId": "ko-objects-23",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "교통카드 的中文意思是甚麼？",
+    "answer": "交通卡",
+    "explanation": "교통카드 是「交通卡」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "交通卡",
+      "紙巾",
+      "水",
+      "可樂"
+    ],
+    "korean": {
+      "transcript": "교통카드",
+      "translation": "交通卡",
+      "vocabulary": [
+        "교통카드：交通卡"
+      ],
+      "grammar": "교통카드 是「交通卡」。"
+    }
+  },
+  {
+    "id": "ko-objects-23-listening",
+    "knowledgeId": "ko-objects-23",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "交通卡",
+    "explanation": "교통카드 是「交通卡」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "交通卡",
+      "紙巾",
+      "水",
+      "可樂"
+    ],
+    "korean": {
+      "transcript": "교통카드",
+      "translation": "交通卡",
+      "vocabulary": [
+        "교통카드：交通卡"
+      ],
+      "grammar": "교통카드 是「交通卡」。"
+    }
+  },
+  {
+    "id": "ko-objects-23-dictation",
+    "knowledgeId": "ko-objects-23",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "교통카드",
+    "explanation": "교통카드 是「交通卡」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "교통카드",
+      "translation": "交通卡",
+      "vocabulary": [
+        "교통카드：交通卡"
+      ],
+      "grammar": "교통카드 是「交通卡」。"
+    }
+  },
+  {
+    "id": "ko-objects-24-mc",
+    "knowledgeId": "ko-objects-24",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "휴지 的中文意思是甚麼？",
+    "answer": "紙巾",
+    "explanation": "휴지 是「紙巾」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "紙巾",
+      "水",
+      "可樂",
+      "果汁"
+    ],
+    "korean": {
+      "transcript": "휴지",
+      "translation": "紙巾",
+      "vocabulary": [
+        "휴지：紙巾"
+      ],
+      "grammar": "휴지 是「紙巾」。"
+    }
+  },
+  {
+    "id": "ko-objects-24-listening",
+    "knowledgeId": "ko-objects-24",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "紙巾",
+    "explanation": "휴지 是「紙巾」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "紙巾",
+      "水",
+      "可樂",
+      "果汁"
+    ],
+    "korean": {
+      "transcript": "휴지",
+      "translation": "紙巾",
+      "vocabulary": [
+        "휴지：紙巾"
+      ],
+      "grammar": "휴지 是「紙巾」。"
+    }
+  },
+  {
+    "id": "ko-objects-24-dictation",
+    "knowledgeId": "ko-objects-24",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "휴지",
+    "explanation": "휴지 是「紙巾」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "휴지",
+      "translation": "紙巾",
+      "vocabulary": [
+        "휴지：紙巾"
+      ],
+      "grammar": "휴지 是「紙巾」。"
+    }
+  },
+  {
+    "id": "ko-objects-25-mc",
+    "knowledgeId": "ko-objects-25",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "물 的中文意思是甚麼？",
+    "answer": "水",
+    "explanation": "물 是「水」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "水",
+      "可樂",
+      "果汁",
+      "電視"
+    ],
+    "korean": {
+      "transcript": "물",
+      "translation": "水",
+      "vocabulary": [
+        "물：水"
+      ],
+      "grammar": "물 是「水」。"
+    }
+  },
+  {
+    "id": "ko-objects-25-listening",
+    "knowledgeId": "ko-objects-25",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "水",
+    "explanation": "물 是「水」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "水",
+      "可樂",
+      "果汁",
+      "電視"
+    ],
+    "korean": {
+      "transcript": "물",
+      "translation": "水",
+      "vocabulary": [
+        "물：水"
+      ],
+      "grammar": "물 是「水」。"
+    }
+  },
+  {
+    "id": "ko-objects-25-dictation",
+    "knowledgeId": "ko-objects-25",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "물",
+    "explanation": "물 是「水」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "물",
+      "translation": "水",
+      "vocabulary": [
+        "물：水"
+      ],
+      "grammar": "물 是「水」。"
+    }
+  },
+  {
+    "id": "ko-objects-26-mc",
+    "knowledgeId": "ko-objects-26",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "콜라 的中文意思是甚麼？",
+    "answer": "可樂",
+    "explanation": "콜라 是「可樂」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "可樂",
+      "果汁",
+      "電視",
+      "床"
+    ],
+    "korean": {
+      "transcript": "콜라",
+      "translation": "可樂",
+      "vocabulary": [
+        "콜라：可樂"
+      ],
+      "grammar": "콜라 是「可樂」。"
+    }
+  },
+  {
+    "id": "ko-objects-26-listening",
+    "knowledgeId": "ko-objects-26",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "可樂",
+    "explanation": "콜라 是「可樂」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "可樂",
+      "果汁",
+      "電視",
+      "床"
+    ],
+    "korean": {
+      "transcript": "콜라",
+      "translation": "可樂",
+      "vocabulary": [
+        "콜라：可樂"
+      ],
+      "grammar": "콜라 是「可樂」。"
+    }
+  },
+  {
+    "id": "ko-objects-26-dictation",
+    "knowledgeId": "ko-objects-26",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "콜라",
+    "explanation": "콜라 是「可樂」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "콜라",
+      "translation": "可樂",
+      "vocabulary": [
+        "콜라：可樂"
+      ],
+      "grammar": "콜라 是「可樂」。"
+    }
+  },
+  {
+    "id": "ko-objects-27-mc",
+    "knowledgeId": "ko-objects-27",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "주스 的中文意思是甚麼？",
+    "answer": "果汁",
+    "explanation": "주스 是「果汁」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "果汁",
+      "電視",
+      "床",
+      "雪櫃"
+    ],
+    "korean": {
+      "transcript": "주스",
+      "translation": "果汁",
+      "vocabulary": [
+        "주스：果汁"
+      ],
+      "grammar": "주스 是「果汁」。"
+    }
+  },
+  {
+    "id": "ko-objects-27-listening",
+    "knowledgeId": "ko-objects-27",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "果汁",
+    "explanation": "주스 是「果汁」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "果汁",
+      "電視",
+      "床",
+      "雪櫃"
+    ],
+    "korean": {
+      "transcript": "주스",
+      "translation": "果汁",
+      "vocabulary": [
+        "주스：果汁"
+      ],
+      "grammar": "주스 是「果汁」。"
+    }
+  },
+  {
+    "id": "ko-objects-27-dictation",
+    "knowledgeId": "ko-objects-27",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "주스",
+    "explanation": "주스 是「果汁」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "주스",
+      "translation": "果汁",
+      "vocabulary": [
+        "주스：果汁"
+      ],
+      "grammar": "주스 是「果汁」。"
+    }
+  },
+  {
+    "id": "ko-objects-28-mc",
+    "knowledgeId": "ko-objects-28",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "텔레비전 的中文意思是甚麼？",
+    "answer": "電視",
+    "explanation": "텔레비전 是「電視」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "電視",
+      "床",
+      "雪櫃",
+      "電腦"
+    ],
+    "korean": {
+      "transcript": "텔레비전",
+      "translation": "電視",
+      "vocabulary": [
+        "텔레비전：電視"
+      ],
+      "grammar": "텔레비전 是「電視」。"
+    }
+  },
+  {
+    "id": "ko-objects-28-listening",
+    "knowledgeId": "ko-objects-28",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "電視",
+    "explanation": "텔레비전 是「電視」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "電視",
+      "床",
+      "雪櫃",
+      "電腦"
+    ],
+    "korean": {
+      "transcript": "텔레비전",
+      "translation": "電視",
+      "vocabulary": [
+        "텔레비전：電視"
+      ],
+      "grammar": "텔레비전 是「電視」。"
+    }
+  },
+  {
+    "id": "ko-objects-28-dictation",
+    "knowledgeId": "ko-objects-28",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "텔레비전",
+    "explanation": "텔레비전 是「電視」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "텔레비전",
+      "translation": "電視",
+      "vocabulary": [
+        "텔레비전：電視"
+      ],
+      "grammar": "텔레비전 是「電視」。"
+    }
+  },
+  {
+    "id": "ko-objects-29-mc",
+    "knowledgeId": "ko-objects-29",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "침대 的中文意思是甚麼？",
+    "answer": "床",
+    "explanation": "침대 是「床」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "床",
+      "雪櫃",
+      "電腦",
+      "窗戶"
+    ],
+    "korean": {
+      "transcript": "침대",
+      "translation": "床",
+      "vocabulary": [
+        "침대：床"
+      ],
+      "grammar": "침대 是「床」。"
+    }
+  },
+  {
+    "id": "ko-objects-29-listening",
+    "knowledgeId": "ko-objects-29",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "床",
+    "explanation": "침대 是「床」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "床",
+      "雪櫃",
+      "電腦",
+      "窗戶"
+    ],
+    "korean": {
+      "transcript": "침대",
+      "translation": "床",
+      "vocabulary": [
+        "침대：床"
+      ],
+      "grammar": "침대 是「床」。"
+    }
+  },
+  {
+    "id": "ko-objects-29-dictation",
+    "knowledgeId": "ko-objects-29",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "침대",
+    "explanation": "침대 是「床」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "침대",
+      "translation": "床",
+      "vocabulary": [
+        "침대：床"
+      ],
+      "grammar": "침대 是「床」。"
+    }
+  },
+  {
+    "id": "ko-objects-30-mc",
+    "knowledgeId": "ko-objects-30",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "냉장고 的中文意思是甚麼？",
+    "answer": "雪櫃",
+    "explanation": "냉장고 是「雪櫃」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "雪櫃",
+      "電腦",
+      "窗戶",
+      "黑板"
+    ],
+    "korean": {
+      "transcript": "냉장고",
+      "translation": "雪櫃",
+      "vocabulary": [
+        "냉장고：雪櫃"
+      ],
+      "grammar": "냉장고 是「雪櫃」。"
+    }
+  },
+  {
+    "id": "ko-objects-30-listening",
+    "knowledgeId": "ko-objects-30",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "雪櫃",
+    "explanation": "냉장고 是「雪櫃」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "雪櫃",
+      "電腦",
+      "窗戶",
+      "黑板"
+    ],
+    "korean": {
+      "transcript": "냉장고",
+      "translation": "雪櫃",
+      "vocabulary": [
+        "냉장고：雪櫃"
+      ],
+      "grammar": "냉장고 是「雪櫃」。"
+    }
+  },
+  {
+    "id": "ko-objects-30-dictation",
+    "knowledgeId": "ko-objects-30",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "냉장고",
+    "explanation": "냉장고 是「雪櫃」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "냉장고",
+      "translation": "雪櫃",
+      "vocabulary": [
+        "냉장고：雪櫃"
+      ],
+      "grammar": "냉장고 是「雪櫃」。"
+    }
+  },
+  {
+    "id": "ko-objects-31-mc",
+    "knowledgeId": "ko-objects-31",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "컴퓨터 的中文意思是甚麼？",
+    "answer": "電腦",
+    "explanation": "컴퓨터 是「電腦」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "電腦",
+      "窗戶",
+      "黑板",
+      "書包"
+    ],
+    "korean": {
+      "transcript": "컴퓨터",
+      "translation": "電腦",
+      "vocabulary": [
+        "컴퓨터：電腦"
+      ],
+      "grammar": "컴퓨터 是「電腦」。"
+    }
+  },
+  {
+    "id": "ko-objects-31-listening",
+    "knowledgeId": "ko-objects-31",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "電腦",
+    "explanation": "컴퓨터 是「電腦」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "電腦",
+      "窗戶",
+      "黑板",
+      "書包"
+    ],
+    "korean": {
+      "transcript": "컴퓨터",
+      "translation": "電腦",
+      "vocabulary": [
+        "컴퓨터：電腦"
+      ],
+      "grammar": "컴퓨터 是「電腦」。"
+    }
+  },
+  {
+    "id": "ko-objects-31-dictation",
+    "knowledgeId": "ko-objects-31",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "컴퓨터",
+    "explanation": "컴퓨터 是「電腦」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "컴퓨터",
+      "translation": "電腦",
+      "vocabulary": [
+        "컴퓨터：電腦"
+      ],
+      "grammar": "컴퓨터 是「電腦」。"
+    }
+  },
+  {
+    "id": "ko-objects-32-mc",
+    "knowledgeId": "ko-objects-32",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "창문 的中文意思是甚麼？",
+    "answer": "窗戶",
+    "explanation": "창문 是「窗戶」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "窗戶",
+      "黑板",
+      "書包",
+      "筆記本"
+    ],
+    "korean": {
+      "transcript": "창문",
+      "translation": "窗戶",
+      "vocabulary": [
+        "창문：窗戶"
+      ],
+      "grammar": "창문 是「窗戶」。"
+    }
+  },
+  {
+    "id": "ko-objects-32-listening",
+    "knowledgeId": "ko-objects-32",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "窗戶",
+    "explanation": "창문 是「窗戶」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "窗戶",
+      "黑板",
+      "書包",
+      "筆記本"
+    ],
+    "korean": {
+      "transcript": "창문",
+      "translation": "窗戶",
+      "vocabulary": [
+        "창문：窗戶"
+      ],
+      "grammar": "창문 是「窗戶」。"
+    }
+  },
+  {
+    "id": "ko-objects-32-dictation",
+    "knowledgeId": "ko-objects-32",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "창문",
+    "explanation": "창문 是「窗戶」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "창문",
+      "translation": "窗戶",
+      "vocabulary": [
+        "창문：窗戶"
+      ],
+      "grammar": "창문 是「窗戶」。"
+    }
+  },
+  {
+    "id": "ko-objects-33-mc",
+    "knowledgeId": "ko-objects-33",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "칠판 的中文意思是甚麼？",
+    "answer": "黑板",
+    "explanation": "칠판 是「黑板」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "黑板",
+      "書包",
+      "筆記本",
+      "原子筆"
+    ],
+    "korean": {
+      "transcript": "칠판",
+      "translation": "黑板",
+      "vocabulary": [
+        "칠판：黑板"
+      ],
+      "grammar": "칠판 是「黑板」。"
+    }
+  },
+  {
+    "id": "ko-objects-33-listening",
+    "knowledgeId": "ko-objects-33",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "黑板",
+    "explanation": "칠판 是「黑板」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "options": [
+      "黑板",
+      "書包",
+      "筆記本",
+      "原子筆"
+    ],
+    "korean": {
+      "transcript": "칠판",
+      "translation": "黑板",
+      "vocabulary": [
+        "칠판：黑板"
+      ],
+      "grammar": "칠판 是「黑板」。"
+    }
+  },
+  {
+    "id": "ko-objects-33-dictation",
+    "knowledgeId": "ko-objects-33",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "칠판",
+    "explanation": "칠판 是「黑板」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp20–24; K2 pp1–9",
+    "korean": {
+      "transcript": "칠판",
+      "translation": "黑板",
+      "vocabulary": [
+        "칠판：黑板"
+      ],
+      "grammar": "칠판 是「黑板」。"
+    }
+  },
+  {
+    "id": "ko-culture-1-mc",
+    "knowledgeId": "ko-culture-1",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "효자손 的中文意思是甚麼？",
+    "answer": "抓背器",
+    "explanation": "효자손 是「抓背器」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K2 p10",
+    "options": [
+      "抓背器",
+      "傳統小矮桌",
+      "竹夫人"
+    ],
+    "korean": {
+      "transcript": "효자손",
+      "translation": "抓背器",
+      "vocabulary": [
+        "효자손：抓背器"
+      ],
+      "grammar": "효자손 是「抓背器」。"
+    }
+  },
+  {
+    "id": "ko-culture-1-listening",
+    "knowledgeId": "ko-culture-1",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "抓背器",
+    "explanation": "효자손 是「抓背器」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K2 p10",
+    "options": [
+      "抓背器",
+      "傳統小矮桌",
+      "竹夫人"
+    ],
+    "korean": {
+      "transcript": "효자손",
+      "translation": "抓背器",
+      "vocabulary": [
+        "효자손：抓背器"
+      ],
+      "grammar": "효자손 是「抓背器」。"
+    }
+  },
+  {
+    "id": "ko-culture-1-dictation",
+    "knowledgeId": "ko-culture-1",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "효자손",
+    "explanation": "효자손 是「抓背器」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K2 p10",
+    "korean": {
+      "transcript": "효자손",
+      "translation": "抓背器",
+      "vocabulary": [
+        "효자손：抓背器"
+      ],
+      "grammar": "효자손 是「抓背器」。"
+    }
+  },
+  {
+    "id": "ko-culture-2-mc",
+    "knowledgeId": "ko-culture-2",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "소반 的中文意思是甚麼？",
+    "answer": "傳統小矮桌",
+    "explanation": "소반 是「傳統小矮桌」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K2 p10",
+    "options": [
+      "傳統小矮桌",
+      "竹夫人",
+      "抓背器"
+    ],
+    "korean": {
+      "transcript": "소반",
+      "translation": "傳統小矮桌",
+      "vocabulary": [
+        "소반：傳統小矮桌"
+      ],
+      "grammar": "소반 是「傳統小矮桌」。"
+    }
+  },
+  {
+    "id": "ko-culture-2-listening",
+    "knowledgeId": "ko-culture-2",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "傳統小矮桌",
+    "explanation": "소반 是「傳統小矮桌」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K2 p10",
+    "options": [
+      "傳統小矮桌",
+      "竹夫人",
+      "抓背器"
+    ],
+    "korean": {
+      "transcript": "소반",
+      "translation": "傳統小矮桌",
+      "vocabulary": [
+        "소반：傳統小矮桌"
+      ],
+      "grammar": "소반 是「傳統小矮桌」。"
+    }
+  },
+  {
+    "id": "ko-culture-2-dictation",
+    "knowledgeId": "ko-culture-2",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "소반",
+    "explanation": "소반 是「傳統小矮桌」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K2 p10",
+    "korean": {
+      "transcript": "소반",
+      "translation": "傳統小矮桌",
+      "vocabulary": [
+        "소반：傳統小矮桌"
+      ],
+      "grammar": "소반 是「傳統小矮桌」。"
+    }
+  },
+  {
+    "id": "ko-culture-3-mc",
+    "knowledgeId": "ko-culture-3",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "죽부인 的中文意思是甚麼？",
+    "answer": "竹夫人",
+    "explanation": "죽부인 是「竹夫人」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K2 p10",
+    "options": [
+      "竹夫人",
+      "抓背器",
+      "傳統小矮桌"
+    ],
+    "korean": {
+      "transcript": "죽부인",
+      "translation": "竹夫人",
+      "vocabulary": [
+        "죽부인：竹夫人"
+      ],
+      "grammar": "죽부인 是「竹夫人」。"
+    }
+  },
+  {
+    "id": "ko-culture-3-listening",
+    "knowledgeId": "ko-culture-3",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聆聽韓文，選出中文意思。",
+    "answer": "竹夫人",
+    "explanation": "죽부인 是「竹夫人」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "source": "K2 p10",
+    "options": [
+      "竹夫人",
+      "抓背器",
+      "傳統小矮桌"
+    ],
+    "korean": {
+      "transcript": "죽부인",
+      "translation": "竹夫人",
+      "vocabulary": [
+        "죽부인：竹夫人"
+      ],
+      "grammar": "죽부인 是「竹夫人」。"
+    }
+  },
+  {
+    "id": "ko-culture-3-dictation",
+    "knowledgeId": "ko-culture-3",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入韓文。",
+    "answer": "죽부인",
+    "explanation": "죽부인 是「竹夫人」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K2 p10",
+    "korean": {
+      "transcript": "죽부인",
+      "translation": "竹夫人",
+      "vocabulary": [
+        "죽부인：竹夫人"
+      ],
+      "grammar": "죽부인 是「竹夫人」。"
+    }
+  },
+  {
+    "id": "ko-greeting-mc",
+    "knowledgeId": "ko-greeting",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "初次見面",
+    "answer": "만나서 반가워요.",
+    "explanation": "初次見面可用 만나서 반가워요。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp3,13,16–17",
+    "options": [
+      "안녕히 가세요.",
+      "만나서 반가워요.",
+      "안녕히 계세요."
+    ],
+    "korean": {
+      "transcript": "만나서 반가워요.",
+      "translation": "很高興認識你。",
+      "vocabulary": [],
+      "grammar": "初次見面可用 만나서 반가워요。"
+    }
+  },
+  {
+    "id": "ko-greeting-listen",
+    "knowledgeId": "ko-greeting",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "만나서 반가워요.",
+    "explanation": "初次見面可用 만나서 반가워요。",
+    "topic": "自我介紹與身分",
+    "difficulty": "進階",
+    "source": "K1 pp3,13,16–17",
+    "korean": {
+      "transcript": "만나서 반가워요.",
+      "translation": "很高興認識你。",
+      "vocabulary": [],
+      "grammar": "初次見面可用 만나서 반가워요。"
+    }
+  },
+  {
+    "id": "ko-farewell-stay-mc",
+    "knowledgeId": "ko-farewell-stay",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "向留下的人道別",
+    "answer": "안녕히 계세요.",
+    "explanation": "계세요 指對方留下。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp3,17",
+    "options": [
+      "안녕히 가세요.",
+      "안녕히 계세요.",
+      "안녕하세요?"
+    ],
+    "korean": {
+      "transcript": "안녕히 계세요.",
+      "translation": "再見（對留下的人說）。",
+      "vocabulary": [],
+      "grammar": "계세요 指對方留下。"
+    }
+  },
+  {
+    "id": "ko-farewell-stay-listen",
+    "knowledgeId": "ko-farewell-stay",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "안녕히 계세요.",
+    "explanation": "계세요 指對方留下。",
+    "topic": "自我介紹與身分",
+    "difficulty": "進階",
+    "source": "K1 pp3,17",
+    "korean": {
+      "transcript": "안녕히 계세요.",
+      "translation": "再見（對留下的人說）。",
+      "vocabulary": [],
+      "grammar": "계세요 指對方留下。"
+    }
+  },
+  {
+    "id": "ko-farewell-leave-mc",
+    "knowledgeId": "ko-farewell-leave",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "向離開的人道別",
+    "answer": "안녕히 가세요.",
+    "explanation": "가세요 指對方離開。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp3,17",
+    "options": [
+      "안녕히 계세요.",
+      "안녕하세요?",
+      "안녕히 가세요."
+    ],
+    "korean": {
+      "transcript": "안녕히 가세요.",
+      "translation": "再見（對離開的人說）。",
+      "vocabulary": [],
+      "grammar": "가세요 指對方離開。"
+    }
+  },
+  {
+    "id": "ko-farewell-leave-listen",
+    "knowledgeId": "ko-farewell-leave",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "안녕히 가세요.",
+    "explanation": "가세요 指對方離開。",
+    "topic": "自我介紹與身分",
+    "difficulty": "進階",
+    "source": "K1 pp3,17",
+    "korean": {
+      "transcript": "안녕히 가세요.",
+      "translation": "再見（對離開的人說）。",
+      "vocabulary": [],
+      "grammar": "가세요 指對方離開。"
+    }
+  },
+  {
+    "id": "ko-topic-vowel-mc",
+    "knowledgeId": "ko-topic-vowel",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "저___ 학생이에요.",
+    "answer": "는",
+    "explanation": "저 無收音，用 는。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp4,17–18",
+    "options": [
+      "은",
+      "는",
+      "이",
+      "가"
+    ],
+    "korean": {
+      "transcript": "저는 학생이에요.",
+      "translation": "我是學生。",
+      "vocabulary": [],
+      "grammar": "저 無收音，用 는。"
+    }
+  },
+  {
+    "id": "ko-topic-vowel-listen",
+    "knowledgeId": "ko-topic-vowel",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "저는 학생이에요.",
+    "explanation": "저 無收音，用 는。",
+    "topic": "自我介紹與身分",
+    "difficulty": "進階",
+    "source": "K1 pp4,17–18",
+    "korean": {
+      "transcript": "저는 학생이에요.",
+      "translation": "我是學生。",
+      "vocabulary": [],
+      "grammar": "저 無收音，用 는。"
+    }
+  },
+  {
+    "id": "ko-topic-final-mc",
+    "knowledgeId": "ko-topic-final",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "학생___ 한국 사람이에요.",
+    "answer": "은",
+    "explanation": "학생 有收音，用 은。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp4,18",
+    "options": [
+      "는",
+      "은",
+      "가",
+      "와"
+    ],
+    "korean": {
+      "transcript": "학생은 한국 사람이에요.",
+      "translation": "學生是韓國人。",
+      "vocabulary": [],
+      "grammar": "학생 有收音，用 은。"
+    }
+  },
+  {
+    "id": "ko-topic-final-listen",
+    "knowledgeId": "ko-topic-final",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "학생은 한국 사람이에요.",
+    "explanation": "학생 有收音，用 은。",
+    "topic": "自我介紹與身分",
+    "difficulty": "進階",
+    "source": "K1 pp4,18",
+    "korean": {
+      "transcript": "학생은 한국 사람이에요.",
+      "translation": "學生是韓國人。",
+      "vocabulary": [],
+      "grammar": "학생 有收音，用 은。"
+    }
+  },
+  {
+    "id": "ko-copula-final-mc",
+    "knowledgeId": "ko-copula-final",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "저는 기자가 아니라 학생___ .",
+    "answer": "이에요",
+    "explanation": "학생 有收音，用 이에요。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp4,18",
+    "options": [
+      "예요",
+      "이에요",
+      "가",
+      "는"
+    ],
+    "korean": {
+      "transcript": "저는 기자가 아니라 학생이에요.",
+      "translation": "我不是記者，而是學生。",
+      "vocabulary": [],
+      "grammar": "학생 有收音，用 이에요。"
+    }
+  },
+  {
+    "id": "ko-copula-final-listen",
+    "knowledgeId": "ko-copula-final",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "저는 기자가 아니라 학생이에요.",
+    "explanation": "학생 有收音，用 이에요。",
+    "topic": "自我介紹與身分",
+    "difficulty": "進階",
+    "source": "K1 pp4,18",
+    "korean": {
+      "transcript": "저는 기자가 아니라 학생이에요.",
+      "translation": "我不是記者，而是學生。",
+      "vocabulary": [],
+      "grammar": "학생 有收音，用 이에요。"
+    }
+  },
+  {
+    "id": "ko-copula-vowel-mc",
+    "knowledgeId": "ko-copula-vowel",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "저는 의사___ .",
+    "answer": "예요",
+    "explanation": "의사 無收音，用 예요。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp4,18",
+    "options": [
+      "이에요",
+      "예요",
+      "이",
+      "은"
+    ],
+    "korean": {
+      "transcript": "저는 의사예요.",
+      "translation": "我是醫生。",
+      "vocabulary": [],
+      "grammar": "의사 無收音，用 예요。"
+    }
+  },
+  {
+    "id": "ko-copula-vowel-listen",
+    "knowledgeId": "ko-copula-vowel",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "저는 의사예요.",
+    "explanation": "의사 無收音，用 예요。",
+    "topic": "自我介紹與身分",
+    "difficulty": "進階",
+    "source": "K1 pp4,18",
+    "korean": {
+      "transcript": "저는 의사예요.",
+      "translation": "我是醫生。",
+      "vocabulary": [],
+      "grammar": "의사 無收音，用 예요。"
+    }
+  },
+  {
+    "id": "ko-formal-mc",
+    "knowledgeId": "ko-formal",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "저는 군인___ .",
+    "answer": "입니다",
+    "explanation": "입니다 是正式禮貌肯定句結尾。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp6,19",
+    "options": [
+      "입니까",
+      "입니다",
+      "없어요",
+      "주세요"
+    ],
+    "korean": {
+      "transcript": "저는 군인입니다.",
+      "translation": "我是軍人。",
+      "vocabulary": [],
+      "grammar": "입니다 是正式禮貌肯定句結尾。"
+    }
+  },
+  {
+    "id": "ko-formal-listen",
+    "knowledgeId": "ko-formal",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "저는 군인입니다.",
+    "explanation": "입니다 是正式禮貌肯定句結尾。",
+    "topic": "自我介紹與身分",
+    "difficulty": "進階",
+    "source": "K1 pp6,19",
+    "korean": {
+      "transcript": "저는 군인입니다.",
+      "translation": "我是軍人。",
+      "vocabulary": [],
+      "grammar": "입니다 是正式禮貌肯定句結尾。"
+    }
+  },
+  {
+    "id": "ko-formal-question-mc",
+    "knowledgeId": "ko-formal-question",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "학생___?",
+    "answer": "입니까",
+    "explanation": "입니까 用於正式疑問句。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp6,19",
+    "options": [
+      "입니다",
+      "입니까",
+      "있어요",
+      "주세요"
+    ],
+    "korean": {
+      "transcript": "학생입니까?",
+      "translation": "是學生嗎？",
+      "vocabulary": [],
+      "grammar": "입니까 用於正式疑問句。"
+    }
+  },
+  {
+    "id": "ko-formal-question-listen",
+    "knowledgeId": "ko-formal-question",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "학생입니까?",
+    "explanation": "입니까 用於正式疑問句。",
+    "topic": "自我介紹與身分",
+    "difficulty": "進階",
+    "source": "K1 pp6,19",
+    "korean": {
+      "transcript": "학생입니까?",
+      "translation": "是學生嗎？",
+      "vocabulary": [],
+      "grammar": "입니까 用於正式疑問句。"
+    }
+  },
+  {
+    "id": "ko-negative-final-mc",
+    "knowledgeId": "ko-negative-final",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "저는 학생___ 아닙니다.",
+    "answer": "이",
+    "explanation": "학생 有收音，否定句使用 이 아닙니다。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp7,19",
+    "options": [
+      "가",
+      "이",
+      "는",
+      "와"
+    ],
+    "korean": {
+      "transcript": "저는 학생이 아닙니다.",
+      "translation": "我不是學生。",
+      "vocabulary": [],
+      "grammar": "학생 有收音，否定句使用 이 아닙니다。"
+    }
+  },
+  {
+    "id": "ko-negative-final-listen",
+    "knowledgeId": "ko-negative-final",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "저는 학생이 아닙니다.",
+    "explanation": "학생 有收音，否定句使用 이 아닙니다。",
+    "topic": "自我介紹與身分",
+    "difficulty": "進階",
+    "source": "K1 pp7,19",
+    "korean": {
+      "transcript": "저는 학생이 아닙니다.",
+      "translation": "我不是學生。",
+      "vocabulary": [],
+      "grammar": "학생 有收音，否定句使用 이 아닙니다。"
+    }
+  },
+  {
+    "id": "ko-negative-vowel-mc",
+    "knowledgeId": "ko-negative-vowel",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "저는 의사___ 아닙니다.",
+    "answer": "가",
+    "explanation": "의사 無收音，使用 가 아닙니다。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp7,19",
+    "options": [
+      "이",
+      "가",
+      "은",
+      "과"
+    ],
+    "korean": {
+      "transcript": "저는 의사가 아닙니다.",
+      "translation": "我不是醫生。",
+      "vocabulary": [],
+      "grammar": "의사 無收音，使用 가 아닙니다。"
+    }
+  },
+  {
+    "id": "ko-negative-vowel-listen",
+    "knowledgeId": "ko-negative-vowel",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "저는 의사가 아닙니다.",
+    "explanation": "의사 無收音，使用 가 아닙니다。",
+    "topic": "自我介紹與身分",
+    "difficulty": "進階",
+    "source": "K1 pp7,19",
+    "korean": {
+      "transcript": "저는 의사가 아닙니다.",
+      "translation": "我不是醫生。",
+      "vocabulary": [],
+      "grammar": "의사 無收音，使用 가 아닙니다。"
+    }
+  },
+  {
+    "id": "ko-exist-final-mc",
+    "knowledgeId": "ko-exist-final",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "우산___ 있어요.",
+    "answer": "이",
+    "explanation": "우산 有收音，用 이。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 p22",
+    "options": [
+      "가",
+      "이",
+      "는",
+      "와"
+    ],
+    "korean": {
+      "transcript": "우산이 있어요.",
+      "translation": "有雨傘。",
+      "vocabulary": [],
+      "grammar": "우산 有收音，用 이。"
+    }
+  },
+  {
+    "id": "ko-exist-final-listen",
+    "knowledgeId": "ko-exist-final",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "우산이 있어요.",
+    "explanation": "우산 有收音，用 이。",
+    "topic": "物件、位置與購物",
+    "difficulty": "進階",
+    "source": "K1 p22",
+    "korean": {
+      "transcript": "우산이 있어요.",
+      "translation": "有雨傘。",
+      "vocabulary": [],
+      "grammar": "우산 有收音，用 이。"
+    }
+  },
+  {
+    "id": "ko-exist-vowel-mc",
+    "knowledgeId": "ko-exist-vowel",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "의자___ 있어요.",
+    "answer": "가",
+    "explanation": "의자 無收音，用 가。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 p22",
+    "options": [
+      "이",
+      "가",
+      "은",
+      "과"
+    ],
+    "korean": {
+      "transcript": "의자가 있어요.",
+      "translation": "有椅子。",
+      "vocabulary": [],
+      "grammar": "의자 無收音，用 가。"
+    }
+  },
+  {
+    "id": "ko-exist-vowel-listen",
+    "knowledgeId": "ko-exist-vowel",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "의자가 있어요.",
+    "explanation": "의자 無收音，用 가。",
+    "topic": "物件、位置與購物",
+    "difficulty": "進階",
+    "source": "K1 p22",
+    "korean": {
+      "transcript": "의자가 있어요.",
+      "translation": "有椅子。",
+      "vocabulary": [],
+      "grammar": "의자 無收音，用 가。"
+    }
+  },
+  {
+    "id": "ko-absence-mc",
+    "knowledgeId": "ko-absence",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "選擇表示沒有書本的句子。",
+    "answer": "책이 없어요.",
+    "explanation": "없어요 表示沒有；있어요 表示有。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 p22",
+    "options": [
+      "책이 있어요.",
+      "책이 없어요.",
+      "책 주세요."
+    ],
+    "korean": {
+      "transcript": "책이 없어요.",
+      "translation": "沒有書本。",
+      "vocabulary": [],
+      "grammar": "없어요 表示沒有；있어요 表示有。"
+    }
+  },
+  {
+    "id": "ko-absence-listen",
+    "knowledgeId": "ko-absence",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "책이 없어요.",
+    "explanation": "없어요 表示沒有；있어요 表示有。",
+    "topic": "物件、位置與購物",
+    "difficulty": "進階",
+    "source": "K1 p22",
+    "korean": {
+      "transcript": "책이 없어요.",
+      "translation": "沒有書本。",
+      "vocabulary": [],
+      "grammar": "없어요 表示沒有；있어요 表示有。"
+    }
+  },
+  {
+    "id": "ko-near-mc",
+    "knowledgeId": "ko-near",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "靠近說話者的物品用哪個指示詞？",
+    "answer": "이거",
+    "explanation": "이거 指靠近說話者的東西。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp23–24",
+    "options": [
+      "이거",
+      "그거",
+      "저거"
+    ],
+    "korean": {
+      "transcript": "이거는 책이에요.",
+      "translation": "這是書本。",
+      "vocabulary": [],
+      "grammar": "이거 指靠近說話者的東西。"
+    }
+  },
+  {
+    "id": "ko-near-listen",
+    "knowledgeId": "ko-near",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "이거는 책이에요.",
+    "explanation": "이거 指靠近說話者的東西。",
+    "topic": "物件、位置與購物",
+    "difficulty": "進階",
+    "source": "K1 pp23–24",
+    "korean": {
+      "transcript": "이거는 책이에요.",
+      "translation": "這是書本。",
+      "vocabulary": [],
+      "grammar": "이거 指靠近說話者的東西。"
+    }
+  },
+  {
+    "id": "ko-listener-mc",
+    "knowledgeId": "ko-listener",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "靠近聽話者的物品用哪個指示詞？",
+    "answer": "그거",
+    "explanation": "그거 指靠近聽話者的東西。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp23–24",
+    "options": [
+      "이거",
+      "그거",
+      "저거"
+    ],
+    "korean": {
+      "transcript": "그거는 책이에요.",
+      "translation": "那是書本。",
+      "vocabulary": [],
+      "grammar": "그거 指靠近聽話者的東西。"
+    }
+  },
+  {
+    "id": "ko-listener-listen",
+    "knowledgeId": "ko-listener",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "그거는 책이에요.",
+    "explanation": "그거 指靠近聽話者的東西。",
+    "topic": "物件、位置與購物",
+    "difficulty": "進階",
+    "source": "K1 pp23–24",
+    "korean": {
+      "transcript": "그거는 책이에요.",
+      "translation": "那是書本。",
+      "vocabulary": [],
+      "grammar": "그거 指靠近聽話者的東西。"
+    }
+  },
+  {
+    "id": "ko-far-mc",
+    "knowledgeId": "ko-far",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "遠離雙方的物品用哪個指示詞？",
+    "answer": "저거",
+    "explanation": "저거 指遠離雙方的東西。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K1 pp23–24",
+    "options": [
+      "이거",
+      "그거",
+      "저거"
+    ],
+    "korean": {
+      "transcript": "저거는 책이에요.",
+      "translation": "那邊的是書本。",
+      "vocabulary": [],
+      "grammar": "저거 指遠離雙方的東西。"
+    }
+  },
+  {
+    "id": "ko-far-listen",
+    "knowledgeId": "ko-far",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "저거는 책이에요.",
+    "explanation": "저거 指遠離雙方的東西。",
+    "topic": "物件、位置與購物",
+    "difficulty": "進階",
+    "source": "K1 pp23–24",
+    "korean": {
+      "transcript": "저거는 책이에요.",
+      "translation": "那邊的是書本。",
+      "vocabulary": [],
+      "grammar": "저거 指遠離雙方的東西。"
+    }
+  },
+  {
+    "id": "ko-request-mc",
+    "knowledgeId": "ko-request",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "請給我書本。",
+    "answer": "책 주세요.",
+    "explanation": "名詞後加 주세요 表示請給我。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K2 p2",
+    "options": [
+      "책이 없어요.",
+      "책 주세요.",
+      "책이에요."
+    ],
+    "korean": {
+      "transcript": "책 주세요.",
+      "translation": "請給我書本。",
+      "vocabulary": [],
+      "grammar": "名詞後加 주세요 表示請給我。"
+    }
+  },
+  {
+    "id": "ko-request-listen",
+    "knowledgeId": "ko-request",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "책 주세요.",
+    "explanation": "名詞後加 주세요 表示請給我。",
+    "topic": "物件、位置與購物",
+    "difficulty": "進階",
+    "source": "K2 p2",
+    "korean": {
+      "transcript": "책 주세요.",
+      "translation": "請給我書本。",
+      "vocabulary": [],
+      "grammar": "名詞後加 주세요 表示請給我。"
+    }
+  },
+  {
+    "id": "ko-and-hago-mc",
+    "knowledgeId": "ko-and-hago",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "지우개___ 연필 주세요.",
+    "answer": "하고",
+    "explanation": "하고 連接兩個名詞，不受收音限制。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K2 p3",
+    "options": [
+      "하고",
+      "입니다",
+      "없어요"
+    ],
+    "korean": {
+      "transcript": "지우개하고 연필 주세요.",
+      "translation": "請給我橡皮擦和鉛筆。",
+      "vocabulary": [],
+      "grammar": "하고 連接兩個名詞，不受收音限制。"
+    }
+  },
+  {
+    "id": "ko-and-hago-listen",
+    "knowledgeId": "ko-and-hago",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "지우개하고 연필 주세요.",
+    "explanation": "하고 連接兩個名詞，不受收音限制。",
+    "topic": "物件、位置與購物",
+    "difficulty": "進階",
+    "source": "K2 p3",
+    "korean": {
+      "transcript": "지우개하고 연필 주세요.",
+      "translation": "請給我橡皮擦和鉛筆。",
+      "vocabulary": [],
+      "grammar": "하고 連接兩個名詞，不受收音限制。"
+    }
+  },
+  {
+    "id": "ko-and-wa-mc",
+    "knowledgeId": "ko-and-wa",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "의자___ 책상이 있어요.",
+    "answer": "와",
+    "explanation": "의자 無收音，用 와。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K2 p3",
+    "options": [
+      "과",
+      "와",
+      "이",
+      "은"
+    ],
+    "korean": {
+      "transcript": "의자와 책상이 있어요.",
+      "translation": "有椅子和書桌。",
+      "vocabulary": [],
+      "grammar": "의자 無收音，用 와。"
+    }
+  },
+  {
+    "id": "ko-and-wa-listen",
+    "knowledgeId": "ko-and-wa",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "의자와 책상이 있어요.",
+    "explanation": "의자 無收音，用 와。",
+    "topic": "物件、位置與購物",
+    "difficulty": "進階",
+    "source": "K2 p3",
+    "korean": {
+      "transcript": "의자와 책상이 있어요.",
+      "translation": "有椅子和書桌。",
+      "vocabulary": [],
+      "grammar": "의자 無收音，用 와。"
+    }
+  },
+  {
+    "id": "ko-and-gwa-mc",
+    "knowledgeId": "ko-and-gwa",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "책___ 공책이 있어요.",
+    "answer": "과",
+    "explanation": "책 有收音，用 과。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K2 p3",
+    "options": [
+      "와",
+      "과",
+      "가",
+      "는"
+    ],
+    "korean": {
+      "transcript": "책과 공책이 있어요.",
+      "translation": "有書本和筆記本。",
+      "vocabulary": [],
+      "grammar": "책 有收音，用 과。"
+    }
+  },
+  {
+    "id": "ko-and-gwa-listen",
+    "knowledgeId": "ko-and-gwa",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "책과 공책이 있어요.",
+    "explanation": "책 有收音，用 과。",
+    "topic": "物件、位置與購物",
+    "difficulty": "進階",
+    "source": "K2 p3",
+    "korean": {
+      "transcript": "책과 공책이 있어요.",
+      "translation": "有書本和筆記本。",
+      "vocabulary": [],
+      "grammar": "책 有收音，用 과。"
+    }
+  },
+  {
+    "id": "ko-intonation-mc",
+    "knowledgeId": "ko-intonation",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "課本指出一般疑問句句末語調如何？",
+    "answer": "上升",
+    "explanation": "課本指出陳述句句末下降，疑問句句末上升。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 p14",
+    "options": [
+      "上升",
+      "下降",
+      "完全沒有變化"
+    ],
+    "korean": {
+      "transcript": "학생이에요?",
+      "translation": "是學生嗎？",
+      "vocabulary": [],
+      "grammar": "課本指出陳述句句末下降，疑問句句末上升。"
+    }
+  },
+  {
+    "id": "ko-intonation-listen",
+    "knowledgeId": "ko-intonation",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聆聽並輸入完整韓文句子。",
+    "answer": "학생이에요?",
+    "explanation": "課本指出陳述句句末下降，疑問句句末上升。",
+    "topic": "自我介紹與身分",
+    "difficulty": "進階",
+    "source": "K1 p14",
+    "korean": {
+      "transcript": "학생이에요?",
+      "translation": "是學生嗎？",
+      "vocabulary": [],
+      "grammar": "課本指出陳述句句末下降，疑問句句末上升。"
+    }
+  },
+  {
+    "id": "ko-dialog-0-reading",
+    "knowledgeId": "ko-dialog-0",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "안녕하세요. 저는 미나예요. 일본 사람이에요. 의사예요.\n美娜是哪國人？",
+    "answer": "日本",
+    "explanation": "일본 사람 指日本人。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp5–8",
+    "options": [
+      "韓國",
+      "日本",
+      "中國"
+    ],
+    "korean": {
+      "transcript": "안녕하세요. 저는 미나예요. 일본 사람이에요. 의사예요.",
+      "translation": "你好，我是美娜。我是日本人，是醫生。",
+      "vocabulary": [],
+      "grammar": "일본 사람 指日本人。"
+    }
+  },
+  {
+    "id": "ko-dialog-0-listening",
+    "knowledgeId": "ko-dialog-0",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "美娜是哪國人？",
+    "answer": "日本",
+    "explanation": "일본 사람 指日本人。",
+    "topic": "自我介紹與身分",
+    "difficulty": "理解",
+    "source": "K1 pp5–8",
+    "options": [
+      "韓國",
+      "日本",
+      "中國"
+    ],
+    "korean": {
+      "transcript": "안녕하세요. 저는 미나예요. 일본 사람이에요. 의사예요.",
+      "translation": "你好，我是美娜。我是日本人，是醫生。",
+      "vocabulary": [],
+      "grammar": "일본 사람 指日本人。"
+    }
+  },
+  {
+    "id": "ko-dialog-1-reading",
+    "knowledgeId": "ko-dialog-1",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "A: 우산 있어요? B: 아니요, 없어요. A: 그럼 연필 주세요.\n客人最後想要甚麼？",
+    "answer": "鉛筆",
+    "explanation": "연필 주세요 表示請給我鉛筆。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K2 pp1–4",
+    "options": [
+      "雨傘",
+      "鉛筆",
+      "字典"
+    ],
+    "korean": {
+      "transcript": "우산 있어요? 아니요, 없어요. 그럼 연필 주세요.",
+      "translation": "A：有雨傘嗎？B：沒有。A：那麼請給我鉛筆。",
+      "vocabulary": [],
+      "grammar": "연필 주세요 表示請給我鉛筆。"
+    }
+  },
+  {
+    "id": "ko-dialog-1-listening",
+    "knowledgeId": "ko-dialog-1",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "客人最後想要甚麼？",
+    "answer": "鉛筆",
+    "explanation": "연필 주세요 表示請給我鉛筆。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K2 pp1–4",
+    "options": [
+      "雨傘",
+      "鉛筆",
+      "字典"
+    ],
+    "korean": {
+      "transcript": "우산 있어요? 아니요, 없어요. 그럼 연필 주세요.",
+      "translation": "A：有雨傘嗎？B：沒有。A：那麼請給我鉛筆。",
+      "vocabulary": [],
+      "grammar": "연필 주세요 表示請給我鉛筆。"
+    }
+  },
+  {
+    "id": "ko-dialog-2-reading",
+    "knowledgeId": "ko-dialog-2",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "제 방이에요. 침대와 책상이 있어요. 텔레비전은 없어요.\n房間沒有甚麼？",
+    "answer": "電視",
+    "explanation": "텔레비전은 없어요 表示沒有電視。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K2 p8",
+    "options": [
+      "床",
+      "書桌",
+      "電視"
+    ],
+    "korean": {
+      "transcript": "제 방이에요. 침대와 책상이 있어요. 텔레비전은 없어요.",
+      "translation": "這是我的房間。有床和書桌，沒有電視。",
+      "vocabulary": [],
+      "grammar": "텔레비전은 없어요 表示沒有電視。"
+    }
+  },
+  {
+    "id": "ko-dialog-2-listening",
+    "knowledgeId": "ko-dialog-2",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "房間沒有甚麼？",
+    "answer": "電視",
+    "explanation": "텔레비전은 없어요 表示沒有電視。",
+    "topic": "物件、位置與購物",
+    "difficulty": "理解",
+    "source": "K2 p8",
+    "options": [
+      "床",
+      "書桌",
+      "電視"
+    ],
+    "korean": {
+      "transcript": "제 방이에요. 침대와 책상이 있어요. 텔레비전은 없어요.",
+      "translation": "這是我的房間。有床和書桌，沒有電視。",
+      "vocabulary": [],
+      "grammar": "텔레비전은 없어요 表示沒有電視。"
+    }
   }
 ]
