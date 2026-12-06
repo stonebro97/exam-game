@@ -10825,5 +10825,1012 @@
     "difficulty": "理解",
     "source": "19.4.pdf",
     "knowledgeId": "eng-Result so adverb"
+  },
+  {
+    "id": "ces-audit-20261206-1",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "哪項描述符合課本所述性騷擾？",
+    "answer": "不受歡迎且帶有性意味的言語或行為",
+    "options": [
+      "不受歡迎且帶有性意味的言語或行為",
+      "雙方自願的一般問候",
+      "普通課堂討論",
+      "尊重他人界線"
+    ],
+    "explanation": "重點是不受歡迎及帶有性意味。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p15",
+    "knowledgeId": "ces-audit-性騷擾定義"
+  },
+  {
+    "id": "ces-audit-20261206-2",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "不受歡迎且帶有性意味的評論屬哪類？",
+    "answer": "言語騷擾",
+    "options": [
+      "言語騷擾",
+      "正常問候",
+      "體育活動",
+      "健康溝通"
+    ],
+    "explanation": "課本將帶有性意味的言語列作言語騷擾。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p15",
+    "knowledgeId": "ces-audit-性騷擾形式"
+  },
+  {
+    "id": "ces-audit-20261206-3",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "不受歡迎且帶有性意味的手勢屬哪類？",
+    "answer": "非言語的行為",
+    "options": [
+      "非言語的行為",
+      "一般文字交流",
+      "健康運動",
+      "正常學習"
+    ],
+    "explanation": "手勢可屬非言語行為。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p15",
+    "knowledgeId": "ces-audit-非言語行為"
+  },
+  {
+    "id": "ces-audit-20261206-4",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "不了解他人界線而誤以為冒犯性玩笑無害，反映甚麼原因？",
+    "answer": "認知不足",
+    "options": [
+      "認知不足",
+      "充足睡眠",
+      "均衡飲食",
+      "正向溝通"
+    ],
+    "explanation": "對性騷擾認知不足可能令青少年忽視他人感受。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p16",
+    "knowledgeId": "ces-audit-性騷擾原因"
+  },
+  {
+    "id": "ces-audit-20261206-5",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "模仿媒體中不尊重他人的行為，屬甚麼因素？",
+    "answer": "大眾媒體影響",
+    "options": [
+      "大眾媒體影響",
+      "健康生活習慣",
+      "個人衛生",
+      "體能訓練"
+    ],
+    "explanation": "媒體內容可能影響青少年的態度和行為。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p16",
+    "knowledgeId": "ces-audit-媒體影響"
+  },
+  {
+    "id": "ces-audit-20261206-6",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "受害者出現焦慮、自我形象低落，屬哪方面影響？",
+    "answer": "心理及生理方面",
+    "options": [
+      "心理及生理方面",
+      "財政收入增加",
+      "學業必然進步",
+      "體能改善"
+    ],
+    "explanation": "課本列出焦慮、自我形象低落等影響。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p17",
+    "knowledgeId": "ces-audit-性騷擾心理影響"
+  },
+  {
+    "id": "ces-audit-20261206-7",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "受害者因擔心他人目光而疏遠朋友，屬哪方面影響？",
+    "answer": "社交方面",
+    "options": [
+      "社交方面",
+      "飲食方面",
+      "交通方面",
+      "理財方面"
+    ],
+    "explanation": "人際信任和關係可能受損。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p17",
+    "knowledgeId": "ces-audit-性騷擾社交影響"
+  },
+  {
+    "id": "ces-audit-20261206-8",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "課本指出騷擾者可能需要承擔甚麼？",
+    "answer": "法律責任",
+    "options": [
+      "法律責任",
+      "學業獎勵",
+      "免除責任",
+      "運動獎項"
+    ],
+    "explanation": "性騷擾可能涉及法律責任。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p17",
+    "knowledgeId": "ces-audit-性騷擾法律影響"
+  },
+  {
+    "id": "ces-audit-20261206-9",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "課本指出毒品可能造成哪類依賴？",
+    "answer": "生理及心理依賴",
+    "options": [
+      "生理及心理依賴",
+      "只會改善健康",
+      "只會提升記憶",
+      "必然改善睡眠"
+    ],
+    "explanation": "毒品可影響神經系統並造成依賴。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p18",
+    "knowledgeId": "ces-audit-吸毒與依賴"
+  },
+  {
+    "id": "ces-audit-20261206-10",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "根據課本2023年圖表，21歲以下被呈報吸毒人士男性比例是多少？",
+    "answer": "71.2%",
+    "options": [
+      "71.2%",
+      "28.8%",
+      "50%",
+      "100%"
+    ],
+    "explanation": "圖表列男性71.2%、女性28.8%。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p19",
+    "knowledgeId": "ces-audit-吸毒資料分析"
+  },
+  {
+    "id": "ces-audit-20261206-11",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "因好奇或想逃避壓力而接觸毒品，屬哪類原因？",
+    "answer": "個人因素",
+    "options": [
+      "個人因素",
+      "地理因素",
+      "季節因素",
+      "交通因素"
+    ],
+    "explanation": "好奇及逃避壓力是課本列出的個人因素。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p20",
+    "knowledgeId": "ces-audit-吸毒個人因素"
+  },
+  {
+    "id": "ces-audit-20261206-12",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "因朋友施壓而接觸毒品，屬哪類原因？",
+    "answer": "朋輩因素",
+    "options": [
+      "朋輩因素",
+      "氣候因素",
+      "飲食因素",
+      "運動因素"
+    ],
+    "explanation": "朋輩影響可增加接觸不良行為的風險。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p20",
+    "knowledgeId": "ces-audit-吸毒朋輩因素"
+  },
+  {
+    "id": "ces-audit-20261206-13",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "缺乏家人關懷及支援，屬哪類原因？",
+    "answer": "家庭因素",
+    "options": [
+      "家庭因素",
+      "科技發明",
+      "天氣變化",
+      "交通安排"
+    ],
+    "explanation": "課本將家庭關係及關懷不足列作家庭因素。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p20",
+    "knowledgeId": "ces-audit-吸毒家庭因素"
+  },
+  {
+    "id": "ces-audit-20261206-14",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "吸毒可能對哪方面造成傷害？",
+    "answer": "身體器官和精神健康",
+    "options": [
+      "身體器官和精神健康",
+      "只會增加體能",
+      "必然提升專注力",
+      "必然改善人際關係"
+    ],
+    "explanation": "課本指出吸毒可損害器官和精神健康。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p21",
+    "knowledgeId": "ces-audit-吸毒健康影響"
+  },
+  {
+    "id": "ces-audit-20261206-15",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "因吸毒而與家人朋友產生衝突，屬甚麼影響？",
+    "answer": "損害人際關係",
+    "options": [
+      "損害人際關係",
+      "提高社交能力",
+      "改善經濟",
+      "提高學業成績"
+    ],
+    "explanation": "吸毒可能損害信任及人際關係。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p21",
+    "knowledgeId": "ces-audit-吸毒人際影響"
+  },
+  {
+    "id": "ces-audit-20261206-16",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "課本調查表中，吸毒學生逃學比例24.4%，不吸毒學生5.3%，相差多少個百分點？",
+    "answer": "19.1",
+    "options": [
+      "19.1",
+      "29.7",
+      "5.3",
+      "24.4"
+    ],
+    "explanation": "24.4減5.3等於19.1個百分點；不能單憑相關性證明因果。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p21",
+    "knowledgeId": "ces-audit-吸毒資料比較"
+  },
+  {
+    "id": "ces-audit-20261206-17",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "哪項說法符合課本對電子煙和加熱煙的描述？",
+    "answer": "同樣可能含有害物質",
+    "options": [
+      "同樣可能含有害物質",
+      "完全無害",
+      "必然不會成癮",
+      "可代替運動"
+    ],
+    "explanation": "課本指出另類吸煙產品也可危害健康。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p22",
+    "knowledgeId": "ces-audit-煙草危害"
+  },
+  {
+    "id": "ces-audit-20261206-18",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "模仿有吸煙習慣的家人屬哪項原因？",
+    "answer": "家庭因素",
+    "options": [
+      "家庭因素",
+      "氣候因素",
+      "地理因素",
+      "學習成果"
+    ],
+    "explanation": "家庭成員行為可能影響青少年。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p23",
+    "knowledgeId": "ces-audit-吸煙原因"
+  },
+  {
+    "id": "ces-audit-20261206-19",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "香煙中哪種物質會令人上癮？",
+    "answer": "尼古丁",
+    "options": [
+      "尼古丁",
+      "水",
+      "氧氣",
+      "纖維素"
+    ],
+    "explanation": "課本列尼古丁為可令人上癮的物質。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p24",
+    "knowledgeId": "ces-audit-尼古丁"
+  },
+  {
+    "id": "ces-audit-20261206-20",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "課本指出一氧化碳可造成甚麼影響？",
+    "answer": "降低血液帶氧能力",
+    "options": [
+      "降低血液帶氧能力",
+      "提高血液帶氧能力",
+      "改善肺部健康",
+      "促進骨骼生長"
+    ],
+    "explanation": "一氧化碳妨礙血液運送氧氣。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p24",
+    "knowledgeId": "ces-audit-一氧化碳"
+  },
+  {
+    "id": "ces-audit-20261206-21",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "課本指出香煙中的焦油與哪項危害相關？",
+    "answer": "呼吸系統損害及癌症風險",
+    "options": [
+      "呼吸系統損害及癌症風險",
+      "改善呼吸",
+      "提高免疫力",
+      "促進運動表現"
+    ],
+    "explanation": "焦油含有害物質，與呼吸系統疾病及癌症風險相關。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p24",
+    "knowledgeId": "ces-audit-焦油"
+  },
+  {
+    "id": "ces-audit-20261206-22",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "把大量零用錢花在香煙上，屬哪方面影響？",
+    "answer": "經濟困難",
+    "options": [
+      "經濟困難",
+      "改善財政",
+      "增加儲蓄",
+      "提高學習效率"
+    ],
+    "explanation": "購買香煙會增加支出。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V1 p24",
+    "knowledgeId": "ces-audit-吸煙經濟影響"
+  },
+  {
+    "id": "ces-audit-20261206-23",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "陌生網友要求分享私密影像，較安全的做法是甚麼？",
+    "answer": "拒絕分享並向可信任成人求助",
+    "options": [
+      "拒絕分享並向可信任成人求助",
+      "為取悅對方而分享",
+      "提供更多個人資料",
+      "獨自承受威脅"
+    ],
+    "explanation": "課本指出私密影像可能被濫用，應保護私隱並求助。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V2 pp15–16",
+    "knowledgeId": "ces-audit-網絡私隱"
+  },
+  {
+    "id": "ces-audit-20261206-24",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "收到以公開私密影像作威脅的訊息，應如何處理？",
+    "answer": "停止接觸、保留威脅訊息並向可信任成人求助",
+    "options": [
+      "停止接觸、保留威脅訊息並向可信任成人求助",
+      "繼續提供個人資料",
+      "獨自處理不告訴任何人",
+      "轉發私密影像"
+    ],
+    "explanation": "應保護自己並尋求支援，不要轉發私密影像。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V2 p16",
+    "knowledgeId": "ces-audit-網絡勒索"
+  },
+  {
+    "id": "ces-audit-20261206-25",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "預防不良行為，哪項是課本提出的自我裝備？",
+    "answer": "學習正確知識和生活技能",
+    "options": [
+      "學習正確知識和生活技能",
+      "忽略風險",
+      "只依靠運氣",
+      "服從所有朋輩要求"
+    ],
+    "explanation": "正確知識、生活技能、健康生活及價值觀有助預防。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V2 p17",
+    "knowledgeId": "ces-audit-裝備自己"
+  },
+  {
+    "id": "ces-audit-20261206-26",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "課本NOT拒絕技巧中，No代表甚麼？",
+    "answer": "明確拒絕",
+    "options": [
+      "明確拒絕",
+      "立即接受",
+      "保持沉默並跟從",
+      "隱瞞事件"
+    ],
+    "explanation": "No即不要，清楚表達拒絕。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V2 p18",
+    "knowledgeId": "ces-audit-NOT技巧N"
+  },
+  {
+    "id": "ces-audit-20261206-27",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "課本NOT拒絕技巧中，Off代表甚麼？",
+    "answer": "立即離開危險情境",
+    "options": [
+      "立即離開危險情境",
+      "留下觀望",
+      "加入活動",
+      "邀請更多人參與"
+    ],
+    "explanation": "Off是立即離開，減少受誘惑。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V2 p18",
+    "knowledgeId": "ces-audit-NOT技巧O"
+  },
+  {
+    "id": "ces-audit-20261206-28",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "課本NOT拒絕技巧中，Tell代表甚麼？",
+    "answer": "告訴可信任的人",
+    "options": [
+      "告訴可信任的人",
+      "向陌生人公開私隱",
+      "隱瞞問題",
+      "責怪自己"
+    ],
+    "explanation": "Tell是告訴可信任的人並尋求支援。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V2 p18",
+    "knowledgeId": "ces-audit-NOT技巧T"
+  },
+  {
+    "id": "ces-audit-20261206-29",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "已出現不良行為問題時，哪項是重回正軌的方法？",
+    "answer": "向家長、師長或社工求助",
+    "options": [
+      "向家長、師長或社工求助",
+      "拒絕所有協助",
+      "繼續隱瞞",
+      "放棄學習"
+    ],
+    "explanation": "可信任成人及專業人士可提供支援。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V2 p18",
+    "knowledgeId": "ces-audit-重回正軌求助"
+  },
+  {
+    "id": "ces-audit-20261206-30",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "參加輔導課程的主要目的為何？",
+    "answer": "認識不良行為危害並學習改善方法",
+    "options": [
+      "認識不良行為危害並學習改善方法",
+      "逃避所有責任",
+      "增加不良行為機會",
+      "取代所有學業"
+    ],
+    "explanation": "輔導可協助青少年重回正軌。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V2 p19",
+    "knowledgeId": "ces-audit-輔導課程"
+  },
+  {
+    "id": "ces-audit-20261206-31",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "課本的社區支援服務計劃可提供甚麼？",
+    "answer": "個人及家庭輔導",
+    "options": [
+      "個人及家庭輔導",
+      "鼓勵違法行為",
+      "取消所有家庭聯繫",
+      "保證考試滿分"
+    ],
+    "explanation": "課本列個人及家庭輔導、支援小組等服務。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "source": "V2 p19",
+    "knowledgeId": "ces-audit-社區支援"
+  },
+  {
+    "id": "ces-audit-20261206-32",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "審核及通過政府財政預算屬哪個機關職能？",
+    "answer": "立法會",
+    "options": [
+      "立法會",
+      "裁判法院",
+      "區議會",
+      "學校"
+    ],
+    "explanation": "課本將審議撥款列為立法會職能。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p15",
+    "knowledgeId": "ces-audit-立法會職能"
+  },
+  {
+    "id": "ces-audit-20261206-33",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "就政府工作提出質詢是誰的職能？",
+    "answer": "立法會",
+    "options": [
+      "立法會",
+      "終審法院",
+      "學校",
+      "消防處"
+    ],
+    "explanation": "立法會可就政府工作提出質詢。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p15",
+    "knowledgeId": "ces-audit-監察政府"
+  },
+  {
+    "id": "ces-audit-20261206-34",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "香港司法機關中哪個法院處理終審上訴？",
+    "answer": "終審法院",
+    "options": [
+      "終審法院",
+      "裁判法院",
+      "區議會",
+      "行政會議"
+    ],
+    "explanation": "終審法院處理終審上訴。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p16",
+    "knowledgeId": "ces-audit-終審法院"
+  },
+  {
+    "id": "ces-audit-20261206-35",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "課本指出哪種法院審理一般刑事案件？",
+    "answer": "裁判法院",
+    "options": [
+      "裁判法院",
+      "立法會",
+      "行政會議",
+      "區議會"
+    ],
+    "explanation": "裁判法院審理一般刑事案件。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p16",
+    "knowledgeId": "ces-audit-裁判法院"
+  },
+  {
+    "id": "ces-audit-20261206-36",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "政府官員出席立法會解釋法案，屬甚麼關係？",
+    "answer": "行政與立法互相配合",
+    "options": [
+      "行政與立法互相配合",
+      "法院代替政府施政",
+      "區議會代替司法",
+      "取消立法程序"
+    ],
+    "explanation": "行政與立法機關可透過溝通及審議合作。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p17",
+    "knowledgeId": "ces-audit-行政立法配合"
+  },
+  {
+    "id": "ces-audit-20261206-37",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "市民申請法院審查政府部門決策是否合法，屬甚麼程序？",
+    "answer": "司法覆核",
+    "options": [
+      "司法覆核",
+      "立法會選舉",
+      "行政長官選舉",
+      "財政預算"
+    ],
+    "explanation": "司法覆核涉及法院審查公權力決策的合法性。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p17",
+    "knowledgeId": "ces-audit-司法覆核"
+  },
+  {
+    "id": "ces-audit-20261206-38",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按照課本，行政長官每屆任期多久？",
+    "answer": "5年",
+    "options": [
+      "5年",
+      "4年",
+      "3年",
+      "6年"
+    ],
+    "explanation": "教材列明每屆五年，可連任一次。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p22",
+    "knowledgeId": "ces-audit-行政長官任期"
+  },
+  {
+    "id": "ces-audit-20261206-39",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按照課本，行政長官參選者最低年齡是多少？",
+    "answer": "40歲",
+    "options": [
+      "40歲",
+      "18歲",
+      "21歲",
+      "30歲"
+    ],
+    "explanation": "課本列出年滿40周歲等條件。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p22",
+    "knowledgeId": "ces-audit-行政長官資格"
+  },
+  {
+    "id": "ces-audit-20261206-40",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "課本指出哪個委員會審查相關選舉候選人的資格？",
+    "answer": "候選人資格審查委員會",
+    "options": [
+      "候選人資格審查委員會",
+      "區議會",
+      "終審法院",
+      "教育局"
+    ],
+    "explanation": "教材列明候選人資格審查委員會的職能。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p22",
+    "knowledgeId": "ces-audit-資格審查"
+  },
+  {
+    "id": "ces-audit-20261206-41",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按課本所載制度，選舉委員會共有多少名委員？",
+    "answer": "1500",
+    "options": [
+      "1500",
+      "1200",
+      "300",
+      "90"
+    ],
+    "explanation": "圖表列五個界別，每界300人。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p23",
+    "knowledgeId": "ces-audit-選委會人數"
+  },
+  {
+    "id": "ces-audit-20261206-42",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按課本圖表，選舉委員會分為多少個界別？",
+    "answer": "5",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "explanation": "教材圖表列五個界別。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V3 p23",
+    "knowledgeId": "ces-audit-選委會界別"
+  },
+  {
+    "id": "ces-audit-20261206-43",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "根據課本，全民國家安全教育日是哪一天？",
+    "answer": "4月15日",
+    "options": [
+      "4月15日",
+      "7月1日",
+      "10月1日",
+      "12月4日"
+    ],
+    "explanation": "課本列每年4月15日。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V4 p6",
+    "knowledgeId": "ces-audit-國安教育日"
+  },
+  {
+    "id": "ces-audit-20261206-44",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "課本將總體國家安全觀核心要義歸納為甚麼？",
+    "answer": "一個總體、五大要素、五個統籌",
+    "options": [
+      "一個總體、五大要素、五個統籌",
+      "三個總體、兩大要素",
+      "四個總體、六個統籌",
+      "只有一個領域"
+    ],
+    "explanation": "教材列這三組概念。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V4 p6",
+    "knowledgeId": "ces-audit-核心要義"
+  },
+  {
+    "id": "ces-audit-20261206-45",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按課本五大要素，甚麼是宗旨？",
+    "answer": "人民安全",
+    "options": [
+      "人民安全",
+      "經濟安全",
+      "政治安全",
+      "國際安全"
+    ],
+    "explanation": "教材列以人民安全為宗旨。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V4 p7",
+    "knowledgeId": "ces-audit-人民安全"
+  },
+  {
+    "id": "ces-audit-20261206-46",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按課本五大要素，甚麼是根本？",
+    "answer": "政治安全",
+    "options": [
+      "政治安全",
+      "人民安全",
+      "經濟安全",
+      "國際安全"
+    ],
+    "explanation": "教材列以政治安全為根本。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V4 p7",
+    "knowledgeId": "ces-audit-政治安全"
+  },
+  {
+    "id": "ces-audit-20261206-47",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按課本五大要素，甚麼是基礎？",
+    "answer": "經濟安全",
+    "options": [
+      "經濟安全",
+      "人民安全",
+      "政治安全",
+      "國際安全"
+    ],
+    "explanation": "教材列以經濟安全為基礎。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V4 p7",
+    "knowledgeId": "ces-audit-經濟安全"
+  },
+  {
+    "id": "ces-audit-20261206-48",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按課本五大要素，哪組是保障？",
+    "answer": "軍事、科技、文化社會安全",
+    "options": [
+      "軍事、科技、文化社會安全",
+      "只有金融安全",
+      "只有糧食安全",
+      "只有資源安全"
+    ],
+    "explanation": "教材將軍事、科技、文化社會安全列作保障。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V4 p7",
+    "knowledgeId": "ces-audit-安全保障"
+  },
+  {
+    "id": "ces-audit-20261206-49",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按課本五大要素，甚麼是依托？",
+    "answer": "促進國際安全",
+    "options": [
+      "促進國際安全",
+      "取消社會安全",
+      "取消經濟安全",
+      "只維護資源安全"
+    ],
+    "explanation": "教材列以促進國際安全為依托。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V4 p7",
+    "knowledgeId": "ces-audit-國際安全"
+  },
+  {
+    "id": "ces-audit-20261206-50",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "保障糧食生產及供應穩定，屬哪個領域？",
+    "answer": "糧食安全",
+    "options": [
+      "糧食安全",
+      "文化安全",
+      "金融安全",
+      "太空安全"
+    ],
+    "explanation": "教材以穩定糧食供應解釋糧食安全。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V4 p8",
+    "knowledgeId": "ces-audit-糧食安全"
+  },
+  {
+    "id": "ces-audit-20261206-51",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "保障金融體系平穩運行，屬哪個領域？",
+    "answer": "金融安全",
+    "options": [
+      "金融安全",
+      "生態安全",
+      "軍事安全",
+      "文化安全"
+    ],
+    "explanation": "教材將金融體系穩定列入金融安全。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V4 p8",
+    "knowledgeId": "ces-audit-金融安全"
+  },
+  {
+    "id": "ces-audit-20261206-52",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "保障能源、水及礦產持續供應，屬哪個領域？",
+    "answer": "資源安全",
+    "options": [
+      "資源安全",
+      "文化安全",
+      "金融安全",
+      "社會安全"
+    ],
+    "explanation": "教材以重要資源充足穩定供應解釋資源安全。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V4 p8",
+    "knowledgeId": "ces-audit-資源安全"
+  },
+  {
+    "id": "ces-audit-20261206-53",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "維持核心技術安全，屬哪個領域？",
+    "answer": "科技安全",
+    "options": [
+      "科技安全",
+      "糧食安全",
+      "文化安全",
+      "生態安全"
+    ],
+    "explanation": "核心技術安全屬科技安全。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "source": "V4 p8",
+    "knowledgeId": "ces-audit-科技安全"
   }
 ]
