@@ -1,3 +1,4 @@
+import { illustration } from './artwork.js';
 import { escape, answerControls, answerDetails, bindControls, bindKoreanAudio, stopKoreanAudio, gradeAnswer } from './question-types.js';
 import { applyAnswer, blank, initCloud } from './cloud-save.js';
 
@@ -5,43 +6,56 @@ const historyArt = [
   'mongolian_grasslands_adventure', 'yuan_imperial_palace_celebration',
   'imperial_government_district_in_motion', 'multicultural_silk_road_marketplace',
   'chinese_inventions_workshop_adventure', 'yuan_festival_celebration_spectacular',
+  'tang-island', 'tang-island', 'five-dynasties-island', 'song-island',
+  'history-level-11', 'song-island', 'song-island',
 ];
+const historyGallery = [
+  ['history-level-12', '五代十國浮島'], ['character-mongol-rider', '蒙古騎士'],
+  ['character-scholar', '文人'], ['prop-palace', '宮殿'], ['prop-pavilion', '亭台'],
+  ['prop-junk', '帆船'], ['prop-market-stall', '市集'], ['prop-great-wall', '長城'],
+  ['prop-bronze-ding', '青銅鼎'], ['prop-terracotta-and-ding', '兵馬俑與青銅鼎'],
+  ['chinese_history_decorative_elements', '節慶紋飾'],
+];
+const heroSizes = '(max-width: 650px) calc(100vw - 32px), (max-width: 1272px) 52vw, 580px';
+const quizSizes = '(max-width: 650px) calc(100vw - 32px), 400px';
 const worlds = {
   'chinese-history': {
     title: '中國歷史', english: 'Chinese History', lang: 'zh-Hant', color: 'red',
-    art: 'floating_chinese_imperial_island',
+    art: 'history-island', alt: '有宮殿、騎士、帆船和市集的中國歷史浮島',
     levels: ['蒙古的崛起', '元朝的建立', '統治政策', '民族關係', '重要發明西傳', '元代娛樂與文化', '唐朝建國與盛世', '安史之亂與唐亡', '五代十國與北宋建立',
       '宋初集權與王安石變法', '宋代商業與海外貿易', '宋與遼夏金及蒙古', '宋代香港'],
   },
   english: {
-    title: '英文', english: 'English', lang: 'en', color: 'violet', art: 'english-island',
+    title: '英文', english: 'English', lang: 'en', color: 'violet', art: 'english-island', alt: '有書本、英文字母和倫敦地標的英文浮島',
     levels: ['Unit 1 · Present, Past & Future', 'Unit 2 · Present Perfect & Past Perfect',
       'Unit 4 · Conditionals (Types 0–2)', 'Unit 19 · Connectives'],
   },
   ces: {
     title: '公民、經濟與社會', english: 'Citizenship, Economics and Society', lang: 'zh-Hant',
-    color: 'lime', art: 'ces-island', alt: '浮島地圖的庭園與橋樑',
+    color: 'lime', art: 'ces-island', alt: '有香港地標、交通和社區活動的公經社浮島',
     levels: ['2.1 跨越成長挑戰', '2.2 香港特區的管治'],
   },
   korean: {
     title: '韓文', english: 'Korean', lang: 'zh-Hant',
-    color: 'teal', art: 'korean-island', alt: '浮島地圖的拱門與庭園',
+    color: 'teal', art: 'korean-island', alt: '有韓文字母、傳統建築和美食的韓文浮島',
     levels: ['第 1 課 · 自我介紹與身分', '第 2 課 · 物件、位置與購物'],
   },
 };
 const islands = [
-  ['chinese-history', '中國歷史', 21, 26, 'red'],
-  ['english', '英文', 79, 24, 'violet'],
-  ['maths', '數學', 14, 56, 'yellow'],
-  ['science', '科學', 86, 56, 'teal'],
-  ['ces', '公經社', 26, 81, 'lime'],
-  ['korean', '韓文', 73, 83, 'teal'],
-  ['rewards', '寶箱', 50, 56, 'yellow'],
+  ['english', '英文', 19, 26, 'violet'],
+  ['science', '科學', 83, 26, 'teal'],
+  ['ces', '公經社', 15, 68, 'lime'],
+  ['korean', '韓文', 84, 68, 'teal'],
+  ['chinese-history', '中國歷史', 47, 85, 'red'],
+  ['rewards', '寶箱', 49, 49, 'yellow'],
 ];
-const chapterPositions = [[22, 33], [67, 23], [45, 45], [78, 53], [25, 62], [59, 71]];
+const comingSoon = {
+  science: { title: '科學', art: 'science-island', alt: '有實驗儀器、行星和火箭的科學浮島', color: 'teal' },
+  maths: { title: '數學', color: 'yellow' },
+};
+const chapterPositions = [[35, 44], [56, 23], [79, 33], [83, 57], [67, 79], [23, 70]];
 const app = document.querySelector('#app');
 const key = subject => `exam-quest:v1:${subject}`;
-const art = name => `./assets/${name}.webp`;
 const stars = (count = 0) => '★'.repeat(count) + '☆'.repeat(3 - count);
 const shuffle = values => {
   const result = [...values];
@@ -128,7 +142,7 @@ function rewards(focus) {
       <progress value="${cleared}" max="${total}" aria-label="已通關科目"></progress>
       ${unlocked ? '<button type="button" class="primary" id="open-treasure" aria-expanded="false" aria-controls="certificate">打開寶箱</button>' : '<p>寶箱尚未解鎖</p>'}
       ${unlocked ? `<article class="certificate" id="certificate" tabindex="-1" hidden>
-        <img src="${art('quest-icon')}" alt="">
+        ${illustration('character-student-reading', { sizes: '104px' })}
         <h2>浮島探險家</h2>
         <p>完成中史、英文、公經社及韓文嘅全部關卡同 Boss 挑戰。</p>
         <button type="button" id="print-certificate">列印或儲存證書 PDF</button>
@@ -166,8 +180,12 @@ function home(focus) {
         <p>選一座浮島，開始你的溫習旅程。</p>
       </div>
       <div class="world-map">
-        <img width="1672" height="941" src="${art('vibrant_floating_islands_learning_map')}" alt="六座學習島環繞中央廣場的浮島地圖">
-        ${islands.map(([id, label, x, y, color]) => hotspot(cleared.includes(id) ? `${label} ✓` : label, x, y, color,
+        ${illustration('world-map', {
+          alt: '英文、科學、公經社、韓文和中國歷史浮島環繞中央寶箱',
+          sizes: '(max-width: 1082px) calc(100vw - 32px), 1050px',
+          priority: true,
+        })}
+        ${islands.map(([id, label, x, y, color]) => hotspot(cleared.includes(id) ? `${label} ✓` : comingSoon[id] ? `${label}<small>即將開放</small>` : label, x, y, color,
           worlds[id] || id === 'rewards' ? `#${id}` : `#soon/${id}`,
           id === 'rewards' ? `aria-label="浮島寶箱，已通關 ${cleared.length} 科"` :
             worlds[id] ? `aria-label="${label}${cleared.includes(id) ? '，已通關' : ''}"` :
@@ -181,7 +199,7 @@ function home(focus) {
           </a>`).join('')}
       </nav>
       <a class="reward-link" href="#rewards">浮島寶箱 · ${cleared.length} / ${Object.keys(worlds).length} 科已通關 →</a>
-      <p class="upcoming">即將開放 · 數學、科學</p>
+      <p class="upcoming">即將開放 · <a href="#soon/science">科學</a>、<a href="#soon/maths">數學</a></p>
     </section>`, focus);
 }
 
@@ -206,7 +224,7 @@ function subjectMap(subject, focus) {
         <p class="chips"><span>${saved.xp} XP</span><span>${tasks.count} / ${tasks.total} 任務完成</span></p>
       </div>
       <div class="subject-art">
-        <img src="${art(world.art)}" alt="${isHistory ? '由草原、宮殿和市集組成的中國歷史島' : world.alt ?? '有書本與字母的英文浮島'}">
+        ${illustration(world.art, { alt: world.alt, sizes: heroSizes, priority: true })}
         ${isHistory ? chapterPositions.map(([x, y], i) => hotspot(tasks.chapters[i] ? '✓' : i + 1, x, y,
           ['lime', 'red', 'yellow', 'teal', 'yellow', 'violet'][i], `#${subject}/level/${i + 1}`,
           `aria-label="第 ${i + 1} 關 ${world.levels[i]}${tasks.chapters[i] ? '，已完成' : ''}"`)).join('') : ''}
@@ -218,7 +236,7 @@ function subjectMap(subject, focus) {
         ${world.levels.map((title, i) => `
           <a class="level ${['red', 'yellow', 'lime', 'teal', 'violet'][i % 5]}" href="#${subject}/level/${i + 1}">
             <span class="level-stop" aria-hidden="true">${tasks.chapters[i] ? '✓' : i + 1}</span>
-            ${historyArt[i] && isHistory ? `<img src="${art(historyArt[i])}" alt="">` : ''}
+            ${illustration(chapterArt(subject, i + 1), { sizes: '(max-width: 420px) 72px, 112px', lazy: i >= 4 })}
             <div class="level-title"><h3 lang="${world.lang}">${escape(title)}</h3>
               <span class="stars" aria-label="${saved.stars[i + 1] || 0} 顆星（共 3 顆）">${stars(saved.stars[i + 1])}</span></div>
             ${tasks.chapters[i] ? '<span class="level-complete"><span aria-hidden="true">✓</span> 完成</span>' : ''}
@@ -227,7 +245,7 @@ function subjectMap(subject, focus) {
     </section>
     </div>
     <section class="challenge" aria-labelledby="challenge-title">
-      <img src="${art(isHistory ? 'chinese_history_decorative_elements' : world.art)}" alt="">
+      ${illustration(isHistory ? 'yuan-island' : world.art, { sizes: '96px', lazy: true })}
       <div><h2 id="challenge-title">終極 Boss</h2>${tasks.boss ? '<span class="task-done">✓ 已完成</span>' : ''}<p>從本科所有關卡抽出 20 題。${saved.boss === null ? '' : ` 最佳成績 ${saved.boss}%。`}</p></div>
       <a class="button primary" href="#${subject}/boss">挑戰 Boss →</a>
     </section>
@@ -235,7 +253,14 @@ function subjectMap(subject, focus) {
       <a class="button" href="#${subject}/review">錯題重練（${wrong}）</a>
       <a class="button" href="#${subject}/exam">模擬試卷</a>
       <a class="button" href="#${subject}/report">學習報告</a>
-    </div>`, focus);
+    </div>
+    ${isHistory ? `<details class="history-gallery">
+      <summary>中國歷史島插畫圖鑑</summary>
+      <div class="gallery-grid">${historyGallery.map(([name, label]) => `<figure>
+        ${illustration(name, { sizes: '144px', lazy: true })}
+        <figcaption>${label}</figcaption>
+      </figure>`).join('')}</div>
+    </details>` : ''}`, focus);
 }
 
 function sampleSubject(bank) {
@@ -275,9 +300,8 @@ function roundTitle({ subject, mode, level }) {
   return { boss: '終極 Boss', review: '錯題重練', exam: '模擬試卷' }[mode];
 }
 
-function quizArt(subject, level, mode) {
-  if (subject !== 'chinese-history') return worlds[subject].art;
-  return mode === 'boss' ? 'chinese_history_decorative_elements' : historyArt[level - 1] ?? worlds[subject].art;
+function chapterArt(subject, level) {
+  return (subject === 'chinese-history' ? historyArt[level - 1] : null) ?? worlds[subject].art;
 }
 
 function sameGeneration(current) {
@@ -340,7 +364,7 @@ function play() {
         ${answerControls(q, options, world.lang)}
         <div id="feedback"></div>
       </section>
-      <aside class="quiz-art ${world.color}"><img src="${art(quizArt(subject, q.level, mode))}" alt=""></aside>
+      <aside class="quiz-art">${illustration(chapterArt(subject, q.level), { sizes: quizSizes })}</aside>
     </div>`);
 
   const feedback = app.querySelector('#feedback');
@@ -520,6 +544,7 @@ function finish(current) {
   const rating = roundRating(current);
   const world = worlds[subject];
   render(`<a class="back" href="#${subject}">← ${world.title}</a>
+    <div class="quiz-layout result-layout ${world.color}">
     <section class="card results">
       <p class="eyebrow" lang="${mode === 'level' ? world.lang : 'zh-Hant'}">${escape(roundTitle(current))}</p>
       <h1>${completionTitle(current)}</h1>
@@ -531,6 +556,9 @@ function finish(current) {
         ${wrong.length ? '<button id="retry">重練本輪錯題</button>' : ''}
         <a class="button" href="#${subject}/report">學習報告</a></div>
     </section>
+    <aside class="quiz-art">${illustration(subject === 'chinese-history' && mode === 'boss' ? 'yuan-island' :
+      chapterArt(subject, mode === 'level' ? level : null), { sizes: quizSizes })}</aside>
+    </div>
     ${wrong.length ? `<section class="review-list"><h2>本輪錯題</h2>${wrong.map(q => `
       <article class="card"><h3 lang="${world.lang}">${escape(q.question)}</h3>
       ${answerDetails(q)}</article>`).join('')}</section>` : ''}`);
@@ -596,12 +624,15 @@ function route(focus = true) {
   const [subject, mode, rawLevel] = location.hash.slice(1).split('/');
   if (subject === 'rewards') return rewards(focus);
   if (subject === 'progress') return report(null, focus);
-  if (subject === 'soon') {
-    const island = islands.find(([id]) => id === mode && !worlds[id] && id !== 'rewards');
-    if (island) return render(`<a class="back" href="#home">← 世界地圖</a>
-      <div class="card"><h1>${island[1]}島即將開放</h1><p>可先前往中國歷史或英文島溫習。</p>
-      <div class="actions">${Object.entries(worlds).map(([id, world]) =>
-        `<a class="button" href="#${id}">${world.title}</a>`).join('')}</div></div>`, focus);
+  if (subject === 'soon' && Object.hasOwn(comingSoon, mode)) {
+    const island = comingSoon[mode];
+    return render(`<a class="back" href="#home">← 世界地圖</a>
+      <section class="subject-hero upcoming-island ${island.color}">
+        <h1>${island.title}島即將開放</h1>
+        ${island.art ? `<div class="subject-art">${illustration(island.art, { alt: island.alt, sizes: heroSizes })}</div>` : ''}
+        <div class="actions">${Object.entries(worlds).map(([id, world]) =>
+          `<a class="button" href="#${id}">${world.title}</a>`).join('')}</div>
+      </section>`, focus);
   }
   if (!Object.hasOwn(worlds, subject)) return home(focus);
   if (mode === 'report') return report(subject, focus);
@@ -630,7 +661,7 @@ try {
       if (cloud && changed && !round) route(false);
     },
   });
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./offline.js').catch(() => {});
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./offline.js', { type: 'module' }).catch(() => {});
   window.addEventListener('hashchange', () => route());
   route(false);
 } catch (error) {
