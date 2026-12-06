@@ -1,0 +1,794 @@
+[
+  {
+    "id": "supp-20261206-0",
+    "subject": "chinese-history",
+    "level": 1,
+    "topic": "唐朝",
+    "source": "Scanned Documents.pdf p1",
+    "type": "multiple-choice",
+    "question": "唐朝的建立者是誰？",
+    "options": [
+      "李淵",
+      "李世民",
+      "武則天",
+      "李隆基"
+    ],
+    "answer": "李淵",
+    "explanation": "李淵起兵後建立唐朝，為唐高祖。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-1",
+    "subject": "chinese-history",
+    "level": 1,
+    "topic": "唐朝",
+    "source": "Scanned Documents.pdf p3",
+    "type": "multiple-choice",
+    "question": "三省六部制中，哪個機構負責審查政令？",
+    "options": [
+      "中書省",
+      "尚書省",
+      "戶部",
+      "門下省"
+    ],
+    "answer": "門下省",
+    "explanation": "中書省草擬政令，門下省審查，尚書省執行。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-2",
+    "subject": "chinese-history",
+    "level": 1,
+    "topic": "唐朝",
+    "source": "Scanned Documents.pdf p4",
+    "type": "multiple-choice",
+    "question": "唐太宗重用曾服務政敵的魏徵，反映甚麼用人方針？",
+    "options": [
+      "武人專權",
+      "世襲官職",
+      "用人唯才",
+      "任人唯親"
+    ],
+    "answer": "用人唯才",
+    "explanation": "唐太宗重視才能而非出身，並接納魏徵的勸諫。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-3",
+    "subject": "chinese-history",
+    "level": 2,
+    "topic": "唐朝",
+    "source": "Scanned Documents.pdf p15",
+    "type": "multiple-choice",
+    "question": "安史之亂如何影響經濟重心？",
+    "options": [
+      "停止人口遷移",
+      "加快經濟重心南移",
+      "促進經濟重心北移",
+      "使南方成為主要戰場"
+    ],
+    "answer": "加快經濟重心南移",
+    "explanation": "北方遭受戰禍，人口南遷，促進南方經濟發展。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-4",
+    "subject": "chinese-history",
+    "level": 2,
+    "topic": "唐朝",
+    "source": "Scanned Documents.pdf p19",
+    "type": "multiple-choice",
+    "question": "牛李黨爭主要涉及哪兩派？",
+    "options": [
+      "牛僧孺與李德裕為代表的兩派",
+      "安祿山與史思明",
+      "李淵與李世民",
+      "黃巢與朱溫"
+    ],
+    "answer": "牛僧孺與李德裕為代表的兩派",
+    "explanation": "兩派官員互相排斥，損害朝政。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-5",
+    "subject": "chinese-history",
+    "level": 3,
+    "topic": "五代十國",
+    "source": "CR HEE(2).pdf p1",
+    "type": "multiple-choice",
+    "question": "五代的正確次序是甚麼？",
+    "options": [
+      "後唐、後梁、後晉、後周、後漢",
+      "後梁、後晉、後唐、後漢、後周",
+      "後周、後漢、後晉、後唐、後梁",
+      "後梁、後唐、後晉、後漢、後周"
+    ],
+    "answer": "後梁、後唐、後晉、後漢、後周",
+    "explanation": "五代依次在北方興替。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-6",
+    "subject": "chinese-history",
+    "level": 3,
+    "topic": "五代十國",
+    "source": "CR HEE(2).pdf p3",
+    "type": "multiple-choice",
+    "question": "十國經濟發展較佳的一個原因是甚麼？",
+    "options": [
+      "禁止興修水利",
+      "漠視農業",
+      "南方政局較穩定，吸引人口南遷",
+      "南方戰亂較頻繁"
+    ],
+    "answer": "南方政局較穩定，吸引人口南遷",
+    "explanation": "人口南遷帶來勞動力及生產技術，加上重視農業，促進經濟發展。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-7",
+    "subject": "chinese-history",
+    "level": 3,
+    "topic": "五代十國",
+    "source": "CR HEE(2).pdf p5–6",
+    "type": "multiple-choice",
+    "question": "北宋統一採取甚麼策略？",
+    "options": [
+      "只攻北方",
+      "先南後北",
+      "先北後南",
+      "先東後西"
+    ],
+    "answer": "先南後北",
+    "explanation": "宋太祖先平定南方，宋太宗最後消滅北漢。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-8",
+    "subject": "chinese-history",
+    "level": 4,
+    "topic": "宋朝政治",
+    "source": "95  1.60 E 1.7.pdf p1",
+    "type": "multiple-choice",
+    "question": "宋初將地方重大刑案交中央覆核，屬於哪類措施？",
+    "options": [
+      "司法集權",
+      "財政集權",
+      "軍事集權",
+      "科舉改革"
+    ],
+    "answer": "司法集權",
+    "explanation": "司法權集中中央可限制地方官權力。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-9",
+    "subject": "chinese-history",
+    "level": 4,
+    "topic": "宋朝政治",
+    "source": "95  1.60 E 1.7.pdf p11",
+    "type": "multiple-choice",
+    "question": "哪項變法措施按土地肥瘠等級徵稅？",
+    "options": [
+      "保甲法",
+      "保馬法",
+      "太學三舍法",
+      "方田均稅法"
+    ],
+    "answer": "方田均稅法",
+    "explanation": "方田均稅法重新丈量土地，按土地等級徵稅。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-10",
+    "subject": "chinese-history",
+    "level": 4,
+    "topic": "宋朝政治",
+    "source": "95  1.60 E 1.7.pdf p12",
+    "type": "multiple-choice",
+    "question": "保甲法屬於哪類改革？",
+    "options": [
+      "育才",
+      "外交",
+      "強兵",
+      "富國"
+    ],
+    "answer": "強兵",
+    "explanation": "保甲法組織民戶，訓練民兵，以加強軍力。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-11",
+    "subject": "chinese-history",
+    "level": 5,
+    "topic": "宋朝經濟",
+    "source": "2 AES0.pdf p2",
+    "type": "multiple-choice",
+    "question": "交子最初在哪個地區出現？",
+    "options": [
+      "廣東",
+      "四川",
+      "河北",
+      "福建"
+    ],
+    "answer": "四川",
+    "explanation": "四川商人因鐵錢笨重而印製交子，便利交易。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-12",
+    "subject": "chinese-history",
+    "level": 5,
+    "topic": "宋朝經濟",
+    "source": "2 AES0.pdf p7",
+    "type": "multiple-choice",
+    "question": "南宋哪個機構負責管理海外貿易？",
+    "options": [
+      "市舶司",
+      "御史台",
+      "樞密院",
+      "宣政院"
+    ],
+    "answer": "市舶司",
+    "explanation": "市舶司招徠外商、抽取關稅及管理貿易。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-13",
+    "subject": "chinese-history",
+    "level": 5,
+    "topic": "宋朝經濟",
+    "source": "2 AES0.pdf p8",
+    "type": "multiple-choice",
+    "question": "哪組是南宋三大主要出口商品？",
+    "options": [
+      "香料、象牙、珠寶",
+      "馬匹、鐵錢、火藥",
+      "木材、金銀、珍珠",
+      "絲綢、茶葉、陶瓷"
+    ],
+    "answer": "絲綢、茶葉、陶瓷",
+    "explanation": "課本列出絲綢、茶葉及陶瓷為主要出口商品。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-14",
+    "subject": "chinese-history",
+    "level": 6,
+    "topic": "宋朝對外關係",
+    "source": "95  1.60 E 1.7.pdf p15–16",
+    "type": "multiple-choice",
+    "question": "澶淵之盟是哪兩個政權締結的？",
+    "options": [
+      "南宋與蒙古",
+      "北宋與西夏",
+      "北宋與遼",
+      "北宋與金"
+    ],
+    "answer": "北宋與遼",
+    "explanation": "澶淵之盟是宋遼之間的和議。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-15",
+    "subject": "chinese-history",
+    "level": 7,
+    "topic": "宋代香港",
+    "source": "2 AES0.pdf p11",
+    "type": "multiple-choice",
+    "question": "宋代大步海（今吐露港）以哪項產業聞名？",
+    "options": [
+      "冶鐵業",
+      "採珠業",
+      "印刷業",
+      "造紙業"
+    ],
+    "answer": "採珠業",
+    "explanation": "大步海出產珍珠，朝廷曾派人管理採珠。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-16",
+    "subject": "ces",
+    "level": 1,
+    "topic": "全人健康",
+    "source": "V1.pdf p3",
+    "type": "multiple-choice",
+    "question": "能分析資訊並作合理決定，主要屬於哪種健康？",
+    "options": [
+      "心智健康",
+      "生理健康",
+      "社交健康",
+      "情緒健康"
+    ],
+    "answer": "心智健康",
+    "explanation": "心智健康涉及記憶、推理、分析及決策。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-17",
+    "subject": "ces",
+    "level": 1,
+    "topic": "健康生活",
+    "source": "V1.pdf p5",
+    "type": "multiple-choice",
+    "question": "哪項行為有助維持規律生活？",
+    "options": [
+      "通宵玩遊戲",
+      "每天不定時睡覺",
+      "長期缺乏運動",
+      "保持充足睡眠及固定作息"
+    ],
+    "answer": "保持充足睡眠及固定作息",
+    "explanation": "規律作息及睡眠有助身體正常運作。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-18",
+    "subject": "ces",
+    "level": 2,
+    "topic": "正向心理",
+    "source": "V1.pdf p7–9",
+    "type": "multiple-choice",
+    "question": "考試失利後分析不足並訂立改善計劃，體現甚麼？",
+    "options": [
+      "盲目樂觀",
+      "放棄目標",
+      "正向思想",
+      "逃避責任"
+    ],
+    "answer": "正向思想",
+    "explanation": "正向思想重視積極面對困難，而不是否認問題。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-19",
+    "subject": "ces",
+    "level": 3,
+    "topic": "欺凌",
+    "source": "V1.pdf p12",
+    "type": "multiple-choice",
+    "question": "刻意排斥同學、不讓他參與小組活動，屬於哪種欺凌形式？",
+    "options": [
+      "意外碰撞",
+      "間接欺凌",
+      "肢體暴力",
+      "網絡欺凌"
+    ],
+    "answer": "間接欺凌",
+    "explanation": "間接欺凌可透過孤立及排斥傷害他人。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-20",
+    "subject": "ces",
+    "level": 3,
+    "topic": "欺凌",
+    "source": "V1.pdf p14",
+    "type": "multiple-choice",
+    "question": "為得到朋友認同而參與欺凌，屬於哪種成因？",
+    "options": [
+      "朋輩因素",
+      "科技因素",
+      "生理因素",
+      "地理因素"
+    ],
+    "answer": "朋輩因素",
+    "explanation": "朋輩壓力可能使青少年為融入群體而參與不良行為。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-21",
+    "subject": "ces",
+    "level": 3,
+    "topic": "成癮",
+    "source": "V2.pdf p3",
+    "type": "multiple-choice",
+    "question": "沉迷賭博可能造成哪項財務影響？",
+    "options": [
+      "保證增加收入",
+      "改善理財能力",
+      "消除家庭負擔",
+      "累積債務"
+    ],
+    "answer": "累積債務",
+    "explanation": "持續下注及試圖追回損失可使債務增加。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-22",
+    "subject": "ces",
+    "level": 4,
+    "topic": "網絡成癮",
+    "source": "V2.pdf p6–8",
+    "type": "multiple-choice",
+    "question": "因現實壓力而長時間上網逃避問題，反映哪種成因？",
+    "options": [
+      "改善作息",
+      "建立理財習慣",
+      "舒緩各種壓力",
+      "增加運動量"
+    ],
+    "answer": "舒緩各種壓力",
+    "explanation": "上網可能暫時分散壓力，但過度使用會影響生活。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-23",
+    "subject": "ces",
+    "level": 5,
+    "topic": "預防",
+    "source": "V3.pdf p1",
+    "type": "multiple-choice",
+    "question": "哪項做法有助預防不良行為？",
+    "options": [
+      "忽視生活規律",
+      "合理安排時間及參與健康社交活動",
+      "停止所有社交",
+      "以不良行為換取認同"
+    ],
+    "answer": "合理安排時間及參與健康社交活動",
+    "explanation": "良好習慣及健康社交有助建立支持和正向價值觀。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-24",
+    "subject": "ces",
+    "level": 6,
+    "topic": "憲制",
+    "source": "V3.pdf p2–3",
+    "type": "multiple-choice",
+    "question": "根據教材，《基本法》的立法依據是甚麼？",
+    "options": [
+      "《憲法》",
+      "區議會決議",
+      "學校規則",
+      "立法會議事規則"
+    ],
+    "answer": "《憲法》",
+    "explanation": "《憲法》是國家的根本法，也是《基本法》的立法依據。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-25",
+    "subject": "ces",
+    "level": 7,
+    "topic": "中央與特區",
+    "source": "V3.pdf p7–8",
+    "type": "multiple-choice",
+    "question": "根據教材，香港特區的外交及防務事務由誰負責？",
+    "options": [
+      "區議會",
+      "立法會",
+      "終審法院",
+      "中央人民政府"
+    ],
+    "answer": "中央人民政府",
+    "explanation": "外交和防務由中央人民政府負責，特區依法處理獲授權的相關事務。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-26",
+    "subject": "ces",
+    "level": 8,
+    "topic": "政治體制",
+    "source": "V3.pdf p9",
+    "type": "multiple-choice",
+    "question": "根據教材的立法程序，法案獲立法會通過後，須經甚麼程序成為法律？",
+    "options": [
+      "由法院草擬",
+      "由學校表決",
+      "行政長官簽署及公布",
+      "由區議會簽署"
+    ],
+    "answer": "行政長官簽署及公布",
+    "explanation": "教材流程圖顯示法案通過後由行政長官簽署、刊憲。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-27",
+    "subject": "ces",
+    "level": 9,
+    "topic": "選舉",
+    "source": "V4.pdf p1–2",
+    "type": "multiple-choice",
+    "question": "按教材所列制度，立法會共有多少議席？",
+    "options": [
+      "100席",
+      "90席",
+      "60席",
+      "70席"
+    ],
+    "answer": "90席",
+    "explanation": "教材列出選委會40席、功能團體30席、分區直選20席，共90席。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-28",
+    "subject": "ces",
+    "level": 10,
+    "topic": "國家安全",
+    "source": "V5.pdf p2",
+    "type": "multiple-choice",
+    "question": "個人資料因網絡入侵而外洩，最直接涉及哪個安全範疇？",
+    "options": [
+      "網絡及數據安全",
+      "太空安全",
+      "核安全",
+      "極地安全"
+    ],
+    "answer": "網絡及數據安全",
+    "explanation": "網絡入侵及資料外洩涉及資訊系統和數據保護。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "supp-20261206-29",
+    "subject": "ces",
+    "level": 11,
+    "topic": "國安法",
+    "source": "V5.pdf p5–6",
+    "type": "multiple-choice",
+    "question": "按教材，《香港國安法》在哪一年公布實施？",
+    "options": [
+      "1997年",
+      "2010年",
+      "2024年",
+      "2020年"
+    ],
+    "answer": "2020年",
+    "explanation": "教材列明2020年6月30日公布實施；不要與2024年本地維護國家安全條例混淆。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "ko-listen-0",
+    "subject": "korean",
+    "level": 3,
+    "topic": "聆聽理解",
+    "source": "K1 pp2–4",
+    "type": "listening",
+    "question": "請聆聽韓文，選出正確中文意思。",
+    "audioText": "저는 의사예요.",
+    "transcript": "저는 의사예요.",
+    "translation": "我是醫生。",
+    "options": [
+      "我是醫生。",
+      "我是老師。",
+      "我是學生。",
+      "我是記者。"
+    ],
+    "answer": "我是醫生。",
+    "explanation": "저는＝我；의사＝醫生；예요＝是。 의사 無收音，所以用 예요。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "ko-listen-1",
+    "subject": "korean",
+    "level": 1,
+    "topic": "聆聽理解",
+    "source": "K1 pp1,6",
+    "type": "listening",
+    "question": "請聆聽韓文，選出正確中文意思。",
+    "audioText": "저는 영국 사람입니다.",
+    "transcript": "저는 영국 사람입니다.",
+    "translation": "我是英國人。",
+    "options": [
+      "我是美國人。",
+      "我是法國人。",
+      "我是日本人。",
+      "我是英國人。"
+    ],
+    "answer": "我是英國人。",
+    "explanation": "영국＝英國；사람＝人；입니다 是正式肯定句結尾。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "ko-listen-2",
+    "subject": "korean",
+    "level": 5,
+    "topic": "聆聽理解",
+    "source": "K1 pp2,7",
+    "type": "listening",
+    "question": "請聆聽韓文，選出正確中文意思。",
+    "audioText": "저는 기자가 아닙니다.",
+    "transcript": "저는 기자가 아닙니다.",
+    "translation": "我不是記者。",
+    "options": [
+      "我不是醫生。",
+      "我是軍人。",
+      "我不是記者。",
+      "我是記者。"
+    ],
+    "answer": "我不是記者。",
+    "explanation": "기자＝記者；기자 無收音，否定式用 가 아닙니다。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "ko-listen-3",
+    "subject": "korean",
+    "level": 7,
+    "topic": "聆聽理解",
+    "source": "K1 pp20,22",
+    "type": "listening",
+    "question": "請聆聽韓文，選出正確中文意思。",
+    "audioText": "가방이 있어요.",
+    "transcript": "가방이 있어요.",
+    "translation": "有書包。",
+    "options": [
+      "請給我書包。",
+      "有書包。",
+      "沒有書包。",
+      "有雨傘。"
+    ],
+    "answer": "有書包。",
+    "explanation": "가방＝書包；있어요＝有；가방 有收音，使用 이。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "ko-listen-4",
+    "subject": "korean",
+    "level": 7,
+    "topic": "聆聽理解",
+    "source": "K1 pp21–22",
+    "type": "listening",
+    "question": "請聆聽韓文，選出正確中文意思。",
+    "audioText": "시계가 없어요.",
+    "transcript": "시계가 없어요.",
+    "translation": "沒有時鐘。",
+    "options": [
+      "沒有時鐘。",
+      "有時鐘。",
+      "沒有字典。",
+      "這是時鐘。"
+    ],
+    "answer": "沒有時鐘。",
+    "explanation": "시계＝時鐘；없어요＝沒有；시계 無收音，使用 가。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "ko-listen-5",
+    "subject": "korean",
+    "level": 8,
+    "topic": "聆聽理解",
+    "source": "K1 pp20,23",
+    "type": "listening",
+    "question": "請聆聽韓文，選出正確中文意思。",
+    "audioText": "이거는 책이에요.",
+    "transcript": "이거는 책이에요.",
+    "translation": "這是書。",
+    "options": [
+      "那是雨傘。",
+      "這是字典。",
+      "請給我書。",
+      "這是書。"
+    ],
+    "answer": "這是書。",
+    "explanation": "이거＝這個；책＝書；책 有收音，使用 이에요。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "ko-listen-6",
+    "subject": "korean",
+    "level": 8,
+    "topic": "聆聽理解",
+    "source": "K1 pp21,23",
+    "type": "listening",
+    "question": "請聆聽韓文，選出正確中文意思。",
+    "audioText": "저거는 모자예요.",
+    "transcript": "저거는 모자예요.",
+    "translation": "那邊的是帽子。",
+    "options": [
+      "那邊的是眼鏡。",
+      "沒有帽子。",
+      "那邊的是帽子。",
+      "這是帽子。"
+    ],
+    "answer": "那邊的是帽子。",
+    "explanation": "저거 指遠離雙方的物品；모자＝帽子，無收音用 예요。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "ko-listen-7",
+    "subject": "korean",
+    "level": 9,
+    "topic": "聆聽理解",
+    "source": "K1 pp20–21; K2 pp2–3",
+    "type": "listening",
+    "question": "請聆聽韓文，選出正確中文意思。",
+    "audioText": "사전하고 공책 주세요.",
+    "transcript": "사전하고 공책 주세요.",
+    "translation": "請給我字典和筆記本。",
+    "options": [
+      "請給我雨傘。",
+      "請給我字典和筆記本。",
+      "請給我鉛筆和書。",
+      "我有字典和筆記本。"
+    ],
+    "answer": "請給我字典和筆記本。",
+    "explanation": "사전＝字典；공책＝筆記本；하고＝和；주세요＝請給我。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "ko-listen-8",
+    "subject": "korean",
+    "level": 9,
+    "topic": "聆聽理解",
+    "source": "K2 p3",
+    "type": "listening",
+    "question": "請聆聽韓文，選出正確中文意思。",
+    "audioText": "책과 연필이 있어요.",
+    "transcript": "책과 연필이 있어요.",
+    "translation": "有書和鉛筆。",
+    "options": [
+      "有書和鉛筆。",
+      "沒有書和鉛筆。",
+      "有書包和橡皮擦。",
+      "請給我書和鉛筆。"
+    ],
+    "answer": "有書和鉛筆。",
+    "explanation": "책 有收音，連接名詞用 과；연필＝鉛筆。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "ko-listen-9",
+    "subject": "korean",
+    "level": 5,
+    "topic": "聆聽理解",
+    "source": "K1 pp2,6",
+    "type": "listening",
+    "question": "請聆聽韓文，選出正確中文意思。",
+    "audioText": "의사입니까?",
+    "transcript": "의사입니까?",
+    "translation": "是醫生嗎？",
+    "options": [
+      "是老師嗎？",
+      "不是醫生。",
+      "我是醫生。",
+      "是醫生嗎？"
+    ],
+    "answer": "是醫生嗎？",
+    "explanation": "의사＝醫生；입니까 是正式疑問句結尾。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "ko-listen-10",
+    "subject": "korean",
+    "level": 3,
+    "topic": "聆聽理解",
+    "source": "K1 p3",
+    "type": "listening",
+    "question": "請聆聽韓文，選出正確中文意思。",
+    "audioText": "만나서 반가워요.",
+    "transcript": "만나서 반가워요.",
+    "translation": "很高興認識你。",
+    "options": [
+      "再見。",
+      "歡迎光臨。",
+      "很高興認識你。",
+      "請給我。"
+    ],
+    "answer": "很高興認識你。",
+    "explanation": "初次見面時的禮貌問候。",
+    "difficulty": "normal"
+  },
+  {
+    "id": "ko-listen-11",
+    "subject": "korean",
+    "level": 9,
+    "topic": "聆聽理解",
+    "source": "K2 pp2,4",
+    "type": "listening",
+    "question": "請聆聽韓文，選出正確中文意思。",
+    "audioText": "신문 주세요.",
+    "transcript": "신문 주세요.",
+    "translation": "請給我報紙。",
+    "options": [
+      "沒有報紙。",
+      "請給我報紙。",
+      "請給我雜誌。",
+      "有報紙嗎？"
+    ],
+    "answer": "請給我報紙。",
+    "explanation": "신문＝報紙；주세요＝請給我。",
+    "difficulty": "normal"
+  }
+]
