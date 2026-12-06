@@ -1,0 +1,304 @@
+{
+  "status": "Partial page audit, not complete textbook coverage",
+  "reviewedRanges": [
+    {
+      "file": "V1.pdf",
+      "pages": "15–24"
+    },
+    {
+      "file": "V2.pdf",
+      "pages": "15–19"
+    },
+    {
+      "file": "V3.pdf",
+      "pages": "15–24"
+    },
+    {
+      "file": "V4.pdf",
+      "pages": "6–8"
+    }
+  ],
+  "reviewedPageImages": 28,
+  "newQuestions": [
+    {
+      "id": "ces-audit-20261206-1",
+      "knowledgeId": "ces-audit-性騷擾定義",
+      "source": "V1 p15"
+    },
+    {
+      "id": "ces-audit-20261206-2",
+      "knowledgeId": "ces-audit-性騷擾形式",
+      "source": "V1 p15"
+    },
+    {
+      "id": "ces-audit-20261206-3",
+      "knowledgeId": "ces-audit-非言語行為",
+      "source": "V1 p15"
+    },
+    {
+      "id": "ces-audit-20261206-4",
+      "knowledgeId": "ces-audit-性騷擾原因",
+      "source": "V1 p16"
+    },
+    {
+      "id": "ces-audit-20261206-5",
+      "knowledgeId": "ces-audit-媒體影響",
+      "source": "V1 p16"
+    },
+    {
+      "id": "ces-audit-20261206-6",
+      "knowledgeId": "ces-audit-性騷擾心理影響",
+      "source": "V1 p17"
+    },
+    {
+      "id": "ces-audit-20261206-7",
+      "knowledgeId": "ces-audit-性騷擾社交影響",
+      "source": "V1 p17"
+    },
+    {
+      "id": "ces-audit-20261206-8",
+      "knowledgeId": "ces-audit-性騷擾法律影響",
+      "source": "V1 p17"
+    },
+    {
+      "id": "ces-audit-20261206-9",
+      "knowledgeId": "ces-audit-吸毒與依賴",
+      "source": "V1 p18"
+    },
+    {
+      "id": "ces-audit-20261206-10",
+      "knowledgeId": "ces-audit-吸毒資料分析",
+      "source": "V1 p19"
+    },
+    {
+      "id": "ces-audit-20261206-11",
+      "knowledgeId": "ces-audit-吸毒個人因素",
+      "source": "V1 p20"
+    },
+    {
+      "id": "ces-audit-20261206-12",
+      "knowledgeId": "ces-audit-吸毒朋輩因素",
+      "source": "V1 p20"
+    },
+    {
+      "id": "ces-audit-20261206-13",
+      "knowledgeId": "ces-audit-吸毒家庭因素",
+      "source": "V1 p20"
+    },
+    {
+      "id": "ces-audit-20261206-14",
+      "knowledgeId": "ces-audit-吸毒健康影響",
+      "source": "V1 p21"
+    },
+    {
+      "id": "ces-audit-20261206-15",
+      "knowledgeId": "ces-audit-吸毒人際影響",
+      "source": "V1 p21"
+    },
+    {
+      "id": "ces-audit-20261206-16",
+      "knowledgeId": "ces-audit-吸毒資料比較",
+      "source": "V1 p21"
+    },
+    {
+      "id": "ces-audit-20261206-17",
+      "knowledgeId": "ces-audit-煙草危害",
+      "source": "V1 p22"
+    },
+    {
+      "id": "ces-audit-20261206-18",
+      "knowledgeId": "ces-audit-吸煙原因",
+      "source": "V1 p23"
+    },
+    {
+      "id": "ces-audit-20261206-19",
+      "knowledgeId": "ces-audit-尼古丁",
+      "source": "V1 p24"
+    },
+    {
+      "id": "ces-audit-20261206-20",
+      "knowledgeId": "ces-audit-一氧化碳",
+      "source": "V1 p24"
+    },
+    {
+      "id": "ces-audit-20261206-21",
+      "knowledgeId": "ces-audit-焦油",
+      "source": "V1 p24"
+    },
+    {
+      "id": "ces-audit-20261206-22",
+      "knowledgeId": "ces-audit-吸煙經濟影響",
+      "source": "V1 p24"
+    },
+    {
+      "id": "ces-audit-20261206-23",
+      "knowledgeId": "ces-audit-網絡私隱",
+      "source": "V2 pp15–16"
+    },
+    {
+      "id": "ces-audit-20261206-24",
+      "knowledgeId": "ces-audit-網絡勒索",
+      "source": "V2 p16"
+    },
+    {
+      "id": "ces-audit-20261206-25",
+      "knowledgeId": "ces-audit-裝備自己",
+      "source": "V2 p17"
+    },
+    {
+      "id": "ces-audit-20261206-26",
+      "knowledgeId": "ces-audit-NOT技巧N",
+      "source": "V2 p18"
+    },
+    {
+      "id": "ces-audit-20261206-27",
+      "knowledgeId": "ces-audit-NOT技巧O",
+      "source": "V2 p18"
+    },
+    {
+      "id": "ces-audit-20261206-28",
+      "knowledgeId": "ces-audit-NOT技巧T",
+      "source": "V2 p18"
+    },
+    {
+      "id": "ces-audit-20261206-29",
+      "knowledgeId": "ces-audit-重回正軌求助",
+      "source": "V2 p18"
+    },
+    {
+      "id": "ces-audit-20261206-30",
+      "knowledgeId": "ces-audit-輔導課程",
+      "source": "V2 p19"
+    },
+    {
+      "id": "ces-audit-20261206-31",
+      "knowledgeId": "ces-audit-社區支援",
+      "source": "V2 p19"
+    },
+    {
+      "id": "ces-audit-20261206-32",
+      "knowledgeId": "ces-audit-立法會職能",
+      "source": "V3 p15"
+    },
+    {
+      "id": "ces-audit-20261206-33",
+      "knowledgeId": "ces-audit-監察政府",
+      "source": "V3 p15"
+    },
+    {
+      "id": "ces-audit-20261206-34",
+      "knowledgeId": "ces-audit-終審法院",
+      "source": "V3 p16"
+    },
+    {
+      "id": "ces-audit-20261206-35",
+      "knowledgeId": "ces-audit-裁判法院",
+      "source": "V3 p16"
+    },
+    {
+      "id": "ces-audit-20261206-36",
+      "knowledgeId": "ces-audit-行政立法配合",
+      "source": "V3 p17"
+    },
+    {
+      "id": "ces-audit-20261206-37",
+      "knowledgeId": "ces-audit-司法覆核",
+      "source": "V3 p17"
+    },
+    {
+      "id": "ces-audit-20261206-38",
+      "knowledgeId": "ces-audit-行政長官任期",
+      "source": "V3 p22"
+    },
+    {
+      "id": "ces-audit-20261206-39",
+      "knowledgeId": "ces-audit-行政長官資格",
+      "source": "V3 p22"
+    },
+    {
+      "id": "ces-audit-20261206-40",
+      "knowledgeId": "ces-audit-資格審查",
+      "source": "V3 p22"
+    },
+    {
+      "id": "ces-audit-20261206-41",
+      "knowledgeId": "ces-audit-選委會人數",
+      "source": "V3 p23"
+    },
+    {
+      "id": "ces-audit-20261206-42",
+      "knowledgeId": "ces-audit-選委會界別",
+      "source": "V3 p23"
+    },
+    {
+      "id": "ces-audit-20261206-43",
+      "knowledgeId": "ces-audit-國安教育日",
+      "source": "V4 p6"
+    },
+    {
+      "id": "ces-audit-20261206-44",
+      "knowledgeId": "ces-audit-核心要義",
+      "source": "V4 p6"
+    },
+    {
+      "id": "ces-audit-20261206-45",
+      "knowledgeId": "ces-audit-人民安全",
+      "source": "V4 p7"
+    },
+    {
+      "id": "ces-audit-20261206-46",
+      "knowledgeId": "ces-audit-政治安全",
+      "source": "V4 p7"
+    },
+    {
+      "id": "ces-audit-20261206-47",
+      "knowledgeId": "ces-audit-經濟安全",
+      "source": "V4 p7"
+    },
+    {
+      "id": "ces-audit-20261206-48",
+      "knowledgeId": "ces-audit-安全保障",
+      "source": "V4 p7"
+    },
+    {
+      "id": "ces-audit-20261206-49",
+      "knowledgeId": "ces-audit-國際安全",
+      "source": "V4 p7"
+    },
+    {
+      "id": "ces-audit-20261206-50",
+      "knowledgeId": "ces-audit-糧食安全",
+      "source": "V4 p8"
+    },
+    {
+      "id": "ces-audit-20261206-51",
+      "knowledgeId": "ces-audit-金融安全",
+      "source": "V4 p8"
+    },
+    {
+      "id": "ces-audit-20261206-52",
+      "knowledgeId": "ces-audit-資源安全",
+      "source": "V4 p8"
+    },
+    {
+      "id": "ces-audit-20261206-53",
+      "knowledgeId": "ces-audit-科技安全",
+      "source": "V4 p8"
+    }
+  ],
+  "counts": {
+    "chinese-history": 110,
+    "english": 83,
+    "ces": 128,
+    "korean": 249
+  },
+  "total": 570,
+  "structuralErrors": [],
+  "identicalBanks": true,
+  "remaining": [
+    "Complete atomic knowledge-point inventory across all CES pages including tables and footnotes; reviewed pages are not certified exhaustive.",
+    "Reopen and audit all Chinese History and English source pages against existing bank.",
+    "Complete Korean incidental vocabulary and conversation audit.",
+    "Browser playback and interaction tests."
+  ]
+}
