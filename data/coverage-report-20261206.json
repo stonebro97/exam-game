@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-06",
+  "status": "partial coverage; not exhaustive",
+  "questionCounts": {
+    "chinese-history": 110,
+    "english": 83,
+    "ces": 75,
+    "korean": 249
+  },
+  "total": 517,
+  "typeCounts": {
+    "multiple-choice": 357,
+    "short-answer": 15,
+    "ordering": 1,
+    "listening": 63,
+    "dictation": 81
+  },
+  "identicalBanks": true,
+  "structuralErrors": [],
+  "sourceMappedQuestions": 317,
+  "explicitKnowledgeIds": 178,
+  "limitations": [
+    "No verified complete page-by-page inventory for all scans; no percentage of textbook coverage claimed.",
+    "Existing questions without source or knowledgeId need review; source references on new items identify relevant pages, not independent validation.",
+    "CES V1 pp15–24 and V2/V3 later pages, history Tang/Five Dynasties/Song geography and source charts, English fine-grained connective distinctions, Korean incidental words and dialogue variants need additional verification.",
+    "Korean audio is browser TTS; native Korean voice availability and browser UI interaction not tested here.",
+    "Existing English/CES/Korean artwork files verified by repository tree only; new bespoke historical chapter illustrations not produced."
+  ]
+}
