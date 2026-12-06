@@ -24,7 +24,7 @@ const islands = [
   ['science', '科學', 86, 56, 'teal'],
   ['chinese', '中文', 26, 81, 'lime'],
   ['future', '未來', 73, 83, 'violet'],
-  ['progress', '進度', 50, 56, 'yellow'],
+  ['rewards', '寶箱', 50, 56, 'yellow'],
 ];
 const chapterPositions = [[22, 33], [67, 23], [45, 45], [78, 53], [25, 62], [59, 71]];
 const app = document.querySelector('#app');
@@ -79,7 +79,76 @@ function hotspot(label, x, y, color, destination, extra = '') {
   return `<a class="hotspot ${color}" style="--x:${x}%;--y:${y}%" href="${destination}" ${extra}>${label}</a>`;
 }
 
+function taskStatus(subject) {
+  const saved = progress[subject];
+  const chapters = worlds[subject].levels.map((_, i) => Object.hasOwn(saved.stars, i + 1));
+  const boss = saved.boss !== null;
+  return { chapters, boss, count: chapters.filter(Boolean).length + Number(boss), total: chapters.length + 1 };
+}
+
+function badges(subject) {
+  const saved = progress[subject];
+  const { count, total } = taskStatus(subject);
+  // The existing 5 XP streak bonus records whether the player ever reached three in a row.
+  return [
+    { title: '初戰告捷', symbol: '✦', goal: '答對第一題', earned: saved.correct > 0 },
+    { title: '三連擊', symbol: '⚡', goal: '連續答對三題', earned: saved.xp > saved.correct * 10 },
+    { title: '浮島通關', symbol: '★', goal: '完成本科所有關卡和 Boss', earned: count === total },
+  ];
+}
+
+function completedIslands() {
+  return Object.keys(worlds).filter(subject => {
+    const tasks = taskStatus(subject);
+    return tasks.count === tasks.total;
+  });
+}
+
+function rewards(focus) {
+  const total = Object.keys(worlds).length;
+  const cleared = completedIslands().length;
+  const unlocked = cleared === total;
+  render(`
+    <a class="back" href="#home">← 世界地圖</a>
+    <section class="reward-scene">
+      <h1>浮島寶箱</h1>
+      <p>完成每科所有關卡及 Boss，即可打開寶箱。</p>
+      <div class="treasure" aria-hidden="true"><i></i><b>◆</b></div>
+      <p class="reward-count">已通關 ${cleared} / ${total} 科</p>
+      <progress value="${cleared}" max="${total}" aria-label="已通關科目"></progress>
+      ${unlocked ? '<button type="button" class="primary" id="open-treasure" aria-expanded="false" aria-controls="certificate">打開寶箱</button>' : '<p>寶箱尚未解鎖</p>'}
+      ${unlocked ? `<article class="certificate" id="certificate" tabindex="-1" hidden>
+        <img src="${art('quest-icon')}" alt="">
+        <h2>浮島探險家</h2>
+        <p>完成中國歷史及英文嘅全部關卡同 Boss 挑戰。</p>
+        <button type="button" id="print-certificate">列印或儲存證書 PDF</button>
+      </article>` : ''}
+    </section>
+    <section class="reward-trail" aria-label="科目通關進度">
+      ${Object.entries(worlds).map(([subject, world]) => {
+        const tasks = taskStatus(subject);
+        return `<details class="trail-stop" ${tasks.count < tasks.total ? 'open' : ''}>
+          <summary><strong>${world.title}</strong><span>${tasks.count} / ${tasks.total} 個任務完成</span></summary>
+          <ul>${world.levels.map((title, i) => `<li><a href="#${subject}/level/${i + 1}"><span lang="${world.lang}">${escape(title)}</span><span>${tasks.chapters[i] ? '✓ 已完成' : '開始 →'}</span></a></li>`).join('')}
+          <li><a href="#${subject}/boss"><span>終極 Boss</span><span>${tasks.boss ? '✓ 已完成' : '開始 →'}</span></a></li></ul>
+        </details>`;
+      }).join('')}
+    </section>`, focus);
+  if (unlocked) {
+    app.querySelector('#open-treasure').onclick = event => {
+      const certificate = app.querySelector('#certificate');
+      event.currentTarget.setAttribute('aria-expanded', 'true');
+      app.querySelector('.treasure').classList.add('is-open');
+      certificate.hidden = false;
+      certificate.focus();
+      event.currentTarget.disabled = true;
+    };
+    app.querySelector('#print-certificate').onclick = () => window.print();
+  }
+}
+
 function home(focus) {
+  const cleared = completedIslands();
   render(`
     <section class="world-scene" aria-labelledby="world-title">
       <div class="hero">
@@ -88,17 +157,20 @@ function home(focus) {
       </div>
       <div class="world-map">
         <img width="1672" height="941" src="${art('vibrant_floating_islands_learning_map')}" alt="六座學習島環繞中央廣場的浮島地圖">
-        ${islands.map(([id, label, x, y, color]) => hotspot(label, x, y, color,
-          worlds[id] || id === 'progress' ? `#${id}` : `#soon/${id}`,
-          worlds[id] || id === 'progress' ? '' : `aria-label="${label}，即將開放"`)).join('')}
+        ${islands.map(([id, label, x, y, color]) => hotspot(cleared.includes(id) ? `${label} ✓` : label, x, y, color,
+          worlds[id] || id === 'rewards' ? `#${id}` : `#soon/${id}`,
+          id === 'rewards' ? `aria-label="浮島寶箱，已通關 ${cleared.length} 科"` :
+            worlds[id] ? `aria-label="${label}${cleared.includes(id) ? '，已通關' : ''}"` :
+              `aria-label="${label}，即將開放"`)).join('')}
       </div>
       <nav class="destinations" aria-label="可探索的科目">
         ${Object.entries(worlds).map(([id, world]) => `
           <a class="destination ${world.color}" href="#${id}">
-            <span><strong>${world.title}</strong><small>${world.levels.length} 關 · ${progress[id].xp} XP</small></span>
+            <span><strong>${world.title}</strong><small>${taskStatus(id).count} / ${taskStatus(id).total} 任務 · ${progress[id].xp} XP</small></span>
             <b aria-hidden="true">→</b>
           </a>`).join('')}
       </nav>
+      <a class="reward-link" href="#rewards">浮島寶箱 · ${cleared.length} / ${Object.keys(worlds).length} 科已通關 →</a>
       <p class="upcoming">即將開放 · 數學、科學、中文及未來科目</p>
     </section>`, focus);
 }
@@ -111,6 +183,7 @@ function subjectMap(subject, focus) {
   const world = worlds[subject];
   const saved = progress[subject];
   const wrong = missed(subject).length;
+  const tasks = taskStatus(subject);
   const isHistory = subject === 'chinese-history';
   render(`
     <a class="back" href="#home">← 世界地圖</a>
@@ -120,13 +193,13 @@ function subjectMap(subject, focus) {
         <p class="eyebrow" lang="en">${world.english}</p>
         <h1>${world.title}</h1>
         <p class="island-intro">選擇島上的關卡，開始探索。</p>
-        <p class="chips"><span>${saved.xp} XP</span><span>${banks[subject].length} 題</span></p>
+        <p class="chips"><span>${saved.xp} XP</span><span>${tasks.count} / ${tasks.total} 任務完成</span></p>
       </div>
       <div class="subject-art">
         <img src="${art(world.art)}" alt="${isHistory ? '由草原、宮殿和市集組成的中國歷史島' : '有書本與字母的英文浮島'}">
-        ${isHistory ? chapterPositions.map(([x, y], i) => hotspot(i + 1, x, y,
+        ${isHistory ? chapterPositions.map(([x, y], i) => hotspot(tasks.chapters[i] ? '✓' : i + 1, x, y,
           ['lime', 'red', 'yellow', 'teal', 'yellow', 'violet'][i], `#${subject}/level/${i + 1}`,
-          `aria-label="第 ${i + 1} 關 ${world.levels[i]}"`)).join('') : ''}
+          `aria-label="第 ${i + 1} 關 ${world.levels[i]}${tasks.chapters[i] ? '，已完成' : ''}"`)).join('') : ''}
       </div>
     </section>
     <section class="chapter-route" aria-labelledby="chapter-heading">
@@ -134,9 +207,10 @@ function subjectMap(subject, focus) {
       <div class="level-grid">
         ${world.levels.map((title, i) => `
           <a class="level ${['red', 'yellow', 'lime', 'teal', 'violet', 'red'][i]}" href="#${subject}/level/${i + 1}">
-            <span class="level-stop" aria-hidden="true">${i + 1}</span>
+            <span class="level-stop" aria-hidden="true">${tasks.chapters[i] ? '✓' : i + 1}</span>
             ${isHistory ? `<img src="${art(historyArt[i])}" alt="">` : ''}
             <div><h3 lang="${world.lang}">${escape(title)}</h3>
+              ${tasks.chapters[i] ? '<span class="task-done">已完成</span>' : ''}
               <span class="stars" aria-label="${saved.stars[i + 1] || 0} 顆星（共 3 顆）">${stars(saved.stars[i + 1])}</span></div>
           </a>`).join('')}
       </div>
@@ -144,7 +218,7 @@ function subjectMap(subject, focus) {
     </div>
     <section class="challenge" aria-labelledby="challenge-title">
       <img src="${art(isHistory ? 'chinese_history_decorative_elements' : world.art)}" alt="">
-      <div><h2 id="challenge-title">終極 Boss</h2><p>從本科所有關卡抽出 20 題。${saved.boss === null ? '' : ` 最佳成績 ${saved.boss}%。`}</p></div>
+      <div><h2 id="challenge-title">終極 Boss</h2>${tasks.boss ? '<span class="task-done">✓ 已完成</span>' : ''}<p>從本科所有關卡抽出 20 題。${saved.boss === null ? '' : ` 最佳成績 ${saved.boss}%。`}</p></div>
       <a class="button primary" href="#${subject}/boss">挑戰 Boss →</a>
     </section>
     <div class="actions">
@@ -213,6 +287,7 @@ function play() {
     const correct = options[i] === q.answer;
     const score = current.score + Number(correct);
     const streak = correct ? current.streak + 1 : 0;
+    const earnedBefore = badges(subject);
     const operation = {
       kind: 'answer', subject, generation: current.generation, question: q.id, correct,
       xp: correct ? (streak >= 3 ? 15 : 10) : 0,
@@ -246,9 +321,12 @@ function play() {
     app.querySelector('progress').value = index + 1;
     app.querySelector('#score-line').textContent = `${progress[subject].xp} XP · 連對 ${current.streak} 題`;
     const feedback = app.querySelector('#feedback');
+    const newlyEarned = badges(subject).filter((badge, index) => badge.earned && !earnedBefore[index].earned);
     feedback.innerHTML = `<div class="feedback ${correct ? 'correct' : 'incorrect'}" tabindex="-1">
       <strong>${correct ? '答對了！' : '答錯了。正確答案是 '}<span lang="${world.lang}">${correct ? '' : escape(q.answer)}</span></strong>
-      <p lang="${world.lang}">${escape(q.explanation)}</p></div>
+      ${correct ? `<span class="xp-reward">+${operation.xp} XP</span>` : ''}
+      <p lang="${world.lang}">${escape(q.explanation)}</p>
+      ${newlyEarned.map(badge => `<span class="earned-badge">${badge.symbol} 解鎖徽章 · ${badge.title}</span>`).join('')}</div>
       ${persistent ? '' : '<p class="notice">進度只會暫存在此分頁。</p>'}
       <button class="primary next">${index + 1 === questions.length ? '查看結果' : '下一題'} →</button>`;
     feedback.firstElementChild.focus();
@@ -272,11 +350,13 @@ function finish(current) {
   render(`<a class="back" href="#${subject}">← ${world.title}</a>
     <section class="card results">
       <p class="eyebrow" lang="${mode === 'level' ? world.lang : 'zh-Hant'}">${escape(roundTitle(current))}</p>
-      <h1>挑戰完成</h1>
+      <h1>任務完成</h1>
       <div class="result-score">${rating.percent}%</div>
       <div class="stars" aria-label="${rating.stars} 顆星（共 3 顆）">${stars(rating.stars)}</div>
       <p>答對 ${score} / ${questions.length} 題 · ${progress[subject].xp} XP</p>
-      <div class="actions"><button class="primary" id="again">再挑戰</button>
+      <div class="actions">
+        ${completedIslands().length === Object.keys(worlds).length ? '<a class="button primary" href="#rewards">領取浮島大獎 →</a>' : ''}
+        <button class="primary" id="again">再挑戰</button>
         ${wrong.length ? '<button id="retry">重練本輪錯題</button>' : ''}
         <a class="button" href="#${subject}/report">學習報告</a></div>
     </section>
@@ -305,6 +385,9 @@ function progressCard(subject) {
         <div><dt>經驗值</dt><dd>${saved.xp} XP</dd></div>
         <div><dt>Boss 最佳</dt><dd>${saved.boss === null ? '—' : `${saved.boss}%`}</dd></div>
       </dl>
+      <h3>徽章</h3>
+      <ul class="badge-list">${badges(subject).map(badge => `<li class="${badge.earned ? 'earned' : ''}">
+        <span aria-hidden="true">${badge.symbol}</span><div><strong>${badge.title}</strong><small>${badge.earned ? '已解鎖' : badge.goal}</small></div></li>`).join('')}</ul>
       <ul class="report-levels">${world.levels.map((title, index) => `
         <li><span lang="${world.lang}">${escape(title)}</span>
         <span class="stars" aria-label="${saved.stars[index + 1] || 0} 顆星（共 3 顆）">${stars(saved.stars[index + 1])}</span></li>`).join('')}</ul>
@@ -341,9 +424,10 @@ function report(subject, focus) {
 function route(focus = true) {
   round = null;
   const [subject, mode, rawLevel] = location.hash.slice(1).split('/');
+  if (subject === 'rewards') return rewards(focus);
   if (subject === 'progress') return report(null, focus);
   if (subject === 'soon') {
-    const island = islands.find(([id]) => id === mode && !worlds[id] && id !== 'progress');
+    const island = islands.find(([id]) => id === mode && !worlds[id] && id !== 'rewards');
     if (island) return render(`<a class="back" href="#home">← 世界地圖</a>
       <div class="card"><h1>${island[1]}島即將開放</h1><p>可先前往中國歷史或英文島溫習。</p>
       <div class="actions"><a class="button" href="#chinese-history">中國歷史</a>
