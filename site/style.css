@@ -307,3 +307,24 @@ progress { width: 100%; accent-color: #267752; }
   .level img { width: 72px; height: 64px; flex-basis: 72px; }
   .level { min-height: 76px; gap: .5rem; }
 }
+
+.science-scope { margin: .75rem auto .4rem; max-width: 36rem; }
+.science-storage { color: var(--muted); font-size: .86rem; }
+.level-locked .level-stop { background: var(--paper); color: var(--muted); }
+.level-locked .coming-soon { color: var(--muted); font-size: .85rem; flex-shrink: 0; }
+.explanation-details { margin-top: .6rem; }
+.explanation-details details { border-top: 1px solid #39302740; }
+.explanation-details summary { min-height: 44px; padding: .6rem 0; font-weight: 800; cursor: pointer; }
+.explanation-details ul, .explanation-details ol { margin: .15rem 0 .6rem; padding-inline-start: 1.5rem; }
+.explanation-details dl, .explanation-details p { margin: .15rem 0 .6rem; }
+.explanation-details dt { font-weight: 750; }
+.explanation-details dd { margin: 0 0 .45rem; }
+.explanation-details a { display: flex; align-items: center; min-height: 44px; }
+.question-material { margin: .85rem 0; }
+.question-material figure { margin: 0 0 .75rem; }
+.question-material img { width: min(100%, 32rem); height: auto; }
+.science-equation { padding: .55rem; background: var(--cream); overflow-wrap: anywhere; }
+.science-data { max-width: 100%; overflow-x: auto; }
+.science-data table { border-collapse: collapse; }
+.science-data caption { text-align: start; font-weight: 800; }
+.science-data th, .science-data td { padding: .4rem .6rem; border: 1px solid var(--line); text-align: start; }
