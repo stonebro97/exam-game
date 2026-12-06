@@ -3,7 +3,7 @@ const lockName = 'exam-quest:cloud-storage';
 // Keep local writes independent of network latency, even across tabs.
 const uploadLock = 'exam-quest:cloud-upload';
 const batchSize = 50;
-const subjects = ['chinese-history', 'english'];
+const subjects = ['chinese-history', 'english', 'ces', 'korean'];
 
 export const blank = () => ({ xp: 0, attempts: 0, correct: 0, last: {}, stars: {}, boss: null });
 
@@ -17,7 +17,9 @@ export function applyAnswer(progress, op) {
 }
 
 function project(state) {
-  const result = structuredClone(state.confirmed);
+  const result = Object.fromEntries(subjects.map(subject => [
+    subject, structuredClone(state.confirmed[subject] ?? { generation: 0, progress: blank() }),
+  ]));
   for (const op of state.pending) {
     const record = result[op.subject];
     if (record.generation !== op.generation) continue;
@@ -99,7 +101,9 @@ export function initCloud({ getProgress, onProgress }) {
       signal: AbortSignal.timeout(12000),
     });
     if (!response.ok) throw new Error('request');
-    return response.json();
+    const data = await response.json();
+    if (data && subjects.some(subject => !data[subject])) throw new Error('upgrade');
+    return data;
   }
 
   function schedule(delay = 650) {
@@ -128,8 +132,9 @@ export function initCloud({ getProgress, onProgress }) {
         statusLine(state.pending.length ? '同步中…' : '已同步');
         if (state.pending.length) delay = 0;
       });
-    } catch {
-      statusLine('暫時未能同步。新進度已儲存在此裝置，稍後會再試。');
+    } catch (error) {
+      statusLine(error.message === 'upgrade' ? '雲端存檔需要更新。新進度已儲存在此裝置。' :
+        '暫時未能同步。新進度已儲存在此裝置，稍後會再試。');
     } finally {
       syncing = false;
       schedule(delay);
@@ -166,7 +171,11 @@ export function initCloud({ getProgress, onProgress }) {
         statusLine('已同步');
       });
     } catch (error) {
-      statusLine(error.message === 'configuration' ? '此網站仍未設定雲端存檔。' : '未能連接雲端存檔，請稍後再試。');
+      const messages = {
+        configuration: '此網站仍未設定雲端存檔。',
+        upgrade: '雲端存檔需要更新。',
+      };
+      statusLine(messages[error.message] ?? '未能連接雲端存檔，請稍後再試。');
     } finally {
       linking = false;
       controls.forEach(button => { button.disabled = false; });
@@ -174,14 +183,14 @@ export function initCloud({ getProgress, onProgress }) {
     }
   }
 
-  async function record(operation) {
+  async function recordMany(operations) {
     if (!state) return;
-    const op = { ...operation, id: crypto.randomUUID() };
+    const queued = operations.map(operation => ({ ...operation, id: crypto.randomUUID() }));
     try {
       await navigator.locks.request(lockName, () => {
         const saved = read();
         if (!saved) throw new Error('missing local save');
-        persist({ ...saved, pending: [...saved.pending, op] });
+        persist({ ...saved, pending: [...saved.pending, ...queued] });
       });
       statusLine('等待同步…');
       schedule();
@@ -239,6 +248,7 @@ export function initCloud({ getProgress, onProgress }) {
   return {
     get connected() { return Boolean(state); },
     generation(subject) { return state ? project(state)[subject].generation : 0; },
-    record,
+    record: operation => recordMany([operation]),
+    recordMany,
   };
 }

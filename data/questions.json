@@ -12,7 +12,9 @@
       "王禎"
     ],
     "answer": "鐵木真",
-    "explanation": "鐵木真於1206年建立蒙古政權。"
+    "explanation": "鐵木真於1206年建立蒙古政權。",
+    "topic": "蒙古的崛起",
+    "difficulty": "基礎"
   },
   {
     "id": "h-001",
@@ -27,7 +29,9 @@
       "長江中游"
     ],
     "answer": "中國北方草原",
-    "explanation": "蒙古是北方草原游牧民族。"
+    "explanation": "蒙古是北方草原游牧民族。",
+    "topic": "蒙古的崛起",
+    "difficulty": "基礎"
   },
   {
     "id": "h-002",
@@ -42,7 +46,9 @@
       "1279"
     ],
     "answer": "1206",
-    "explanation": "1206年建立蒙古政權。"
+    "explanation": "1206年建立蒙古政權。",
+    "topic": "蒙古的崛起",
+    "difficulty": "基礎"
   },
   {
     "id": "h-003",
@@ -57,7 +63,9 @@
       "天子"
     ],
     "answer": "成吉思汗",
-    "explanation": "成吉思汗是鐵木真的尊號。"
+    "explanation": "成吉思汗是鐵木真的尊號。",
+    "topic": "蒙古的崛起",
+    "difficulty": "基礎"
   },
   {
     "id": "h-004",
@@ -72,7 +80,9 @@
       "五次"
     ],
     "answer": "三次",
-    "explanation": "1219至1260年間先後三次西征。"
+    "explanation": "1219至1260年間先後三次西征。",
+    "topic": "蒙古的崛起",
+    "difficulty": "基礎"
   },
   {
     "id": "h-005",
@@ -87,7 +97,9 @@
       "伊兒汗國"
     ],
     "answer": "西夏汗國",
-    "explanation": "四大汗國另包括窩闊台汗國。"
+    "explanation": "四大汗國另包括窩闊台汗國。",
+    "topic": "蒙古的崛起",
+    "difficulty": "基礎"
   },
   {
     "id": "h-006",
@@ -102,7 +114,9 @@
       "北宋"
     ],
     "answer": "西夏",
-    "explanation": "1227年降服西夏。"
+    "explanation": "1227年降服西夏。",
+    "topic": "元朝的建立",
+    "difficulty": "基礎"
   },
   {
     "id": "h-007",
@@ -117,7 +131,9 @@
       "西夏"
     ],
     "answer": "南宋",
-    "explanation": "1234年聯合南宋滅金。"
+    "explanation": "1234年聯合南宋滅金。",
+    "topic": "元朝的建立",
+    "difficulty": "基礎"
   },
   {
     "id": "h-008",
@@ -132,7 +148,9 @@
       "旭烈兀"
     ],
     "answer": "忽必烈",
-    "explanation": "忽必烈是元世祖。"
+    "explanation": "忽必烈是元世祖。",
+    "topic": "元朝的建立",
+    "difficulty": "基礎"
   },
   {
     "id": "h-009",
@@ -147,7 +165,9 @@
       "1279"
     ],
     "answer": "1271",
-    "explanation": "1271年改國號。"
+    "explanation": "1271年改國號。",
+    "topic": "元朝的建立",
+    "difficulty": "基礎"
   },
   {
     "id": "h-010",
@@ -162,7 +182,9 @@
       "1206"
     ],
     "answer": "1279",
-    "explanation": "1279年崖山之戰後南宋滅亡。"
+    "explanation": "1279年崖山之戰後南宋滅亡。",
+    "topic": "元朝的建立",
+    "difficulty": "基礎"
   },
   {
     "id": "h-011",
@@ -177,7 +199,9 @@
       "南宋滅亡"
     ],
     "answer": "蒙古政權建立",
-    "explanation": "1206、1234、1271、1279是正確次序。"
+    "explanation": "1206、1234、1271、1279是正確次序。",
+    "topic": "元朝的建立",
+    "difficulty": "基礎"
   },
   {
     "id": "h-012",
@@ -192,7 +216,9 @@
       "六部"
     ],
     "answer": "樞密院",
-    "explanation": "樞密院掌軍事。"
+    "explanation": "樞密院掌軍事。",
+    "topic": "統治政策",
+    "difficulty": "基礎"
   },
   {
     "id": "h-013",
@@ -207,7 +233,9 @@
       "貿易"
     ],
     "answer": "監察",
-    "explanation": "御史台專職監察。"
+    "explanation": "御史台專職監察。",
+    "topic": "統治政策",
+    "difficulty": "基礎"
   },
   {
     "id": "h-014",
@@ -216,13 +244,15 @@
     "type": "multiple-choice",
     "question": "宣政院負責甚麼？",
     "options": [
-      "全國宗教及西藏事務",
+      "佛教事務及西藏地區的軍政事務",
       "軍事",
       "科舉",
       "海上貿易"
     ],
-    "answer": "全國宗教及西藏事務",
-    "explanation": "宣政院管理宗教及西藏地區事務。"
+    "answer": "佛教事務及西藏地區的軍政事務",
+    "explanation": "宣政院掌管佛教事務及西藏地區的軍民政務；中央一般軍事由樞密院掌理。",
+    "topic": "統治政策",
+    "difficulty": "基礎"
   },
   {
     "id": "h-015",
@@ -237,7 +267,9 @@
       "分封制度"
     ],
     "answer": "行省制度",
-    "explanation": "行省制度加強地方管理。"
+    "explanation": "行省制度加強地方管理。",
+    "topic": "統治政策",
+    "difficulty": "基礎"
   },
   {
     "id": "h-016",
@@ -252,7 +284,9 @@
       "泉州"
     ],
     "answer": "澎湖",
-    "explanation": "元朝設澎湖巡檢司。"
+    "explanation": "元朝設澎湖巡檢司。",
+    "topic": "統治政策",
+    "difficulty": "基礎"
   },
   {
     "id": "h-017",
@@ -267,7 +301,9 @@
       "巡檢司"
     ],
     "answer": "中書省和六部",
-    "explanation": "中書省和六部處理行政事務。"
+    "explanation": "中書省和六部處理行政事務。",
+    "topic": "統治政策",
+    "difficulty": "基礎"
   },
   {
     "id": "h-018",
@@ -282,7 +318,9 @@
       "色目人、蒙古人、南人、漢人"
     ],
     "answer": "蒙古人、色目人、漢人、南人",
-    "explanation": "蒙古人地位最高。"
+    "explanation": "蒙古人地位最高。",
+    "topic": "統治政策",
+    "difficulty": "基礎"
   },
   {
     "id": "h-019",
@@ -297,14 +335,16 @@
       "色目人及南人"
     ],
     "answer": "蒙古人及色目人",
-    "explanation": "右榜較容易，左榜較艱深。"
+    "explanation": "右榜較容易，左榜較艱深。",
+    "topic": "統治政策",
+    "difficulty": "基礎"
   },
   {
     "id": "h-020",
     "subject": "chinese-history",
     "level": 3,
     "type": "multiple-choice",
-    "question": "元朝國教是甚麼？",
+    "question": "元朝統治者特別尊崇哪一種宗教傳統？",
     "options": [
       "藏傳佛教",
       "道教",
@@ -312,7 +352,9 @@
       "也里可溫教"
     ],
     "answer": "藏傳佛教",
-    "explanation": "元朝亦寬容其他宗教。"
+    "explanation": "元朝統治者特別尊崇藏傳佛教，也容許其他宗教流傳。",
+    "topic": "統治政策",
+    "difficulty": "基礎"
   },
   {
     "id": "h-021",
@@ -327,7 +369,9 @@
       "民族通婚"
     ],
     "answer": "民族差別待遇",
-    "explanation": "四等人制造成不平等待遇。"
+    "explanation": "四等人制造成不平等待遇。",
+    "topic": "民族關係",
+    "difficulty": "基礎"
   },
   {
     "id": "h-022",
@@ -342,7 +386,9 @@
       "取消地方機構"
     ],
     "answer": "統一行政區劃管理",
-    "explanation": "邊疆納入統一行政管理。"
+    "explanation": "邊疆納入統一行政管理。",
+    "topic": "民族關係",
+    "difficulty": "基礎"
   },
   {
     "id": "h-023",
@@ -357,7 +403,9 @@
       "兵家"
     ],
     "answer": "儒學",
-    "explanation": "設學校傳授儒家經典。"
+    "explanation": "設學校傳授儒家經典。",
+    "topic": "民族關係",
+    "difficulty": "基礎"
   },
   {
     "id": "h-024",
@@ -372,7 +420,9 @@
       "儒學"
     ],
     "answer": "伊斯蘭教",
-    "explanation": "西征後大批穆斯林東遷。"
+    "explanation": "西征後大批穆斯林東遷。",
+    "topic": "民族關係",
+    "difficulty": "基礎"
   },
   {
     "id": "h-025",
@@ -387,7 +437,9 @@
       "蒙古族"
     ],
     "answer": "回族",
-    "explanation": "聚居及通婚逐漸形成回族。"
+    "explanation": "聚居及通婚逐漸形成回族。",
+    "topic": "民族關係",
+    "difficulty": "基礎"
   },
   {
     "id": "h-026",
@@ -402,7 +454,9 @@
       "限制流動"
     ],
     "answer": "容許不同民族通婚",
-    "explanation": "通婚及宗教自由促進融合。"
+    "explanation": "通婚及宗教自由促進融合。",
+    "topic": "民族關係",
+    "difficulty": "基礎"
   },
   {
     "id": "h-027",
@@ -417,7 +471,9 @@
       "活字"
     ],
     "answer": "司南",
-    "explanation": "戰國時期已有司南。"
+    "explanation": "戰國時期已有司南。",
+    "topic": "重要發明西傳",
+    "difficulty": "基礎"
   },
   {
     "id": "h-028",
@@ -432,7 +488,9 @@
       "畜牧"
     ],
     "answer": "航海",
-    "explanation": "有助開闢新航路。"
+    "explanation": "有助開闢新航路。",
+    "topic": "重要發明西傳",
+    "difficulty": "基礎"
   },
   {
     "id": "h-029",
@@ -447,7 +505,9 @@
       "明代"
     ],
     "answer": "唐代",
-    "explanation": "唐代出現火藥。"
+    "explanation": "唐代出現火藥。",
+    "topic": "重要發明西傳",
+    "difficulty": "基礎"
   },
   {
     "id": "h-030",
@@ -462,7 +522,9 @@
       "忽必烈"
     ],
     "answer": "畢昇",
-    "explanation": "北宋畢昇發明活字印刷術。"
+    "explanation": "北宋畢昇發明活字印刷術。",
+    "topic": "重要發明西傳",
+    "difficulty": "基礎"
   },
   {
     "id": "h-031",
@@ -477,7 +539,9 @@
       "火銃"
     ],
     "answer": "轉輪貯字盤",
-    "explanation": "使排字更方便快捷。"
+    "explanation": "使排字更方便快捷。",
+    "topic": "重要發明西傳",
+    "difficulty": "基礎"
   },
   {
     "id": "h-032",
@@ -492,7 +556,9 @@
       "阻礙交流"
     ],
     "answer": "普及知識和推動教育",
-    "explanation": "降低書籍成本，推動教育。"
+    "explanation": "降低書籍成本，推動教育。",
+    "topic": "重要發明西傳",
+    "difficulty": "基礎"
   },
   {
     "id": "h-033",
@@ -507,7 +573,9 @@
       "跑步"
     ],
     "answer": "摔跤",
-    "explanation": "角觝與摔跤相似。"
+    "explanation": "角觝與摔跤相似。",
+    "topic": "元代娛樂與文化",
+    "difficulty": "基礎"
   },
   {
     "id": "h-034",
@@ -522,7 +590,9 @@
       "游泳"
     ],
     "answer": "馬拉松",
-    "explanation": "是一項長跑比賽。"
+    "explanation": "是一項長跑比賽。",
+    "topic": "元代娛樂與文化",
+    "difficulty": "基礎"
   },
   {
     "id": "h-035",
@@ -537,7 +607,9 @@
       "羽毛球"
     ],
     "answer": "高爾夫球",
-    "explanation": "以球杖擊球入洞。"
+    "explanation": "以球杖擊球入洞。",
+    "topic": "元代娛樂與文化",
+    "difficulty": "基礎"
   },
   {
     "id": "h-036",
@@ -552,7 +624,9 @@
       "馬致遠"
     ],
     "answer": "畢昇",
-    "explanation": "另有鄭光祖。"
+    "explanation": "另有鄭光祖。",
+    "topic": "元代娛樂與文化",
+    "difficulty": "基礎"
   },
   {
     "id": "h-037",
@@ -567,7 +641,9 @@
       "資治通鑑"
     ],
     "answer": "竇娥冤",
-    "explanation": "《竇娥冤》是元代戲曲名作。"
+    "explanation": "《竇娥冤》是元代戲曲名作。",
+    "topic": "元代娛樂與文化",
+    "difficulty": "基礎"
   },
   {
     "id": "h-038",
@@ -582,7 +658,9 @@
       "馬致遠"
     ],
     "answer": "紀君祥",
-    "explanation": "紀君祥的作品後來被譯成法文。"
+    "explanation": "紀君祥的作品後來被譯成法文。",
+    "topic": "元代娛樂與文化",
+    "difficulty": "基礎"
   },
   {
     "id": "e-039",
@@ -597,7 +675,9 @@
       "went"
     ],
     "answer": "goes",
-    "explanation": "Present simple for habits."
+    "explanation": "Present simple for habits.",
+    "topic": "Tenses",
+    "difficulty": "基礎"
   },
   {
     "id": "e-040",
@@ -612,7 +692,9 @@
       "will knock"
     ],
     "answer": "is knocking",
-    "explanation": "Present continuous for an action happening now."
+    "explanation": "Present continuous for an action happening now.",
+    "topic": "Tenses",
+    "difficulty": "基礎"
   },
   {
     "id": "e-041",
@@ -627,7 +709,9 @@
       "will cook"
     ],
     "answer": "was cooking",
-    "explanation": "Past continuous for an ongoing past action."
+    "explanation": "Past continuous for an ongoing past action.",
+    "topic": "Tenses",
+    "difficulty": "基礎"
   },
   {
     "id": "e-042",
@@ -642,7 +726,9 @@
       "was raining"
     ],
     "answer": "is going to rain",
-    "explanation": "Be going to: prediction based on evidence."
+    "explanation": "Be going to: prediction based on evidence.",
+    "topic": "Tenses",
+    "difficulty": "基礎"
   },
   {
     "id": "e-043",
@@ -657,7 +743,10 @@
       "was leaving"
     ],
     "answer": "leaves",
-    "explanation": "Present simple for fixed timetables."
+    "explanation": "Present simple for fixed timetables.",
+    "topic": "Tenses",
+    "difficulty": "基礎",
+    "variant": "timetable"
   },
   {
     "id": "e-044",
@@ -672,7 +761,9 @@
       "was helping"
     ],
     "answer": "will help",
-    "explanation": "Will for promises."
+    "explanation": "Will for promises.",
+    "topic": "Tenses",
+    "difficulty": "基礎"
   },
   {
     "id": "e-045",
@@ -687,7 +778,9 @@
       "visit yesterday"
     ],
     "answer": "are visiting",
-    "explanation": "Present continuous for future arrangements."
+    "explanation": "Present continuous for future arrangements.",
+    "topic": "Tenses",
+    "difficulty": "基礎"
   },
   {
     "id": "e-046",
@@ -702,7 +795,9 @@
       "ago"
     ],
     "answer": "for",
-    "explanation": "For introduces a period of time."
+    "explanation": "For introduces a period of time.",
+    "topic": "Perfect tenses",
+    "difficulty": "基礎"
   },
   {
     "id": "e-047",
@@ -717,7 +812,10 @@
       "yet"
     ],
     "answer": "since",
-    "explanation": "Since introduces a starting point."
+    "explanation": "Since introduces a starting point.",
+    "topic": "Perfect tenses",
+    "difficulty": "基礎",
+    "variant": "since"
   },
   {
     "id": "e-048",
@@ -732,7 +830,9 @@
       "ago"
     ],
     "answer": "yet",
-    "explanation": "Yet is used in present perfect questions and negatives."
+    "explanation": "Yet is used in present perfect questions and negatives.",
+    "topic": "Perfect tenses",
+    "difficulty": "基礎"
   },
   {
     "id": "e-049",
@@ -747,7 +847,9 @@
       "will begin"
     ],
     "answer": "had begun",
-    "explanation": "Past perfect for the earlier past action."
+    "explanation": "Past perfect for the earlier past action.",
+    "topic": "Perfect tenses",
+    "difficulty": "基礎"
   },
   {
     "id": "e-050",
@@ -762,7 +864,9 @@
       "had visit"
     ],
     "answer": "visited",
-    "explanation": "Past simple for a finished past time."
+    "explanation": "Past simple for a finished past time.",
+    "topic": "Perfect tenses",
+    "difficulty": "基礎"
   },
   {
     "id": "e-051",
@@ -777,7 +881,9 @@
       "lose"
     ],
     "answer": "has lost",
-    "explanation": "Present perfect for a present result."
+    "explanation": "Present perfect for a present result.",
+    "topic": "Perfect tenses",
+    "difficulty": "基礎"
   },
   {
     "id": "e-052",
@@ -792,7 +898,9 @@
       "will not eat"
     ],
     "answer": "had not eaten",
-    "explanation": "Past perfect for an earlier past action."
+    "explanation": "Past perfect for an earlier past action.",
+    "topic": "Perfect tenses",
+    "difficulty": "基礎"
   },
   {
     "id": "e-053",
@@ -807,7 +915,10 @@
       "had melted"
     ],
     "answer": "melts",
-    "explanation": "Type 0: present simple in both clauses."
+    "explanation": "Type 0: present simple in both clauses.",
+    "topic": "Conditionals",
+    "difficulty": "基礎",
+    "variant": "zero-conditional"
   },
   {
     "id": "e-054",
@@ -822,7 +933,9 @@
       "had stayed"
     ],
     "answer": "will stay",
-    "explanation": "Type 1: present simple + will."
+    "explanation": "Type 1: present simple + will.",
+    "topic": "Conditionals",
+    "difficulty": "基礎"
   },
   {
     "id": "e-055",
@@ -837,7 +950,9 @@
       "am"
     ],
     "answer": "were",
-    "explanation": "Type 2 advice: If I were you."
+    "explanation": "Type 2 advice: If I were you.",
+    "topic": "Conditionals",
+    "difficulty": "基礎"
   },
   {
     "id": "e-056",
@@ -852,7 +967,9 @@
       "had missed"
     ],
     "answer": "will miss",
-    "explanation": "Unless means if not."
+    "explanation": "Unless means if not.",
+    "topic": "Conditionals",
+    "difficulty": "基礎"
   },
   {
     "id": "e-057",
@@ -867,7 +984,9 @@
       "have learned"
     ],
     "answer": "would learn",
-    "explanation": "Type 2: imaginary situation."
+    "explanation": "Type 2: imaginary situation.",
+    "topic": "Conditionals",
+    "difficulty": "基礎"
   },
   {
     "id": "e-058",
@@ -882,7 +1001,9 @@
       "would have"
     ],
     "answer": "may",
-    "explanation": "May expresses permission."
+    "explanation": "May expresses permission.",
+    "topic": "Conditionals",
+    "difficulty": "基礎"
   },
   {
     "id": "e-059",
@@ -897,7 +1018,9 @@
       "so that"
     ],
     "answer": "because of",
-    "explanation": "Because of + noun phrase."
+    "explanation": "Because of + noun phrase.",
+    "topic": "Connectives",
+    "difficulty": "基礎"
   },
   {
     "id": "e-060",
@@ -912,7 +1035,9 @@
       "Therefore"
     ],
     "answer": "Although",
-    "explanation": "Although + clause."
+    "explanation": "Although + clause.",
+    "topic": "Connectives",
+    "difficulty": "基礎"
   },
   {
     "id": "e-061",
@@ -927,7 +1052,9 @@
       "So that"
     ],
     "answer": "Despite",
-    "explanation": "Despite + noun phrase."
+    "explanation": "Despite + noun phrase.",
+    "topic": "Connectives",
+    "difficulty": "基礎"
   },
   {
     "id": "e-062",
@@ -942,7 +1069,9 @@
       "such a"
     ],
     "answer": "so",
-    "explanation": "So + adjective + that."
+    "explanation": "So + adjective + that.",
+    "topic": "Connectives",
+    "difficulty": "基礎"
   },
   {
     "id": "e-063",
@@ -957,7 +1086,9 @@
       "so"
     ],
     "answer": "such an",
-    "explanation": "Such + an + adjective + noun."
+    "explanation": "Such + an + adjective + noun.",
+    "topic": "Connectives",
+    "difficulty": "基礎"
   },
   {
     "id": "e-064",
@@ -972,22 +1103,27 @@
       "such a"
     ],
     "answer": "so many",
-    "explanation": "So many + plural countable noun."
+    "explanation": "So many + plural countable noun.",
+    "topic": "Connectives",
+    "difficulty": "基礎"
   },
   {
     "id": "e-065",
     "subject": "english",
     "level": 4,
     "type": "multiple-choice",
-    "question": "She spoke slowly ___ everyone could understand her.",
+    "question": "Choose the connective that shows purpose: She spoke slowly ___ everyone could understand her.",
     "options": [
       "so that",
       "although",
       "despite",
-      "such that"
+      "because of"
     ],
     "answer": "so that",
-    "explanation": "So that introduces purpose."
+    "explanation": "So that introduces a clause explaining the speaker’s purpose. Although introduces contrast, while despite and because of are followed here by a noun phrase.",
+    "topic": "Connectives",
+    "difficulty": "基礎",
+    "variant": "purpose"
   },
   {
     "id": "e-066",
@@ -1002,7 +1138,9 @@
       "although"
     ],
     "answer": "such as",
-    "explanation": "Such as introduces examples."
+    "explanation": "Such as introduces examples.",
+    "topic": "Connectives",
+    "difficulty": "基礎"
   },
   {
     "id": "e-067",
@@ -1017,7 +1155,9 @@
       "Moreover"
     ],
     "answer": "Consequently",
-    "explanation": "Consequently introduces a result."
+    "explanation": "Consequently introduces a result.",
+    "topic": "Connectives",
+    "difficulty": "基礎"
   },
   {
     "id": "e-068",
@@ -1032,7 +1172,9 @@
       "so"
     ],
     "answer": "so much",
-    "explanation": "Homework is uncountable."
+    "explanation": "Homework is uncountable.",
+    "topic": "Connectives",
+    "difficulty": "基礎"
   },
   {
     "id": "e-069",
@@ -1047,6 +1189,2446 @@
       "Therefore"
     ],
     "answer": "In addition to",
-    "explanation": "In addition to + noun phrase."
+    "explanation": "In addition to + noun phrase.",
+    "topic": "Connectives",
+    "difficulty": "基礎"
+  },
+  {
+    "id": "h-100",
+    "subject": "chinese-history",
+    "level": 7,
+    "type": "multiple-choice",
+    "question": "誰在618年建立唐朝？",
+    "answer": "李淵",
+    "explanation": "李淵在618年稱帝，後稱唐高祖；李世民是其後繼位的唐太宗。",
+    "topic": "唐朝建國與盛世",
+    "difficulty": "基礎",
+    "options": [
+      "李淵",
+      "李世民",
+      "李隆基",
+      "李治"
+    ]
+  },
+  {
+    "id": "h-101",
+    "subject": "chinese-history",
+    "level": 7,
+    "type": "multiple-choice",
+    "question": "唐代三省中，主要負責審議詔令的是哪一省？",
+    "answer": "門下省",
+    "explanation": "中書省負責草擬詔令，門下省負責審議，尚書省負責執行。",
+    "topic": "唐朝建國與盛世",
+    "difficulty": "基礎",
+    "options": [
+      "門下省",
+      "中書省",
+      "尚書省",
+      "御史台"
+    ]
+  },
+  {
+    "id": "h-102",
+    "subject": "chinese-history",
+    "level": 7,
+    "type": "multiple-choice",
+    "question": "唐太宗重用曾侍奉太子李建成的魏徵，最能反映甚麼？",
+    "answer": "不拘舊屬，用人唯才",
+    "explanation": "魏徵曾為李建成效力，唐太宗仍重用他並聽取諫言。",
+    "topic": "唐朝建國與盛世",
+    "difficulty": "基礎",
+    "options": [
+      "不拘舊屬，用人唯才",
+      "專用宗室",
+      "倚賴宦官",
+      "地方世襲"
+    ]
+  },
+  {
+    "id": "h-103",
+    "subject": "chinese-history",
+    "level": 7,
+    "type": "multiple-choice",
+    "question": "唐太宗擊敗東突厥後，部分北方民族尊他為甚麼？",
+    "answer": "天可汗",
+    "explanation": "唐太宗被尊為天可汗，反映唐朝在北方的聲望和影響提高。",
+    "topic": "唐朝建國與盛世",
+    "difficulty": "基礎",
+    "options": [
+      "天可汗",
+      "單于",
+      "大汗國主",
+      "元世祖"
+    ]
+  },
+  {
+    "id": "h-104",
+    "subject": "chinese-history",
+    "level": 7,
+    "type": "multiple-choice",
+    "question": "武則天稱帝後建立的國號是甚麼？",
+    "answer": "周",
+    "explanation": "武則天於690年改國號為周，史稱武周。",
+    "topic": "唐朝建國與盛世",
+    "difficulty": "基礎",
+    "options": [
+      "周",
+      "隋",
+      "漢",
+      "五代"
+    ]
+  },
+  {
+    "id": "h-105",
+    "subject": "chinese-history",
+    "level": 7,
+    "type": "multiple-choice",
+    "question": "唐玄宗開元年間出現盛世，哪項施政可解釋其成因？",
+    "answer": "任用姚崇、宋璟等整頓政務",
+    "explanation": "開元初年唐玄宗任用賢臣、整頓吏治；安史之亂發生在開元之後。",
+    "topic": "唐朝建國與盛世",
+    "difficulty": "基礎",
+    "options": [
+      "任用姚崇、宋璟等整頓政務",
+      "安祿山起兵",
+      "黃巢攻入長安",
+      "宦官掌禁軍"
+    ]
+  },
+  {
+    "id": "h-106",
+    "subject": "chinese-history",
+    "level": 7,
+    "type": "multiple-choice",
+    "question": "武則天重視科舉選才，有何作用？",
+    "answer": "擴大選拔官員的途徑",
+    "explanation": "推行科舉有助拓寬選才來源，並讓朝廷有更多途徑直接選用人才。",
+    "topic": "唐朝建國與盛世",
+    "difficulty": "基礎",
+    "options": [
+      "擴大選拔官員的途徑",
+      "恢復九品中正制",
+      "禁止平民應考",
+      "由節度使世襲官職"
+    ]
+  },
+  {
+    "id": "h-107",
+    "subject": "chinese-history",
+    "level": 7,
+    "type": "short-answer",
+    "question": "以三省分工解釋唐朝中央如何處理一項詔令。",
+    "answer": "中書省草擬，門下省審議，尚書省執行，六部在尚書省下分掌各項行政。",
+    "explanation": "要區分草擬、審議與執行三階段；六部不是另外三省。",
+    "topic": "唐朝建國與盛世",
+    "difficulty": "應用",
+    "rubric": [
+      "寫出中書、門下、尚書的正確次序",
+      "配對草擬、審議、執行的位置"
+    ]
+  },
+  {
+    "id": "h-108",
+    "subject": "chinese-history",
+    "level": 8,
+    "type": "multiple-choice",
+    "question": "安史之亂爆發前，邊鎮節度使勢力坐大的原因之一是甚麼？",
+    "answer": "邊防長期依賴節度使統領重兵",
+    "explanation": "長期邊防需要使部分節度使集兵權於一身，安祿山即兼領數鎮。",
+    "topic": "安史之亂與唐亡",
+    "difficulty": "基礎",
+    "options": [
+      "邊防長期依賴節度使統領重兵",
+      "中央撤銷所有邊軍",
+      "科舉改由地方世襲",
+      "宦官不再入宮"
+    ]
+  },
+  {
+    "id": "h-109",
+    "subject": "chinese-history",
+    "level": 8,
+    "type": "multiple-choice",
+    "question": "755年安祿山從何處起兵？",
+    "answer": "范陽",
+    "explanation": "安祿山在范陽起兵，史思明後來也是叛軍主要領袖。",
+    "topic": "安史之亂與唐亡",
+    "difficulty": "基礎",
+    "options": [
+      "范陽",
+      "廣州",
+      "汴州",
+      "臨安"
+    ]
+  },
+  {
+    "id": "h-110",
+    "subject": "chinese-history",
+    "level": 8,
+    "type": "multiple-choice",
+    "question": "安史之亂期間，唐玄宗離開長安後，誰在靈武即位？",
+    "answer": "唐肅宗",
+    "explanation": "太子李亨於靈武即位，是為唐肅宗；唐玄宗入蜀。",
+    "topic": "安史之亂與唐亡",
+    "difficulty": "基礎",
+    "options": [
+      "唐肅宗",
+      "唐高祖",
+      "唐宣宗",
+      "唐僖宗"
+    ]
+  },
+  {
+    "id": "h-111",
+    "subject": "chinese-history",
+    "level": 8,
+    "type": "multiple-choice",
+    "question": "安史之亂平息後，唐朝面對哪項長期問題？",
+    "answer": "藩鎮割據加劇",
+    "explanation": "藩鎮掌軍政財權，部分不服中央調動，唐廷難以恢復戰前控制。",
+    "topic": "安史之亂與唐亡",
+    "difficulty": "基礎",
+    "options": [
+      "藩鎮割據加劇",
+      "地方軍隊完全解散",
+      "回到開元盛世",
+      "科舉制度消失"
+    ]
+  },
+  {
+    "id": "h-112",
+    "subject": "chinese-history",
+    "level": 8,
+    "type": "multiple-choice",
+    "question": "唐後期宦官何以能干預皇位繼承？",
+    "answer": "部分宦官掌握禁軍",
+    "explanation": "握有宮廷武力的宦官可影響皇帝廢立，並非只是內廷服務人員。",
+    "topic": "安史之亂與唐亡",
+    "difficulty": "基礎",
+    "options": [
+      "部分宦官掌握禁軍",
+      "皇位改由科舉決定",
+      "宦官普遍任地方縣令",
+      "唐廷廢除禁軍"
+    ]
+  },
+  {
+    "id": "h-113",
+    "subject": "chinese-history",
+    "level": 8,
+    "type": "multiple-choice",
+    "question": "唐代牛李黨爭主要指甚麼？",
+    "answer": "朝臣派系之間的長期鬥爭",
+    "explanation": "牛僧孺與李德裕等所代表的朝臣派系互相傾軋。",
+    "topic": "安史之亂與唐亡",
+    "difficulty": "基礎",
+    "options": [
+      "朝臣派系之間的長期鬥爭",
+      "唐與吐蕃的戰爭",
+      "兩支農民起義軍互鬥",
+      "兩個藩鎮爭奪燕雲"
+    ]
+  },
+  {
+    "id": "h-114",
+    "subject": "chinese-history",
+    "level": 8,
+    "type": "multiple-choice",
+    "question": "下列哪項發生在朱溫廢唐稱帝之前？",
+    "answer": "黃巢攻入長安",
+    "explanation": "黃巢之亂先削弱唐廷，907年朱溫代唐建立後梁。",
+    "topic": "安史之亂與唐亡",
+    "difficulty": "基礎",
+    "options": [
+      "黃巢攻入長安",
+      "北宋建立",
+      "王安石變法",
+      "紹興和議"
+    ]
+  },
+  {
+    "id": "h-115",
+    "subject": "chinese-history",
+    "level": 8,
+    "type": "short-answer",
+    "question": "指出安史之亂與唐末藩鎮割據之間的一條因果關係。",
+    "answer": "平亂期間朝廷依賴地方將領，部分藩鎮平亂後仍控制軍隊、地方財政或官員任命，削弱中央。",
+    "explanation": "因果解釋需說明被加強的是地方權力，而非只重述戰亂發生。",
+    "topic": "安史之亂與唐亡",
+    "difficulty": "應用",
+    "rubric": [
+      "交代朝廷依賴藩鎮的背景",
+      "寫出軍政財權至少一項及對中央的影響"
+    ]
+  },
+  {
+    "id": "h-116",
+    "subject": "chinese-history",
+    "level": 9,
+    "type": "multiple-choice",
+    "question": "「五代」由哪一政權開始？",
+    "answer": "後梁",
+    "explanation": "五代依次是後梁、後唐、後晉、後漢、後周。",
+    "topic": "五代十國與北宋建立",
+    "difficulty": "基礎",
+    "options": [
+      "後梁",
+      "後唐",
+      "後晉",
+      "後周"
+    ]
+  },
+  {
+    "id": "h-117",
+    "subject": "chinese-history",
+    "level": 9,
+    "type": "multiple-choice",
+    "question": "五代十國時期，南北政局較恰當的比較是甚麼？",
+    "answer": "北方政權更替頻密，南方部分地區相對穩定",
+    "explanation": "南方仍有割據與戰爭，但部分政權相對穩定；「較穩定」不代表全無戰亂。",
+    "topic": "五代十國與北宋建立",
+    "difficulty": "基礎",
+    "options": [
+      "北方政權更替頻密，南方部分地區相對穩定",
+      "南方所有地區從無戰事",
+      "北方由一朝統治到底",
+      "南北同時統一"
+    ]
+  },
+  {
+    "id": "h-118",
+    "subject": "chinese-history",
+    "level": 9,
+    "type": "multiple-choice",
+    "question": "石敬瑭向契丹割讓燕雲十六州，主要為了甚麼？",
+    "answer": "換取援助建立後晉",
+    "explanation": "石敬瑭依賴契丹軍事支持建立後晉；割讓使中原政權失去北方部分屏障。",
+    "topic": "五代十國與北宋建立",
+    "difficulty": "基礎",
+    "options": [
+      "換取援助建立後晉",
+      "換取南宋議和",
+      "推行變法",
+      "開闢海上貿易"
+    ]
+  },
+  {
+    "id": "h-119",
+    "subject": "chinese-history",
+    "level": 9,
+    "type": "multiple-choice",
+    "question": "陳橋兵變之後，誰建立北宋？",
+    "answer": "趙匡胤",
+    "explanation": "後周將領趙匡胤在960年黃袍加身，建立北宋。",
+    "topic": "五代十國與北宋建立",
+    "difficulty": "基礎",
+    "options": [
+      "趙匡胤",
+      "趙光義",
+      "石敬瑭",
+      "柴榮"
+    ]
+  },
+  {
+    "id": "h-120",
+    "subject": "chinese-history",
+    "level": 9,
+    "type": "multiple-choice",
+    "question": "北宋「先南後北」最貼切的例子是甚麼？",
+    "answer": "先統一南方多個割據政權，再滅北漢",
+    "explanation": "北宋先後平定多個南方政權，至979年攻滅北漢；遼沒有被北宋消滅。",
+    "topic": "五代十國與北宋建立",
+    "difficulty": "基礎",
+    "options": [
+      "先統一南方多個割據政權，再滅北漢",
+      "先滅遼再取南唐",
+      "先攻金朝再併吳越",
+      "先滅蒙古再攻南漢"
+    ]
+  },
+  {
+    "id": "h-121",
+    "subject": "chinese-history",
+    "level": 9,
+    "type": "ordering",
+    "question": "將事件按由早至晚排列。",
+    "answer": [
+      "後梁建國",
+      "石敬瑭建立後晉",
+      "陳橋兵變",
+      "北宋滅北漢"
+    ],
+    "explanation": "分別發生於907、936、960及979年。",
+    "topic": "五代十國與北宋建立",
+    "difficulty": "應用"
+  },
+  {
+    "id": "h-122",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "把地方精兵調入中央禁軍，反映宋初哪項方針？",
+    "answer": "強幹弱枝",
+    "explanation": "加強中央武力、削弱地方獨立掌兵能力，是強幹弱枝的做法。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "基礎",
+    "options": [
+      "強幹弱枝",
+      "藩鎮世襲",
+      "以武治文",
+      "地方分權"
+    ]
+  },
+  {
+    "id": "h-123",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "「杯酒釋兵權」反映宋太祖企圖解決哪項問題？",
+    "answer": "禁軍將領握兵可能威脅皇權",
+    "explanation": "故事反映收回武將兵權的政治方向，具體酒宴細節應區分史料記載與後世敘述。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "基礎",
+    "options": [
+      "禁軍將領握兵可能威脅皇權",
+      "商人拒用紙幣",
+      "遼國要求通商",
+      "科舉考生過多"
+    ]
+  },
+  {
+    "id": "h-124",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "下列哪句屬史論而非單純的史實陳述？",
+    "answer": "重文抑武是北宋邊防困難的重要原因",
+    "explanation": "「重要原因」是對政策後果的判斷，需要證據支持；其餘可用年代或制度史料核對。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "基礎",
+    "options": [
+      "重文抑武是北宋邊防困難的重要原因",
+      "北宋於960年建立",
+      "王安石於1069年開始推行新法",
+      "北宋曾設交子務"
+    ]
+  },
+  {
+    "id": "h-125",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "王安石的青苗法原意是甚麼？",
+    "answer": "農民青黃不接時借貸，減少對高利貸的依賴",
+    "explanation": "青苗法屬理財及農村措施；施行中也有抑配等問題，政策原意與成效須分開。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "基礎",
+    "options": [
+      "農民青黃不接時借貸，減少對高利貸的依賴",
+      "將民船全數收歸中央",
+      "增加邊鎮節度使兵權",
+      "以武舉取代文科科舉"
+    ]
+  },
+  {
+    "id": "h-126",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "哪項新法的原意包括組織民戶、維持地方治安及軍事訓練？",
+    "answer": "保甲法",
+    "explanation": "保甲法把民戶編組，兼有治安及軍事功能，是強兵措施之一。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "基礎",
+    "options": [
+      "保甲法",
+      "青苗法",
+      "市易法",
+      "方田均稅法"
+    ]
+  },
+  {
+    "id": "h-127",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "王安石改革科舉，較強調甚麼能力？",
+    "answer": "理解經義及討論實際政務",
+    "explanation": "改革考試及學校制度屬育才方向，重經義與策論，減少單純以詩賦取士。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "基礎",
+    "options": [
+      "理解經義及討論實際政務",
+      "武將世襲",
+      "只背誦韻文音律",
+      "以財富任官"
+    ]
+  },
+  {
+    "id": "h-128",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "宋代「新舊黨爭」與甚麼有直接關係？",
+    "answer": "對新法的取捨與政治分歧",
+    "explanation": "新舊黨圍繞新法及其執行形成政治對立，和唐代牛李黨爭不同。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "基礎",
+    "options": [
+      "對新法的取捨與政治分歧",
+      "蒙古的三次西征",
+      "唐代牛李黨爭延續至宋",
+      "南宋對海外港口的命名"
+    ]
+  },
+  {
+    "id": "h-129",
+    "subject": "chinese-history",
+    "level": 10,
+    "type": "short-answer",
+    "question": "說明宋初集權或重文輕武的一項利處與一項代價。",
+    "answer": "收兵權和任用文臣有助防止武將割據；軍政過度分割也可能令指揮協調或臨陣應變較困難。",
+    "explanation": "應把措施與結果連起來，避免把宋代各次戰事成敗歸因於單一政策。",
+    "topic": "宋初集權與王安石變法",
+    "difficulty": "應用",
+    "rubric": [
+      "指出一個具體措施",
+      "解釋一項利處及一項代價"
+    ]
+  },
+  {
+    "id": "h-130",
+    "subject": "chinese-history",
+    "level": 11,
+    "type": "multiple-choice",
+    "question": "北宋交子最初興起於哪一地區？",
+    "answer": "四川",
+    "explanation": "四川商業使用笨重鐵錢，商人發行便於交易的交子，後由官府管理發行。",
+    "topic": "宋代商業與海外貿易",
+    "difficulty": "基礎",
+    "options": [
+      "四川",
+      "河北",
+      "福建",
+      "嶺南"
+    ]
+  },
+  {
+    "id": "h-131",
+    "subject": "chinese-history",
+    "level": 11,
+    "type": "multiple-choice",
+    "question": "下列哪項最能反映北宋汴京商業活動發達？",
+    "answer": "商店沿街分布，出現夜市",
+    "explanation": "北宋城市交易活動突破以往坊市及時間限制，汴京有沿街市場及夜市。",
+    "topic": "宋代商業與海外貿易",
+    "difficulty": "基礎",
+    "options": [
+      "商店沿街分布，出現夜市",
+      "全城只准在指定坊內買賣",
+      "城內禁止民間交易",
+      "所有交易限於宮廷"
+    ]
+  },
+  {
+    "id": "h-132",
+    "subject": "chinese-history",
+    "level": 11,
+    "type": "multiple-choice",
+    "question": "區域市場形成後，產區與城市之間有何關係？",
+    "answer": "分工及運輸連接產地和消費地",
+    "explanation": "各地憑產業和交通條件形成分工，貨物經水陸運輸在區域間流通。",
+    "topic": "宋代商業與海外貿易",
+    "difficulty": "基礎",
+    "options": [
+      "分工及運輸連接產地和消費地",
+      "城市不再需要農村產品",
+      "每一地區只生產和消費自己的貨品",
+      "私人商業因市場興起而完全消失"
+    ]
+  },
+  {
+    "id": "h-133",
+    "subject": "chinese-history",
+    "level": 11,
+    "type": "multiple-choice",
+    "question": "兩宋南方經濟發展的恰當例子是甚麼？",
+    "answer": "江南稻作、絲織及城鎮商業互相促進",
+    "explanation": "南方農業產出、手工業及商業互有聯繫，人口和市場成長加強需求。",
+    "topic": "宋代商業與海外貿易",
+    "difficulty": "基礎",
+    "options": [
+      "江南稻作、絲織及城鎮商業互相促進",
+      "南方停止耕種轉為純游牧",
+      "所有製造業集中於北方",
+      "南渡後南方交通完全中斷"
+    ]
+  },
+  {
+    "id": "h-134",
+    "subject": "chinese-history",
+    "level": 11,
+    "type": "multiple-choice",
+    "question": "宋代市舶司主要負責甚麼？",
+    "answer": "管理海外貿易及船貨徵稅",
+    "explanation": "海港的市舶司處理商船及進出口事務，海外貿易也帶來財政收入。",
+    "topic": "宋代商業與海外貿易",
+    "difficulty": "基礎",
+    "options": [
+      "管理海外貿易及船貨徵稅",
+      "主持科舉",
+      "管理禁軍",
+      "發放青苗貸款"
+    ]
+  },
+  {
+    "id": "h-135",
+    "subject": "chinese-history",
+    "level": 11,
+    "type": "multiple-choice",
+    "question": "哪項是宋代從海外輸入商品的合適例子？",
+    "answer": "香料",
+    "explanation": "香料等商品可由海外輸入；宋代亦把瓷器等商品輸往海外。",
+    "topic": "宋代商業與海外貿易",
+    "difficulty": "基礎",
+    "options": [
+      "香料",
+      "交子",
+      "宋版印刷書籍",
+      "科舉試卷"
+    ]
+  },
+  {
+    "id": "h-136",
+    "subject": "chinese-history",
+    "level": 12,
+    "type": "multiple-choice",
+    "question": "北宋與遼訂立澶淵之盟後，哪項結果最恰當？",
+    "answer": "維持較長期和平，宋每年向遼給付財物",
+    "explanation": "盟約以給付歲幣及確認雙方關係等安排減少宋遼衝突；與靖康之變無關。",
+    "topic": "宋與遼夏金及蒙古",
+    "difficulty": "基礎",
+    "options": [
+      "維持較長期和平，宋每年向遼給付財物",
+      "遼國立即亡國",
+      "宋室即時南渡",
+      "宋取得整個燕雲十六州"
+    ]
+  },
+  {
+    "id": "h-137",
+    "subject": "chinese-history",
+    "level": 12,
+    "type": "multiple-choice",
+    "question": "慶曆和議的主要雙方是誰？",
+    "answer": "北宋與西夏",
+    "explanation": "慶曆和議結束北宋與西夏一段戰事；澶淵之盟則是宋遼之間。",
+    "topic": "宋與遼夏金及蒙古",
+    "difficulty": "基礎",
+    "options": [
+      "北宋與西夏",
+      "北宋與金",
+      "南宋與蒙古",
+      "唐與遼"
+    ]
+  },
+  {
+    "id": "h-138",
+    "subject": "chinese-history",
+    "level": 12,
+    "type": "multiple-choice",
+    "question": "靖康之變最直接導致甚麼？",
+    "answer": "金軍俘擄徽、欽二帝，北宋滅亡",
+    "explanation": "1127年金軍攻陷開封並俘二帝；趙構後來建立南宋政權。",
+    "topic": "宋與遼夏金及蒙古",
+    "difficulty": "基礎",
+    "options": [
+      "金軍俘擄徽、欽二帝，北宋滅亡",
+      "契丹建立遼朝",
+      "北宋攻滅北漢",
+      "王安石開始變法"
+    ]
+  },
+  {
+    "id": "h-139",
+    "subject": "chinese-history",
+    "level": 12,
+    "type": "multiple-choice",
+    "question": "趙構延續宋室並建立南宋，後以何處為都城？",
+    "answer": "臨安",
+    "explanation": "臨安即今杭州，是南宋後來長期的政治中心。",
+    "topic": "宋與遼夏金及蒙古",
+    "difficulty": "基礎",
+    "options": [
+      "臨安",
+      "汴京",
+      "范陽",
+      "大都"
+    ]
+  },
+  {
+    "id": "h-140",
+    "subject": "chinese-history",
+    "level": 12,
+    "type": "multiple-choice",
+    "question": "紹興和議是南宋與哪個政權所訂？",
+    "answer": "金",
+    "explanation": "南宋與金於1141年達成和議，安排疆界、給付及雙方關係。",
+    "topic": "宋與遼夏金及蒙古",
+    "difficulty": "基礎",
+    "options": [
+      "金",
+      "遼",
+      "西夏",
+      "蒙古"
+    ]
+  },
+  {
+    "id": "h-141",
+    "subject": "chinese-history",
+    "level": 12,
+    "type": "multiple-choice",
+    "question": "哪場戰事通常視為南宋覆亡的標誌？",
+    "answer": "崖山之戰",
+    "explanation": "1279年崖山之戰結束南宋最後的抵抗；元朝國號則已於1271年確立。",
+    "topic": "宋與遼夏金及蒙古",
+    "difficulty": "基礎",
+    "options": [
+      "崖山之戰",
+      "淝水之戰",
+      "官渡之戰",
+      "澶州之戰"
+    ]
+  },
+  {
+    "id": "h-142",
+    "subject": "chinese-history",
+    "level": 13,
+    "type": "multiple-choice",
+    "question": "宋代中原人士南下，對新界地方社會有何影響？",
+    "answer": "部分家族在新界定居，形成或發展宗族聚落",
+    "explanation": "南遷、定居及日後繁衍對地方宗族發展有影響，各族遷入時期並不完全相同。",
+    "topic": "宋代香港",
+    "difficulty": "基礎",
+    "options": [
+      "部分家族在新界定居，形成或發展宗族聚落",
+      "所有村落當時立即改為軍營",
+      "新界不再有人務農",
+      "當時已設現代區議會"
+    ]
+  },
+  {
+    "id": "h-143",
+    "subject": "chinese-history",
+    "level": 13,
+    "type": "multiple-choice",
+    "question": "通常所稱新界五大族包括哪些姓氏？",
+    "answer": "鄧、侯、彭、廖、文",
+    "explanation": "新界五大族通常指鄧、侯、彭、廖、文；並非指全港五個最大人口姓氏。",
+    "topic": "宋代香港",
+    "difficulty": "基礎",
+    "options": [
+      "鄧、侯、彭、廖、文",
+      "陳、林、李、張、何",
+      "趙、錢、孫、李、周",
+      "唐、宋、元、明、清"
+    ]
+  },
+  {
+    "id": "h-144",
+    "subject": "chinese-history",
+    "level": 13,
+    "type": "multiple-choice",
+    "question": "下列哪兩項與宋代香港沿海經濟較相關？",
+    "answer": "製鹽、採珠",
+    "explanation": "鹽業和採珠利用沿海資源，是認識宋代香港經濟活動的例子。",
+    "topic": "宋代香港",
+    "difficulty": "基礎",
+    "options": [
+      "製鹽、採珠",
+      "印製交子、科舉",
+      "牧馬、製茶",
+      "開採煤炭、造汽車"
+    ]
+  },
+  {
+    "id": "h-145",
+    "subject": "chinese-history",
+    "level": 13,
+    "type": "multiple-choice",
+    "question": "宋皇臺主要紀念哪一段歷史記憶？",
+    "answer": "南宋末宋室南下經香港一帶",
+    "explanation": "宋皇臺與南宋末幼帝南下的地方歷史記憶相連，可作為歷史遺跡和紀念的例子。",
+    "topic": "宋代香港",
+    "difficulty": "基礎",
+    "options": [
+      "南宋末宋室南下經香港一帶",
+      "北宋建立",
+      "唐玄宗即位",
+      "蒙古人在北方建國"
+    ]
+  },
+  {
+    "id": "c-100",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "哪一組最能概括全人健康的四個相互關聯範疇？",
+    "answer": "身體、心理、社交、靈性",
+    "explanation": "全人健康兼顧身體、心理、社交及靈性；靈性可包括意義、價值及生命方向。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "基礎",
+    "options": [
+      "身體、心理、社交、靈性",
+      "飲食、功課、金錢、比賽",
+      "視力、聽力、體重、身高",
+      "家庭、學校、交通、商店"
+    ]
+  },
+  {
+    "id": "c-101",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "小明考試前連續熬夜、跳過早餐，哪種調整較健康？",
+    "answer": "定下規律作息，均衡飲食並安排運動",
+    "explanation": "穩定睡眠、均衡飲食、運動及衛生習慣能互相配合，不能只依靠提神。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "基礎",
+    "options": [
+      "定下規律作息，均衡飲食並安排運動",
+      "只靠提神飲料",
+      "週末才補水",
+      "只讀書、不作休息"
+    ]
+  },
+  {
+    "id": "c-102",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "運動後應如何兼顧補水與個人衛生？",
+    "answer": "按需要飲水，清潔身體並換走汗濕衣物",
+    "explanation": "補水和清潔是不同但同樣重要的日常習慣；共用水樽可能傳播病菌。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "基礎",
+    "options": [
+      "按需要飲水，清潔身體並換走汗濕衣物",
+      "共用同學的水樽",
+      "用香水代替清潔",
+      "不飲水直到翌日"
+    ]
+  },
+  {
+    "id": "c-103",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "甚麼反應較能反映正向思想？",
+    "answer": "承認失望，檢視原因並訂下可做到的下一步",
+    "explanation": "正向思想接納情緒和現況，再評估可行對策；並非強迫自己永遠開心。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "基礎",
+    "options": [
+      "承認失望，檢視原因並訂下可做到的下一步",
+      "否認所有困難",
+      "把責任全推給自己",
+      "從此不再試"
+    ]
+  },
+  {
+    "id": "c-104",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "同學持續情緒低落並難以入睡，較合適的做法是甚麼？",
+    "answer": "關心及聆聽，鼓勵向可信任成人或專業人士求助",
+    "explanation": "關心和求助可以及早獲得支持；同學不應自行診斷或公開私事。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "基礎",
+    "options": [
+      "關心及聆聽，鼓勵向可信任成人或專業人士求助",
+      "公開他的私事",
+      "責怪他想太多",
+      "替他自行診斷"
+    ]
+  },
+  {
+    "id": "c-105",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "哪個行動有助建立有意義的生活？",
+    "answer": "按個人價值訂立可行目標並定期反思",
+    "explanation": "目標與價值一致，有助建立方向及意義；外界認同不是唯一依據。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "基礎",
+    "options": [
+      "按個人價值訂立可行目標並定期反思",
+      "只追求網上讚好數",
+      "完全照搬別人的志願",
+      "把所有興趣放棄"
+    ]
+  },
+  {
+    "id": "c-106",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "同學反覆把某人排除出群組，還號召其他人不與其交往。較貼切的分類是？",
+    "answer": "關係欺凌",
+    "explanation": "蓄意反覆排擠屬關係欺凌，可令受害者孤立；欺凌也可包括肢體、言語和網絡形式。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "基礎",
+    "options": [
+      "關係欺凌",
+      "合理分組",
+      "單純體育競賽",
+      "只屬身體欺凌"
+    ]
+  },
+  {
+    "id": "c-107",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "旁觀者見到同學被反覆在網上嘲笑，較適當的做法是甚麼？",
+    "answer": "不轉發，在安全情況下保存證據並向可信任成人求助",
+    "explanation": "旁觀者起鬨可強化欺凌；安全舉報與支持受害者有助停止傷害。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "基礎",
+    "options": [
+      "不轉發，在安全情況下保存證據並向可信任成人求助",
+      "跟著轉發",
+      "公開報復者住址",
+      "只要求受害人忍耐"
+    ]
+  },
+  {
+    "id": "c-108",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "同學說「上次輸了，下次一定贏回來」，這種賭博想法有甚麼問題？",
+    "answer": "之前的輸贏不能保證下一次結果",
+    "explanation": "把過去結果誤當未來保證會促使追損，增加金錢、人際及情緒風險。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "基礎",
+    "options": [
+      "之前的輸贏不能保證下一次結果",
+      "輸得越多下一次必勝",
+      "只要朋友支持便可消除損失",
+      "賭博沒有時間或金錢代價"
+    ]
+  },
+  {
+    "id": "c-109",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "哪項是可能出現網絡成癮問題的訊號？",
+    "answer": "明知影響睡眠和生活，仍反覆無法控制使用",
+    "explanation": "關鍵是失去控制及對生活持續造成損害，而非單憑一次上網時間判斷。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "基礎",
+    "options": [
+      "明知影響睡眠和生活，仍反覆無法控制使用",
+      "偶爾用網絡查生字",
+      "按時完成網上作業",
+      "按計劃下線休息"
+    ]
+  },
+  {
+    "id": "c-110",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "收到令人不適的成人內容連結，同學催促你轉發。較安全的選擇是？",
+    "answer": "拒絕轉發，封鎖或舉報，向可信任成人求助",
+    "explanation": "拒絕散播、終止接觸及求助可減低風險，也尊重他人界線。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "基礎",
+    "options": [
+      "拒絕轉發，封鎖或舉報，向可信任成人求助",
+      "轉發給更多同學",
+      "以追看內容證明勇敢",
+      "在群組公開個人資料"
+    ]
+  },
+  {
+    "id": "c-111",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "陌生人以金錢或禮物要求你私下見面並保密，應如何處理？",
+    "answer": "拒絕赴約、不交出資料，向可信任成人求助",
+    "explanation": "以報酬換取親密接觸可能涉及剝削、勒索及人身風險；優先保障安全與求助。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "基礎",
+    "options": [
+      "拒絕赴約、不交出資料，向可信任成人求助",
+      "獨自赴約看看",
+      "答應保密並交出住址",
+      "轉發自己的私人照片"
+    ]
+  },
+  {
+    "id": "c-112",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "哪項做法最能兼顧拒絕誘惑及維持健康社交？",
+    "answer": "清楚說不，提出安全的替代活動，必要時離開",
+    "explanation": "堅定拒絕與尊重他人可以並存，必要時離開及求助也是有效策略。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "基礎",
+    "options": [
+      "清楚說不，提出安全的替代活動，必要時離開",
+      "為合群先答應再算",
+      "以侮辱回應所有提議",
+      "停止與任何人交往"
+    ]
+  },
+  {
+    "id": "c-113",
+    "subject": "ces",
+    "level": 1,
+    "type": "short-answer",
+    "question": "朋友近來打機至深夜又不想返學。提出兩個可行支援方法。",
+    "answer": "先私下聽他分享、一起訂出作息或上網界線；若情況持續，鼓勵他找家長、老師或輔導人員。",
+    "explanation": "把關心、建立習慣與求助配合，避免羞辱或自行診斷。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "應用",
+    "rubric": [
+      "一項具體生活調整或陪伴行動",
+      "一個適切的求助途徑，或解釋何時需要求助"
+    ]
+  },
+  {
+    "id": "c-114",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "香港特區實行的制度由哪一憲制安排提供依據？",
+    "answer": "《憲法》第31條容許設立特別行政區，《基本法》規定香港實行的制度",
+    "explanation": "《憲法》第31條確立特別行政區制度的依據；全國人大制定《基本法》規定香港特區制度。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "基礎",
+    "options": [
+      "《憲法》第31條容許設立特別行政區，《基本法》規定香港實行的制度",
+      "兩部法律彼此無關",
+      "《基本法》由區議會制定",
+      "《憲法》由特區政府制定"
+    ]
+  },
+  {
+    "id": "c-115",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "「一國兩制」中的高度自治如何取得？",
+    "answer": "全國人大透過《基本法》授權香港特區行使",
+    "explanation": "《基本法》第2條授權特區行使高度自治，並享有行政管理權、立法權、獨立司法權及終審權。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "基礎",
+    "options": [
+      "全國人大透過《基本法》授權香港特區行使",
+      "由香港自行取得完全主權",
+      "由區議會授權中央",
+      "由外國政府授權"
+    ]
+  },
+  {
+    "id": "c-116",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "下列哪一項屬中央人民政府負責而非特區自行管理？",
+    "answer": "與香港特區有關的外交事務",
+    "explanation": "《基本法》第13及14條分別規定中央負責有關外交和防務，特區政府負責維持社會治安。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "基礎",
+    "options": [
+      "與香港特區有關的外交事務",
+      "執行香港日常公共服務",
+      "香港法院審理普通案件",
+      "立法會審議政府法案"
+    ]
+  },
+  {
+    "id": "c-117",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "哪項安排可反映行政主導及行政立法分工？",
+    "answer": "政府擬定政策和預算，立法會審議法案和預算",
+    "explanation": "政府擬定政策和預算；立法會依法立法、審議和通過財政預算等，角色不同。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "基礎",
+    "options": [
+      "政府擬定政策和預算，立法會審議法案和預算",
+      "法院負責擬定政府預算",
+      "區議會負責簽署全部法案",
+      "立法會日常指揮各政策局"
+    ]
+  },
+  {
+    "id": "c-118",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "法院行使的主要職能是甚麼？",
+    "answer": "依法律獨立審判案件",
+    "explanation": "司法機關負責審判；《基本法》第85條規定法院獨立進行審判，不受干涉。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "基礎",
+    "options": [
+      "依法律獨立審判案件",
+      "制定政府施政計劃",
+      "審批所有政府預算",
+      "代替立法會表決法案"
+    ]
+  },
+  {
+    "id": "c-119",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "一般政府法案經立法會通過後，成為法律並生效還涉及甚麼？",
+    "answer": "行政長官簽署和公布，按法例的生效安排實施",
+    "explanation": "立法會通過法案後須經行政長官簽署、公布；生效日期可按法例另有規定。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "基礎",
+    "options": [
+      "行政長官簽署和公布，按法例的生效安排實施",
+      "由法院重新投票",
+      "由區議會逐區批准",
+      "由公務員自行生效"
+    ]
+  },
+  {
+    "id": "c-120",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "根據《基本法》第45條，行政長官在香港產生後，由誰任命？",
+    "answer": "中央人民政府",
+    "explanation": "第45條區分本地選舉或協商產生與中央人民政府任命。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "基礎",
+    "options": [
+      "中央人民政府",
+      "立法會主席",
+      "終審法院首席法官",
+      "區議會"
+    ]
+  },
+  {
+    "id": "c-121",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按2021年修訂後《基本法》附件二，立法會議席由哪些界別產生？",
+    "answer": "選舉委員會界別、功能界別、地方選區",
+    "explanation": "修訂後附件二列明立法會90席由三個界別產生；此題以2021年修訂制度為準。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "基礎",
+    "options": [
+      "選舉委員會界別、功能界別、地方選區",
+      "只由區議會選出",
+      "只由地方選區產生",
+      "全部由法院委任"
+    ]
+  },
+  {
+    "id": "c-122",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "區議會與立法會有甚麼分別？",
+    "answer": "區議會屬非政權性區域組織，立法會是特區立法機關",
+    "explanation": "《基本法》第97條規定可設非政權性區域組織；立法會依第66條為特區立法機關。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "基礎",
+    "options": [
+      "區議會屬非政權性區域組織，立法會是特區立法機關",
+      "區議會可制定全港法例",
+      "立法會只處理地區清潔",
+      "兩者同為法院"
+    ]
+  },
+  {
+    "id": "c-123",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "哪個例子顯示國家安全可涉及多個範疇？",
+    "answer": "同時關注糧食供應、關鍵設施及數據安全",
+    "explanation": "國家安全涵蓋多個領域，與維持國家重要利益及抵禦內外威脅相關，並非只關軍事。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "基礎",
+    "options": [
+      "同時關注糧食供應、關鍵設施及數據安全",
+      "只關注學校排名",
+      "只關注體育成績",
+      "只關注個人消費選擇"
+    ]
+  },
+  {
+    "id": "c-124",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "哪個陳述符合《香港國安法》第6條有關維護責任的規定？",
+    "answer": "維護國家主權、統一和領土完整是包括香港同胞在內的全中國人民的共同義務",
+    "explanation": "第6條說明共同義務，並規定在香港的任何機構、組織和個人應遵守該法及其他有關法律。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "基礎",
+    "options": [
+      "維護國家主權、統一和領土完整是包括香港同胞在內的全中國人民的共同義務",
+      "只有區議員才有維護責任",
+      "只有政府以外人士才有義務",
+      "地方學校自行更改法例才產生義務"
+    ]
+  },
+  {
+    "id": "c-125",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "《香港國安法》於2020年經甚麼途徑在香港實施？",
+    "answer": "全國人大常委會制定，列入《基本法》附件三後在香港公布實施",
+    "explanation": "2020年全國人大作出有關決定後，全國人大常委會制定《香港國安法》並列入附件三。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "基礎",
+    "options": [
+      "全國人大常委會制定，列入《基本法》附件三後在香港公布實施",
+      "由區議會投票制定",
+      "由香港法院制定",
+      "經香港特區2024年本地條例首次實施"
+    ]
+  },
+  {
+    "id": "c-126",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "哪一組是《香港國安法》規定的四類罪行？",
+    "answer": "分裂國家、顛覆國家政權、恐怖活動、勾結外國或者境外勢力危害國家安全",
+    "explanation": "這四項是2020年《香港國安法》第三章的四類罪行，與2024年本地條例的分類有別。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "基礎",
+    "options": [
+      "分裂國家、顛覆國家政權、恐怖活動、勾結外國或者境外勢力危害國家安全",
+      "盜竊、失實陳述、交通違例、欠交稅",
+      "洗黑錢、賭博、超速、非法泊車",
+      "四類都屬普通合約糾紛"
+    ]
+  },
+  {
+    "id": "c-127",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "《香港國安法》下，香港特區維護國家安全委員會由誰擔任主席？",
+    "answer": "行政長官",
+    "explanation": "第13條規定由行政長官擔任主席；國安委、警務處國安部門及中央駐港國安公署各有不同職能。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "基礎",
+    "options": [
+      "行政長官",
+      "立法會主席",
+      "終審法院首席法官",
+      "區議會主席"
+    ]
+  },
+  {
+    "id": "c-128",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "2024年《維護國家安全條例》與《基本法》第23條的關係是甚麼？",
+    "answer": "香港特區本地立法，以履行第23條規定的立法責任",
+    "explanation": "第23條規定特區自行立法禁止指定危害國家安全行為；本地條例於2024年3月23日生效。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "基礎",
+    "options": [
+      "香港特區本地立法，以履行第23條規定的立法責任",
+      "該條例取消第23條",
+      "該條例在2020年由全國人大常委會制定",
+      "第23條只規定設立區議會"
+    ]
+  },
+  {
+    "id": "c-129",
+    "subject": "ces",
+    "level": 2,
+    "type": "short-answer",
+    "question": "簡述中央全面管治權與香港高度自治的關係，並舉一個職能例子。",
+    "answer": "香港是中國的特別行政區。中央行使全面管治權，全國人大依《基本法》授權特區實行高度自治，例如特區法院獨立審判；外交和防務則由中央負責。",
+    "explanation": "說明管治權、授權來源和分工才完整，答案按法律內容評核。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "應用",
+    "rubric": [
+      "寫明授權依據是《基本法》",
+      "舉出一個中央或特區的正確職能例子"
+    ]
+  },
+  {
+    "id": "e-100",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "At 7 p.m. yesterday, we ___ for the bus when it began to rain.",
+    "answer": "were waiting",
+    "explanation": "Past continuous gives the action already in progress when a shorter past event happened.",
+    "topic": "Tenses",
+    "difficulty": "基礎",
+    "options": [
+      "were waiting",
+      "are waiting",
+      "have waited",
+      "wait tomorrow"
+    ]
+  },
+  {
+    "id": "e-101",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "The road is wet and the temperature is falling. It ___ freeze soon.",
+    "answer": "is going to",
+    "explanation": "Use be going to for a prediction based on present evidence. The weather is changing now.",
+    "topic": "Tenses",
+    "difficulty": "基礎",
+    "options": [
+      "is going to",
+      "has",
+      "did",
+      "was"
+    ]
+  },
+  {
+    "id": "e-102",
+    "subject": "english",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "Our flight ___ at six tomorrow, according to the timetable.",
+    "answer": "leaves",
+    "explanation": "Use present simple for a scheduled departure, even with a future time phrase.",
+    "topic": "Tenses",
+    "difficulty": "基礎",
+    "options": [
+      "leaves",
+      "left",
+      "has left",
+      "was leaving"
+    ],
+    "variant": "timetable"
+  },
+  {
+    "id": "e-103",
+    "subject": "english",
+    "level": 1,
+    "type": "short-answer",
+    "question": "Correct the tense error: “Listen! The neighbours sing right now.”",
+    "answer": "Listen! The neighbours are singing right now.",
+    "explanation": "The action is happening now, so use are + singing with the plural subject.",
+    "topic": "Tenses",
+    "difficulty": "應用",
+    "rubric": [
+      "Uses are singing",
+      "Preserves the meaning and plural subject"
+    ]
+  },
+  {
+    "id": "e-104",
+    "subject": "english",
+    "level": 1,
+    "type": "short-answer",
+    "question": "Rewrite as a promise using “will”: I promise to return your book tomorrow.",
+    "answer": "I promise I will return your book tomorrow.",
+    "explanation": "Will can express a promise. Use the base form return after will.",
+    "topic": "Tenses",
+    "difficulty": "應用",
+    "rubric": [
+      "Uses will return",
+      "Keeps tomorrow and the meaning of the promise"
+    ]
+  },
+  {
+    "id": "e-105",
+    "subject": "english",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "I can lend you this novel now. I ___ it already.",
+    "answer": "have finished",
+    "explanation": "The result matters now: the speaker can lend the novel. Use present perfect here.",
+    "topic": "Perfect tenses",
+    "difficulty": "基礎",
+    "options": [
+      "have finished",
+      "will finish",
+      "finish",
+      "had finish"
+    ]
+  },
+  {
+    "id": "e-106",
+    "subject": "english",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "When I opened the fridge, I discovered that my brother ___ all the milk.",
+    "answer": "had drunk",
+    "explanation": "The drinking happened before the discovery, another past event. Use had + past participle.",
+    "topic": "Perfect tenses",
+    "difficulty": "基礎",
+    "options": [
+      "had drunk",
+      "drinks",
+      "will drink",
+      "has drinking"
+    ]
+  },
+  {
+    "id": "e-107",
+    "subject": "english",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "The club has met here ___ September.",
+    "answer": "since",
+    "explanation": "September is the starting point. For is used with a duration such as three months.",
+    "topic": "Perfect tenses",
+    "difficulty": "基礎",
+    "options": [
+      "since",
+      "for",
+      "yet",
+      "already"
+    ],
+    "variant": "since"
+  },
+  {
+    "id": "e-108",
+    "subject": "english",
+    "level": 2,
+    "type": "short-answer",
+    "question": "Correct the error: “I have seen Alex at the library yesterday.”",
+    "answer": "I saw Alex at the library yesterday.",
+    "explanation": "Yesterday is a finished past time, so use the past simple saw.",
+    "topic": "Perfect tenses",
+    "difficulty": "應用",
+    "rubric": [
+      "Uses saw, without have",
+      "Keeps yesterday and the meaning"
+    ]
+  },
+  {
+    "id": "e-109",
+    "subject": "english",
+    "level": 2,
+    "type": "short-answer",
+    "question": "Combine using past perfect: First the shop closed. Later we arrived. Begin “By the time”.",
+    "answer": "By the time we arrived, the shop had closed.",
+    "explanation": "The shop closed earlier, so put had closed in the earlier action and arrived in the later one.",
+    "topic": "Perfect tenses",
+    "difficulty": "應用",
+    "rubric": [
+      "Uses had closed for the earlier action",
+      "Uses arrived for the later action"
+    ]
+  },
+  {
+    "id": "e-110",
+    "subject": "english",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "If water reaches 100°C at standard pressure, it ___.",
+    "answer": "boils",
+    "explanation": "Type 0 explains a general fact using the present simple in both clauses.",
+    "topic": "Conditionals",
+    "difficulty": "基礎",
+    "options": [
+      "boils",
+      "would boil",
+      "had boiled",
+      "would have boiled"
+    ],
+    "variant": "zero-conditional"
+  },
+  {
+    "id": "e-111",
+    "subject": "english",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "If you send the form by Friday, we ___ your application next week.",
+    "answer": "will review",
+    "explanation": "Type 1 describes a real future possibility: present simple after if, with will in the result.",
+    "topic": "Conditionals",
+    "difficulty": "基礎",
+    "options": [
+      "will review",
+      "had reviewed",
+      "would have reviewed",
+      "reviewed yesterday"
+    ]
+  },
+  {
+    "id": "e-112",
+    "subject": "english",
+    "level": 3,
+    "type": "multiple-choice",
+    "question": "If I lived nearer school, I ___ there instead of taking the bus.",
+    "answer": "would walk",
+    "explanation": "Type 2 describes an imaginary present situation: past simple after if, would + base verb in the result.",
+    "topic": "Conditionals",
+    "difficulty": "基礎",
+    "options": [
+      "would walk",
+      "will walk",
+      "had walked",
+      "walked yesterday"
+    ]
+  },
+  {
+    "id": "e-113",
+    "subject": "english",
+    "level": 3,
+    "type": "short-answer",
+    "question": "Correct Type 1: “If it will rain tomorrow, we will move the concert inside.”",
+    "answer": "If it rains tomorrow, we will move the concert inside.",
+    "explanation": "The if-clause uses the present simple rains. The result clause uses will move.",
+    "topic": "Conditionals",
+    "difficulty": "應用",
+    "rubric": [
+      "Uses rains in the if-clause",
+      "Keeps will move in the result clause"
+    ]
+  },
+  {
+    "id": "e-114",
+    "subject": "english",
+    "level": 3,
+    "type": "short-answer",
+    "question": "Rewrite as a Type 2 conditional. “I do not have a bike, so I cannot cycle to school.”",
+    "answer": "If I had a bike, I could cycle to school.",
+    "explanation": "For an imagined present situation use if + past simple. Could expresses the imagined ability.",
+    "topic": "Conditionals",
+    "difficulty": "應用",
+    "rubric": [
+      "Uses if I had a bike",
+      "Uses could or would be able to, preserving the meaning"
+    ]
+  },
+  {
+    "id": "e-115",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "Choose the connective that shows purpose: Maya lowered her voice ___ the baby could sleep.",
+    "answer": "so that",
+    "explanation": "So that introduces a clause explaining the speaker’s purpose. Although introduces contrast, while despite and because of are followed here by a noun phrase.",
+    "topic": "Connectives",
+    "difficulty": "基礎",
+    "options": [
+      "so that",
+      "although",
+      "despite",
+      "because of"
+    ],
+    "variant": "purpose"
+  },
+  {
+    "id": "e-116",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "It was ___ a noisy room that I could not hear the instructions.",
+    "answer": "such",
+    "explanation": "Use such + a + adjective + singular countable noun + that. So would go directly before the adjective.",
+    "topic": "Connectives",
+    "difficulty": "基礎",
+    "options": [
+      "such",
+      "so",
+      "so that",
+      "although"
+    ]
+  },
+  {
+    "id": "e-117",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "The steps were ___ slippery that the caretaker closed the entrance.",
+    "answer": "so",
+    "explanation": "Use so + adjective + that for a result. Such modifies a noun phrase.",
+    "topic": "Connectives",
+    "difficulty": "基礎",
+    "options": [
+      "so",
+      "such",
+      "so that",
+      "because of"
+    ]
+  },
+  {
+    "id": "e-118",
+    "subject": "english",
+    "level": 4,
+    "type": "short-answer",
+    "question": "Rewrite using “such … that”: The puzzle was so difficult that nobody finished it.",
+    "answer": "It was such a difficult puzzle that nobody finished it.",
+    "explanation": "Such introduces the noun phrase a difficult puzzle, and that introduces the result.",
+    "topic": "Connectives",
+    "difficulty": "應用",
+    "rubric": [
+      "Uses such a difficult puzzle",
+      "Keeps the result nobody finished it"
+    ]
+  },
+  {
+    "id": "e-119",
+    "subject": "english",
+    "level": 4,
+    "type": "short-answer",
+    "question": "Combine using “so that” to express purpose: I drew a map. My friend could find the venue.",
+    "answer": "I drew a map so that my friend could find the venue.",
+    "explanation": "So that + clause explains why the map was drawn. It introduces the intended purpose.",
+    "topic": "Connectives",
+    "difficulty": "應用",
+    "rubric": [
+      "Uses so that between the clauses",
+      "Preserves the purpose and past meaning"
+    ]
+  },
+  {
+    "id": "k-100",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "「선생님」是甚麼職業？",
+    "answer": "老師",
+    "explanation": "선생님 有收音 ㅁ，名詞後用 이에요。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "options": [
+      "老師",
+      "學生",
+      "醫生",
+      "公司職員"
+    ],
+    "korean": {
+      "transcript": "저는 선생님이에요.",
+      "translation": "我是老師。",
+      "vocabulary": [
+        "저：我",
+        "선생님：老師"
+      ],
+      "grammar": "선생님 有收音 ㅁ，名詞後用 이에요。"
+    }
+  },
+  {
+    "id": "k-101",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "「회사원」是甚麼職業？",
+    "answer": "公司職員",
+    "explanation": "회사원 有收音 ㄴ，用 이에요。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "options": [
+      "公司職員",
+      "醫生",
+      "老師",
+      "學生"
+    ],
+    "korean": {
+      "transcript": "저는 회사원이에요.",
+      "translation": "我是公司職員。",
+      "vocabulary": [
+        "회사：公司",
+        "회사원：公司職員"
+      ],
+      "grammar": "회사원 有收音 ㄴ，用 이에요。"
+    }
+  },
+  {
+    "id": "k-102",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "「일본」是哪個國家的名稱？",
+    "answer": "日本",
+    "explanation": "國家名稱加 사람 可表示該國的人。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "options": [
+      "日本",
+      "韓國",
+      "中國",
+      "美國"
+    ],
+    "korean": {
+      "transcript": "저는 일본 사람이에요.",
+      "translation": "我是日本人。",
+      "vocabulary": [
+        "일본：日本",
+        "사람：人"
+      ],
+      "grammar": "國家名稱加 사람 可表示該國的人。"
+    }
+  },
+  {
+    "id": "k-103",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "初次見面，哪一句最適合用來打招呼？",
+    "answer": "안녕하세요?",
+    "explanation": "안녕하세요 是日常有禮貌的招呼語；고맙습니다 則表示感謝。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "options": [
+      "안녕하세요?",
+      "고맙습니다.",
+      "없어요.",
+      "이거 주세요."
+    ],
+    "korean": {
+      "transcript": "안녕하세요? 만나서 반가워요.",
+      "translation": "你好！很高興認識你。",
+      "vocabulary": [
+        "안녕하세요：你好",
+        "만나서 반가워요：很高興見到你"
+      ],
+      "grammar": "안녕하세요 是日常有禮貌的招呼語；고맙습니다 則表示感謝。"
+    }
+  },
+  {
+    "id": "k-104",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "在「저 ___ 학생이에요」中，應選哪個主題助詞？",
+    "answer": "는",
+    "explanation": "저 沒有收音，用 는；有收音的名詞後用 은。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "options": [
+      "는",
+      "은",
+      "을",
+      "를"
+    ],
+    "korean": {
+      "transcript": "저는 학생이에요.",
+      "translation": "我是學生。",
+      "vocabulary": [
+        "저：我",
+        "학생：學生"
+      ],
+      "grammar": "저 沒有收音，用 는；有收音的名詞後用 은。"
+    },
+    "variant": "topic-particle"
+  },
+  {
+    "id": "k-105",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "在「이 사람 ___ 의사예요」中，應選哪個主題助詞？",
+    "answer": "은",
+    "explanation": "사람 有收音 ㅁ，用 은；沒有收音則用 는。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "options": [
+      "은",
+      "는",
+      "을",
+      "를"
+    ],
+    "korean": {
+      "transcript": "이 사람은 의사예요.",
+      "translation": "這個人是醫生。",
+      "vocabulary": [
+        "이 사람：這個人",
+        "의사：醫生"
+      ],
+      "grammar": "사람 有收音 ㅁ，用 은；沒有收音則用 는。"
+    },
+    "variant": "topic-particle"
+  },
+  {
+    "id": "k-106",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "選出「의사」之後適合的口語句尾。",
+    "answer": "예요",
+    "explanation": "의사 沒有收音，接 예요；有收音的 학생 則接 이에요。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "options": [
+      "예요",
+      "이에요",
+      "있어요",
+      "없어요"
+    ],
+    "korean": {
+      "transcript": "저는 의사예요.",
+      "translation": "我是醫生。",
+      "vocabulary": [
+        "의사：醫生",
+        "저는：至於我"
+      ],
+      "grammar": "의사 沒有收音，接 예요；有收音的 학생 則接 이에요。"
+    },
+    "variant": "copula"
+  },
+  {
+    "id": "k-107",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "選出「학생」之後適合的口語句尾。",
+    "answer": "이에요",
+    "explanation": "학생 有收音 ㅇ，接 이에요；沒有收音的 의사 接 예요。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "options": [
+      "이에요",
+      "예요",
+      "있어요",
+      "없어요"
+    ],
+    "korean": {
+      "transcript": "저는 학생이에요.",
+      "translation": "我是學生。",
+      "vocabulary": [
+        "학생：學生",
+        "저：我"
+      ],
+      "grammar": "학생 有收音 ㅇ，接 이에요；沒有收音的 의사 接 예요。"
+    },
+    "variant": "copula"
+  },
+  {
+    "id": "k-108",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "哪一句是正式問句「你是學生嗎？」？",
+    "answer": "학생입니까?",
+    "explanation": "입니다 是正式陳述，입니까 是名詞述語的正式疑問句尾。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "options": [
+      "학생입니까?",
+      "학생입니다.",
+      "학생이 아닙니다.",
+      "학생이 없어요."
+    ],
+    "korean": {
+      "transcript": "학생입니까?",
+      "translation": "你是學生嗎？",
+      "vocabulary": [
+        "학생：學生",
+        "입니까：是……嗎"
+      ],
+      "grammar": "입니다 是正式陳述，입니까 是名詞述語的正式疑問句尾。"
+    }
+  },
+  {
+    "id": "k-109",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "「不是醫生」的正式說法應填哪個助詞：의사 ___ 아닙니다？",
+    "answer": "가",
+    "explanation": "否定名詞用 이/가 아닙니다；의사 無收音用 가，有收音用 이。",
+    "topic": "自我介紹與身分",
+    "difficulty": "基礎",
+    "options": [
+      "가",
+      "이",
+      "을",
+      "를"
+    ],
+    "korean": {
+      "transcript": "저는 의사가 아닙니다.",
+      "translation": "我不是醫生。",
+      "vocabulary": [
+        "의사：醫生",
+        "아닙니다：不是"
+      ],
+      "grammar": "否定名詞用 이/가 아닙니다；의사 無收音用 가，有收音用 이。"
+    }
+  },
+  {
+    "id": "k-110",
+    "subject": "korean",
+    "level": 1,
+    "type": "listening",
+    "question": "聽自我介紹。說話者來自哪裏？",
+    "answer": "韓國",
+    "explanation": "한국 사람 表示韓國人；사람 有收音，後接 이에요。",
+    "topic": "自我介紹與身分",
+    "difficulty": "應用",
+    "options": [
+      "韓國",
+      "日本",
+      "中國",
+      "美國"
+    ],
+    "korean": {
+      "transcript": "안녕하세요? 저는 한국 사람이에요.",
+      "translation": "你好！我是韓國人。",
+      "vocabulary": [
+        "한국：韓國",
+        "사람：人"
+      ],
+      "grammar": "한국 사람 表示韓國人；사람 有收音，後接 이에요。"
+    }
+  },
+  {
+    "id": "k-111",
+    "subject": "korean",
+    "level": 1,
+    "type": "dictation",
+    "question": "聽錄音後，寫出自我介紹中的完整韓文句子。",
+    "answer": "저는 학생입니다.",
+    "explanation": "는 標示主題；名詞後的 입니다 表示正式的「是」。",
+    "topic": "自我介紹與身分",
+    "difficulty": "應用",
+    "korean": {
+      "transcript": "저는 학생입니다.",
+      "translation": "我是學生。",
+      "vocabulary": [
+        "저：我",
+        "학생：學生"
+      ],
+      "grammar": "는 標示主題；名詞後的 입니다 表示正式的「是」。"
+    }
+  },
+  {
+    "id": "k-112",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "「연필」是甚麼？",
+    "answer": "鉛筆",
+    "explanation": "연필 有收音 ㄹ，在 있어요 前用主格助詞 이。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "options": [
+      "鉛筆",
+      "椅子",
+      "袋",
+      "桌子"
+    ],
+    "korean": {
+      "transcript": "연필이 있어요.",
+      "translation": "有鉛筆。",
+      "vocabulary": [
+        "연필：鉛筆",
+        "있어요：有"
+      ],
+      "grammar": "연필 有收音 ㄹ，在 있어요 前用主格助詞 이。"
+    }
+  },
+  {
+    "id": "k-113",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "選出可以表達「沒有椅子」的詞。",
+    "answer": "없어요",
+    "explanation": "있어요 表示有或存在；없어요 表示沒有。의자 無收音，接 가。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "options": [
+      "없어요",
+      "있어요",
+      "주세요",
+      "예요"
+    ],
+    "korean": {
+      "transcript": "의자가 없어요.",
+      "translation": "沒有椅子。",
+      "vocabulary": [
+        "의자：椅子",
+        "없어요：沒有"
+      ],
+      "grammar": "있어요 表示有或存在；없어요 表示沒有。의자 無收音，接 가。"
+    }
+  },
+  {
+    "id": "k-114",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "物件靠近說話者時，「這個」用哪個詞？",
+    "answer": "이거",
+    "explanation": "이거 指近說話者的東西；그거 常指近聽者的物件，저거 指離雙方較遠的物件。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "options": [
+      "이거",
+      "그거",
+      "저거",
+      "어디"
+    ],
+    "korean": {
+      "transcript": "이거 주세요.",
+      "translation": "請給我這個。",
+      "vocabulary": [
+        "이거：這個",
+        "주세요：請給我"
+      ],
+      "grammar": "이거 指近說話者的東西；그거 常指近聽者的物件，저거 指離雙方較遠的物件。"
+    },
+    "variant": "demonstratives"
+  },
+  {
+    "id": "k-115",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "物件離說話者和聽者都較遠時，應用哪個詞？",
+    "answer": "저거",
+    "explanation": "저거 指遠離雙方的物件；이거 指近說話者的東西。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "options": [
+      "저거",
+      "이거",
+      "그거",
+      "뭐"
+    ],
+    "korean": {
+      "transcript": "저거 주세요.",
+      "translation": "請給我那個（遠處的）。",
+      "vocabulary": [
+        "저거：那個",
+        "주세요：請給我"
+      ],
+      "grammar": "저거 指遠離雙方的物件；이거 指近說話者的東西。"
+    },
+    "variant": "demonstratives"
+  },
+  {
+    "id": "k-116",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "要指聽者身邊的物件，選哪個詞最合適？",
+    "answer": "그거",
+    "explanation": "그거 可指靠近聽者或先前提到的事物。뭐예요 是「是甚麼」。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "options": [
+      "그거",
+      "저거",
+      "이거",
+      "누구"
+    ],
+    "korean": {
+      "transcript": "그거 뭐예요?",
+      "translation": "你旁邊那個是甚麼？",
+      "vocabulary": [
+        "그거：那個",
+        "뭐：甚麼"
+      ],
+      "grammar": "그거 可指靠近聽者或先前提到的事物。뭐예요 是「是甚麼」。"
+    },
+    "variant": "demonstratives"
+  },
+  {
+    "id": "k-117",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "「공책하고 연필」是甚麼意思？",
+    "answer": "筆記簿和鉛筆",
+    "explanation": "하고 可以連接兩個名詞，不需要按收音改變。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "options": [
+      "筆記簿和鉛筆",
+      "鉛筆或筆記簿",
+      "沒有筆記簿",
+      "請給我書"
+    ],
+    "korean": {
+      "transcript": "공책하고 연필이 있어요.",
+      "translation": "有筆記簿和鉛筆。",
+      "vocabulary": [
+        "공책：筆記簿",
+        "연필：鉛筆",
+        "하고：和"
+      ],
+      "grammar": "하고 可以連接兩個名詞，不需要按收音改變。"
+    }
+  },
+  {
+    "id": "k-118",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "若用 과/와 連接名詞，「책 ___ 공책」應填甚麼？",
+    "answer": "과",
+    "explanation": "책 有收音 ㄱ，用 과；沒有收音的名詞用 와。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "options": [
+      "과",
+      "와",
+      "는",
+      "를"
+    ],
+    "korean": {
+      "transcript": "책과 공책이 있어요.",
+      "translation": "有書和筆記簿。",
+      "vocabulary": [
+        "책：書",
+        "공책：筆記簿"
+      ],
+      "grammar": "책 有收音 ㄱ，用 과；沒有收音的名詞用 와。"
+    },
+    "variant": "and"
+  },
+  {
+    "id": "k-119",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "若用 과/와 連接名詞，「의자 ___ 책상」應填甚麼？",
+    "answer": "와",
+    "explanation": "의자 沒有收音，用 와；有收音的名詞用 과。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "options": [
+      "와",
+      "과",
+      "는",
+      "를"
+    ],
+    "korean": {
+      "transcript": "의자와 책상이 있어요.",
+      "translation": "有椅子和桌子。",
+      "vocabulary": [
+        "의자：椅子",
+        "책상：桌子"
+      ],
+      "grammar": "의자 沒有收音，用 와；有收音的名詞用 과。"
+    },
+    "variant": "and"
+  },
+  {
+    "id": "k-120",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "店員說「공책은 없어요. 연필은 있어요.」店裏有甚麼？",
+    "answer": "鉛筆",
+    "explanation": "있어요 和 없어요 分別表示有和沒有；은 在這裏亦有對比作用。",
+    "topic": "物件、位置與購物",
+    "difficulty": "基礎",
+    "options": [
+      "鉛筆",
+      "筆記簿",
+      "兩樣都有",
+      "兩樣都沒有"
+    ],
+    "korean": {
+      "transcript": "공책은 없어요. 연필은 있어요.",
+      "translation": "沒有筆記簿。有鉛筆。",
+      "vocabulary": [
+        "공책：筆記簿",
+        "연필：鉛筆",
+        "없어요：沒有"
+      ],
+      "grammar": "있어요 和 없어요 分別表示有和沒有；은 在這裏亦有對比作用。"
+    }
+  },
+  {
+    "id": "k-121",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聽店內對話。顧客最後請店員給甚麼？",
+    "answer": "鉛筆",
+    "explanation": "第一句問有沒有筆記簿；最後的 연필 주세요 才是顧客的請求。",
+    "topic": "物件、位置與購物",
+    "difficulty": "應用",
+    "options": [
+      "鉛筆",
+      "筆記簿",
+      "桌子",
+      "書"
+    ],
+    "korean": {
+      "transcript": "공책 있어요? 아니요, 공책은 없어요. 연필은 있어요. 그럼 연필 주세요.",
+      "translation": "有筆記簿嗎？不，沒有筆記簿。有鉛筆。那請給我鉛筆。",
+      "vocabulary": [
+        "공책：筆記簿",
+        "연필：鉛筆",
+        "그럼：那麼",
+        "주세요：請給我"
+      ],
+      "grammar": "第一句問有沒有筆記簿；最後的 연필 주세요 才是顧客的請求。"
+    }
+  },
+  {
+    "id": "k-122",
+    "subject": "korean",
+    "level": 2,
+    "type": "listening",
+    "question": "聽對話。顧客要哪兩樣物件？",
+    "answer": "橡皮擦和筆記簿",
+    "explanation": "하고 把兩件物品連接起來，주세요 表示禮貌的請求。",
+    "topic": "物件、位置與購物",
+    "difficulty": "應用",
+    "options": [
+      "橡皮擦和筆記簿",
+      "鉛筆和書",
+      "橡皮擦和桌子",
+      "椅子和筆記簿"
+    ],
+    "korean": {
+      "transcript": "뭐 드릴까요? 지우개하고 공책 주세요.",
+      "translation": "想要甚麼？請給我橡皮擦和筆記簿。",
+      "vocabulary": [
+        "지우개：橡皮擦",
+        "공책：筆記簿",
+        "드릴까요：要給您……嗎"
+      ],
+      "grammar": "하고 把兩件物品連接起來，주세요 表示禮貌的請求。"
+    }
+  },
+  {
+    "id": "k-123",
+    "subject": "korean",
+    "level": 2,
+    "type": "dictation",
+    "question": "聽錄音後，寫出顧客提出請求的完整韓文句子。",
+    "answer": "이거 주세요.",
+    "explanation": "이거 指近說話者的物件；名詞或指示代詞加 주세요 是禮貌的請求。",
+    "topic": "物件、位置與購物",
+    "difficulty": "應用",
+    "korean": {
+      "transcript": "이거 주세요.",
+      "translation": "請給我這個。",
+      "vocabulary": [
+        "이거：這個",
+        "주세요：請給我"
+      ],
+      "grammar": "이거 指近說話者的物件；名詞或指示代詞加 주세요 是禮貌的請求。"
+    }
+  },
+  {
+    "id": "k-124",
+    "subject": "korean",
+    "level": 2,
+    "type": "short-answer",
+    "question": "你想禮貌地向店員索取鉛筆。用韓文寫一句。",
+    "answer": "연필 주세요.",
+    "explanation": "把想要的物件放在 주세요 前。연필을 주세요 也成立。",
+    "topic": "物件、位置與購物",
+    "difficulty": "應用",
+    "korean": {
+      "transcript": "연필 주세요.",
+      "translation": "請給我鉛筆。",
+      "vocabulary": [
+        "연필：鉛筆",
+        "주세요：請給我"
+      ],
+      "grammar": "把想要的物件放在 주세요 前。연필을 주세요 也成立。"
+    },
+    "rubric": [
+      "寫出 연필",
+      "用 주세요 組成請求"
+    ]
+  },
+  {
+    "id": "k-125",
+    "subject": "korean",
+    "level": 1,
+    "type": "short-answer",
+    "question": "用正式語體寫出「我不是學生」一句。",
+    "answer": "저는 학생이 아닙니다.",
+    "explanation": "학생 有收音，否定句用 학생이 아닙니다。",
+    "topic": "自我介紹與身分",
+    "difficulty": "應用",
+    "korean": {
+      "transcript": "저는 학생이 아닙니다.",
+      "translation": "我不是學生。",
+      "vocabulary": [
+        "학생：學生",
+        "아닙니다：不是"
+      ],
+      "grammar": "학생 有收音，否定句用 학생이 아닙니다。"
+    },
+    "rubric": [
+      "用 학생이",
+      "句末用 아닙니다"
+    ]
+  },
+  {
+    "id": "c-130",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按2021年修訂後《基本法》附件一，行政長官由哪個機構選出？",
+    "options": [
+      "選舉委員會",
+      "區議會",
+      "終審法院",
+      "立法會"
+    ],
+    "answer": "選舉委員會",
+    "explanation": "附件一規定由具廣泛代表性的選舉委員會選出，再由中央人民政府任命。選出和任命是兩個步驟。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "應用"
+  },
+  {
+    "id": "c-131",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "同學因朋輩起鬨而一再取笑另一人。哪個做法最能體現同理心和勇氣？",
+    "options": [
+      "停止起鬨，關心對方並適時向可信任成人反映",
+      "為合群繼續取笑",
+      "只在其他群組轉述",
+      "要求受害者自行面對"
+    ],
+    "answer": "停止起鬨，關心對方並適時向可信任成人反映",
+    "explanation": "朋輩壓力可能助長欺凌。同理心有助理解傷害，堅定而安全的行動有助打破沉默。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "應用"
+  },
+  {
+    "id": "h-146",
+    "subject": "chinese-history",
+    "level": 7,
+    "type": "multiple-choice",
+    "question": "唐太宗平定東突厥後，在北方設置都督府等機構，反映甚麼？",
+    "options": [
+      "唐朝的軍事勝利促使中央調整邊疆治理",
+      "唐朝完全取消邊防",
+      "唐朝改以交子控制北方市場",
+      "唐朝因此放棄與北方各族交往"
+    ],
+    "answer": "唐朝的軍事勝利促使中央調整邊疆治理",
+    "explanation": "唐朝在邊疆運用都督府等不同形式的治理安排；軍事影響擴大並不代表各地實行同一制度。",
+    "topic": "唐朝建國與盛世",
+    "difficulty": "應用"
+  },
+  {
+    "id": "h-147",
+    "subject": "chinese-history",
+    "level": 11,
+    "type": "multiple-choice",
+    "question": "如果要找南宋海上貿易的史料，哪類材料最直接？",
+    "options": [
+      "港口商船貨物及市舶稅收紀錄",
+      "宋太祖收兵權逸事",
+      "安祿山的軍隊名冊",
+      "科舉經義考題"
+    ],
+    "answer": "港口商船貨物及市舶稅收紀錄",
+    "explanation": "船貨與稅收記錄直接反映港口及海上貿易活動，其他材料不能直接提供這類證據。",
+    "topic": "宋代商業與海外貿易",
+    "difficulty": "應用"
+  },
+  {
+    "id": "e-120",
+    "subject": "english",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "The library opened at nine. By ten, the first visitors ___ already ___.",
+    "options": [
+      "had / left",
+      "have / left",
+      "are / leaving",
+      "will / leave"
+    ],
+    "answer": "had / left",
+    "explanation": "By ten sets a past reference point. Had left shows the departure was complete by then.",
+    "topic": "Perfect tenses",
+    "difficulty": "應用"
+  },
+  {
+    "id": "e-121",
+    "subject": "english",
+    "level": 4,
+    "type": "multiple-choice",
+    "question": "___ the library was closing, Tariq borrowed the book quickly.",
+    "options": [
+      "Because",
+      "Because of",
+      "Despite of",
+      "So that"
+    ],
+    "answer": "Because",
+    "explanation": "Because introduces a full clause with a subject and verb. Use because of before a noun phrase.",
+    "topic": "Connectives",
+    "difficulty": "應用"
+  },
+  {
+    "id": "k-126",
+    "subject": "korean",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "初次見老師時，哪個招呼較合適？",
+    "options": [
+      "안녕하세요?",
+      "안녕!",
+      "없어요.",
+      "주세요."
+    ],
+    "answer": "안녕하세요?",
+    "explanation": "안녕하세요 是禮貌的日常問候；안녕 較隨便，多用於親近同輩等場合。",
+    "topic": "自我介紹與身分",
+    "difficulty": "應用",
+    "korean": {
+      "transcript": "안녕하세요, 선생님.",
+      "translation": "老師，您好。",
+      "vocabulary": [
+        "안녕하세요：您好",
+        "선생님：老師"
+      ],
+      "grammar": "안녕하세요 是禮貌的日常問候；안녕 較隨便，多用於親近同輩等場合。"
+    }
+  },
+  {
+    "id": "k-127",
+    "subject": "korean",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "閱讀「책은 있어요. 그런데 지우개는 없어요.」哪句正確？",
+    "options": [
+      "有書，但沒有橡皮擦",
+      "有橡皮擦，但沒有書",
+      "有書，也有橡皮擦",
+      "兩樣都沒有"
+    ],
+    "answer": "有書，但沒有橡皮擦",
+    "explanation": "그런데 引出對比；있어요 表示存在，없어요 表示不存在。",
+    "topic": "物件、位置與購物",
+    "difficulty": "應用",
+    "korean": {
+      "transcript": "책은 있어요. 그런데 지우개는 없어요.",
+      "translation": "有書，但是沒有橡皮擦。",
+      "vocabulary": [
+        "책：書",
+        "그런데：不過",
+        "지우개：橡皮擦"
+      ],
+      "grammar": "그런데 引出對比；있어요 表示存在，없어요 表示不存在。"
+    }
   }
 ]

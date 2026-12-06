@@ -1,9 +1,10 @@
 const scope = self.registration.scope;
 const cachePrefix = `exam-quest:${scope}:`;
-const cacheName = cachePrefix + 'v1';
+const cacheName = cachePrefix + 'v2';
 const resources = new Set([
   './', './index.html', './style.css', './game.js', './cloud-save.js', './cloud-config.json',
-  './data/questions.json',
+  './data/questions.json', './question-types.js',
+  './assets/ces-island.webp', './assets/korean-island.webp',
   './assets/chinese_history_decorative_elements.webp',
   './assets/chinese_inventions_workshop_adventure.webp',
   './assets/english-island.webp',
