@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-07",
+  "counts": {
+    "chinese-history": {
+      "total": 110,
+      "sourceTagged": 23
+    },
+    "english": {
+      "total": 83,
+      "sourceTagged": 30
+    },
+    "ces": {
+      "total": 128,
+      "sourceTagged": 96
+    },
+    "korean": {
+      "total": 249,
+      "sourceTagged": 221
+    },
+    "science": {
+      "total": 26,
+      "sourceTagged": 26
+    }
+  },
+  "total": 596,
+  "duplicateIds": 0,
+  "exactDuplicates": [],
+  "nearDuplicateCandidates": [
+    {
+      "ids": [
+        "e-066",
+        "eng-cover-24"
+      ],
+      "score": 71,
+      "questions": [
+        "He enjoys activities ___ hiking and cycling.",
+        "I like outdoor activities ___ hiking and cycling."
+      ],
+      "answer": "such as"
+    }
+  ],
+  "method": "Normalized question, answer, sorted options and Korean transcript for exact comparison; same-answer bigram Dice >= 0.65 for candidate review. No automatic deletions.",
+  "coverageStatus": "Not certified: no complete atomic source inventory for five subjects. Science 7.7, 8.6 and 8.7正文 not confirmed in uploaded PDF; 7.5–8.5 not yet present in first-pass bank."
+}
