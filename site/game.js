@@ -1,0 +1,347 @@
+const historyArt = [
+  'mongolian_grasslands_adventure', 'yuan_imperial_palace_celebration',
+  'imperial_government_district_in_motion', 'multicultural_silk_road_marketplace',
+  'chinese_inventions_workshop_adventure', 'yuan_festival_celebration_spectacular',
+];
+const worlds = {
+  'chinese-history': {
+    title: '中國歷史', english: 'Chinese History', lang: 'zh-Hant', color: 'red',
+    art: 'floating_chinese_imperial_island',
+    levels: ['蒙古的崛起', '元朝的建立', '統治政策', '民族關係', '重要發明西傳', '元代娛樂與文化'],
+  },
+  english: {
+    title: '英文', english: 'English', lang: 'en', color: 'violet', art: 'english-island',
+    levels: ['Unit 1 · Present, Past & Future', 'Unit 2 · Present Perfect & Past Perfect',
+      'Unit 4 · Conditionals (Types 0–2)', 'Unit 19 · Connectives'],
+  },
+};
+const islands = [
+  ['chinese-history', '中國歷史', 21, 26, 'red'],
+  ['english', '英文', 79, 24, 'violet'],
+  ['maths', '數學', 14, 56, 'yellow'],
+  ['science', '科學', 86, 56, 'teal'],
+  ['chinese', '中文', 26, 81, 'lime'],
+  ['future', '未來', 73, 83, 'violet'],
+  ['progress', '進度', 50, 56, 'yellow'],
+];
+const chapterPositions = [[22, 33], [67, 23], [45, 45], [78, 53], [25, 62], [59, 71]];
+const app = document.querySelector('#app');
+const blank = () => ({ xp: 0, attempts: 0, correct: 0, last: {}, stars: {}, boss: null });
+const key = subject => `exam-quest:v1:${subject}`;
+const art = name => `./assets/${name}.webp`;
+const stars = (count = 0) => '★'.repeat(count) + '☆'.repeat(3 - count);
+const escape = value => String(value).replace(/[&<>"']/g, c => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+}[c]));
+const shuffle = values => {
+  const result = [...values];
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  return result;
+};
+
+let persistent = true;
+const progress = Object.fromEntries(Object.keys(worlds).map(subject => {
+  try {
+    return [subject, { ...blank(), ...JSON.parse(localStorage.getItem(key(subject))) }];
+  } catch {
+    persistent = false;
+    return [subject, blank()];
+  }
+}));
+let banks;
+let round;
+
+function save(subject) {
+  try {
+    localStorage.setItem(key(subject), JSON.stringify(progress[subject]));
+  } catch {
+    persistent = false;
+  }
+}
+
+function render(markup, focus = true) {
+  app.innerHTML = markup + (persistent ? '' :
+    '<p class="notice" role="status">瀏覽器無法儲存進度。此分頁關閉或重新載入後，進度將會消失。</p>');
+  if (focus) {
+    const heading = app.querySelector('h1');
+    heading.tabIndex = -1;
+    heading.focus();
+    window.scrollTo(0, 0);
+  }
+}
+
+function hotspot(label, x, y, color, destination, extra = '') {
+  return `<a class="hotspot ${color}" style="--x:${x}%;--y:${y}%" href="${destination}" ${extra}>${label}</a>`;
+}
+
+function home(focus) {
+  render(`
+    <section class="hero">
+      <p class="eyebrow"><span>✦</span> SECONDARY 2 REVISION</p>
+      <h1>浮島溫習大冒險</h1>
+      <p>選擇科目，登上浮島。闖關、重練錯題，再挑戰終極 Boss。</p>
+    </section>
+    <div class="home-grid">
+      <section class="map-panel" aria-label="浮島世界地圖">
+        <div class="panel-heading"><h2>浮島世界</h2><span>FLOATING ISLANDS</span></div>
+        <div class="world-map">
+          <img width="1672" height="941" src="${art('vibrant_floating_islands_learning_map')}" alt="六座學習島環繞中央廣場的浮島地圖">
+          ${islands.map(([id, label, x, y, color]) => hotspot(label, x, y, color,
+            worlds[id] || id === 'progress' ? `#${id}` : `#soon/${id}`,
+            worlds[id] || id === 'progress' ? '' : `aria-label="${label}，即將開放"`)).join('')}
+        </div>
+      </section>
+      <section class="destinations" aria-labelledby="destinations-title">
+        <h2 id="destinations-title">選擇科目</h2>
+        ${Object.entries(worlds).map(([id, world]) => `
+          <a class="destination ${world.color}" href="#${id}">
+            <img src="${art(world.art)}" alt="">
+            <div><strong>${world.title}</strong><span lang="en">${world.english}</span>
+              <small>${world.levels.length} 關 · ${banks[id].length} 題 · ${progress[id].xp} XP</small></div>
+            <b aria-hidden="true">↗</b>
+          </a>`).join('')}
+        <p class="upcoming">即將開放 · 數學、科學、中文及未來科目</p>
+      </section>
+    </div>`, focus);
+}
+
+function missed(subject) {
+  return banks[subject].filter(question => progress[subject].last[question.id] === false);
+}
+
+function subjectMap(subject, focus) {
+  const world = worlds[subject];
+  const saved = progress[subject];
+  const wrong = missed(subject).length;
+  const isHistory = subject === 'chinese-history';
+  render(`
+    <a class="back" href="#home">← 世界地圖</a>
+    <section class="subject-hero ${world.color}">
+      <div>
+        <p class="eyebrow" lang="en">${world.english}</p>
+        <h1>${world.title}</h1>
+        <p>選擇關卡開始溫習。每題作答後可即時查看解說。</p>
+        <p class="chips"><span>${saved.xp} XP</span><span>${banks[subject].length} 題</span></p>
+      </div>
+      <div class="subject-art">
+        <img src="${art(world.art)}" alt="${isHistory ? '由草原、宮殿和市集組成的中國歷史島' : '有書本與字母的英文浮島'}">
+        ${isHistory ? chapterPositions.map(([x, y], i) => hotspot(i + 1, x, y,
+          ['lime', 'red', 'yellow', 'teal', 'yellow', 'violet'][i], `#${subject}/level/${i + 1}`,
+          `aria-label="第 ${i + 1} 關 ${world.levels[i]}"`)).join('') : ''}
+      </div>
+    </section>
+    <section aria-label="關卡">
+      <h2>選擇關卡</h2>
+      <div class="level-grid">
+        ${world.levels.map((title, i) => `
+          <a class="level ${['red', 'yellow', 'lime', 'teal', 'violet', 'red'][i]}" href="#${subject}/level/${i + 1}">
+            ${isHistory ? `<img src="${art(historyArt[i])}" alt="">` : ''}
+            <div><small>第 ${i + 1} 關</small><h3 lang="${world.lang}">${escape(title)}</h3>
+              <span class="stars" aria-label="${saved.stars[i + 1] || 0} 顆星（共 3 顆）">${stars(saved.stars[i + 1])}</span></div>
+          </a>`).join('')}
+      </div>
+    </section>
+    <section class="challenge" aria-labelledby="challenge-title">
+      <img src="${art(isHistory ? 'chinese_history_decorative_elements' : world.art)}" alt="">
+      <div><h2 id="challenge-title">終極 Boss</h2><p>從本科所有關卡抽出 20 題。${saved.boss === null ? '' : ` 最佳成績 ${saved.boss}%。`}</p></div>
+      <a class="button primary" href="#${subject}/boss">挑戰 Boss →</a>
+    </section>
+    <div class="actions">
+      <a class="button" href="#${subject}/review">錯題重練（${wrong}）</a>
+      <a class="button" href="#${subject}/report">學習報告</a>
+    </div>`, focus);
+}
+
+function start(subject, mode, level, questions = null) {
+  const bank = banks[subject];
+  const pool = questions ?? {
+    level: () => bank.filter(q => q.level === level),
+    boss: () => shuffle(bank).slice(0, 20),
+    review: () => missed(subject),
+  }[mode]();
+  if (!pool.length) {
+    render(`<a class="back" href="#${subject}">← 返回科目</a>
+      <div class="card"><h1>暫時沒有錯題</h1><p>曾答錯而仍未答對的題目會在這裏出現。</p></div>`);
+    return;
+  }
+  round = { subject, mode, level, pool, questions: shuffle(pool), index: 0, score: 0, streak: 0, wrong: [] };
+  play();
+}
+
+function roundTitle({ subject, mode, level }) {
+  if (mode === 'level') return worlds[subject].levels[level - 1];
+  return mode === 'boss' ? '終極 Boss' : '錯題重練';
+}
+
+function play() {
+  const current = round;
+  const { subject, questions, index, mode, level } = current;
+  const world = worlds[subject];
+  const q = questions[index];
+  const options = shuffle(q.options);
+  const image = subject === 'chinese-history' && mode !== 'boss' ? historyArt[q.level - 1] :
+    subject === 'chinese-history' ? 'chinese_history_decorative_elements' : world.art;
+  render(`
+    <a class="back" href="#${subject}">← ${world.title}</a>
+    <div class="quiz-layout">
+      <section class="card quiz">
+        <p class="eyebrow" lang="${mode === 'level' ? world.lang : 'zh-Hant'}">${escape(roundTitle(current))}</p>
+        <div class="quiz-meta"><span>第 ${index + 1} / ${questions.length} 題</span>
+          <span id="score-line">${progress[subject].xp} XP · 連對 ${current.streak} 題</span></div>
+        <progress value="${index}" max="${questions.length}" aria-label="已完成題目"></progress>
+        <h1 lang="${world.lang}">${escape(q.question)}</h1>
+        <div class="answers" lang="${world.lang}">
+          ${options.map((option, i) => `<button class="answer" type="button"><span aria-hidden="true">${'ABCD'[i]}</span>${escape(option)}</button>`).join('')}
+        </div>
+        <div id="feedback"></div>
+      </section>
+      <aside class="quiz-art ${world.color}"><img src="${art(image)}" alt=""></aside>
+    </div>`);
+  const buttons = [...app.querySelectorAll('.answer')];
+  let answered = false;
+  buttons.forEach((button, i) => button.addEventListener('click', () => {
+    if (answered || current !== round) return;
+    answered = true;
+    const correct = options[i] === q.answer;
+    const saved = progress[subject];
+    saved.attempts++;
+    saved.last[q.id] = correct;
+    if (correct) {
+      saved.correct++;
+      current.score++;
+      current.streak++;
+      saved.xp += current.streak >= 3 ? 15 : 10;
+    } else {
+      current.streak = 0;
+      current.wrong.push(q);
+    }
+    if (index + 1 === questions.length) {
+      const rating = roundRating(current);
+      if (mode === 'level') saved.stars[level] = Math.max(saved.stars[level] || 0, rating.stars);
+      if (mode === 'boss') saved.boss = Math.max(saved.boss ?? 0, rating.percent);
+    }
+    save(subject);
+    buttons.forEach((option, j) => {
+      option.disabled = true;
+      if (options[j] === q.answer) option.classList.add('correct');
+      else if (i === j) option.classList.add('incorrect');
+    });
+    app.querySelector('progress').value = index + 1;
+    app.querySelector('#score-line').textContent = `${saved.xp} XP · 連對 ${current.streak} 題`;
+    const feedback = app.querySelector('#feedback');
+    feedback.innerHTML = `<div class="feedback ${correct ? 'correct' : 'incorrect'}" tabindex="-1">
+      <strong>${correct ? '答對了！' : '答錯了。正確答案是 '}<span lang="${world.lang}">${correct ? '' : escape(q.answer)}</span></strong>
+      <p lang="${world.lang}">${escape(q.explanation)}</p></div>
+      ${persistent ? '' : '<p class="notice">進度只會暫存在此分頁。</p>'}
+      <button class="primary next">${index + 1 === questions.length ? '查看結果' : '下一題'} →</button>`;
+    feedback.firstElementChild.focus();
+    feedback.querySelector('button').onclick = () => {
+      current.index++;
+      if (current.index === questions.length) finish(current);
+      else play();
+    };
+  }));
+}
+
+function roundRating({ score, questions }) {
+  const percent = Math.round(score / questions.length * 100);
+  return { percent, stars: percent === 100 ? 3 : percent >= 80 ? 2 : percent >= 60 ? 1 : 0 };
+}
+
+function finish(current) {
+  const { subject, mode, level, pool, score, questions, wrong } = current;
+  const rating = roundRating(current);
+  const world = worlds[subject];
+  render(`<a class="back" href="#${subject}">← ${world.title}</a>
+    <section class="card results">
+      <p class="eyebrow" lang="${mode === 'level' ? world.lang : 'zh-Hant'}">${escape(roundTitle(current))}</p>
+      <h1>挑戰完成</h1>
+      <div class="result-score">${rating.percent}%</div>
+      <div class="stars" aria-label="${rating.stars} 顆星（共 3 顆）">${stars(rating.stars)}</div>
+      <p>答對 ${score} / ${questions.length} 題 · ${progress[subject].xp} XP</p>
+      <div class="actions"><button class="primary" id="again">再挑戰</button>
+        ${wrong.length ? '<button id="retry">重練本輪錯題</button>' : ''}
+        <a class="button" href="#${subject}/report">學習報告</a></div>
+    </section>
+    ${wrong.length ? `<section class="review-list"><h2>本輪錯題</h2>${wrong.map(q => `
+      <article class="card"><h3 lang="${world.lang}">${escape(q.question)}</h3>
+      <p>答案 <strong lang="${world.lang}">${escape(q.answer)}</strong></p>
+      <p lang="${world.lang}">${escape(q.explanation)}</p></article>`).join('')}</section>` : ''}`);
+  app.querySelector('#again').onclick = () => start(subject, mode, level, mode === 'boss' ? null : pool);
+  const retry = app.querySelector('#retry');
+  if (retry) retry.onclick = () => start(subject, 'review', null, wrong);
+}
+
+function progressCard(subject) {
+  const world = worlds[subject];
+  const saved = progress[subject];
+  const unique = banks[subject].filter(q => Object.hasOwn(saved.last, q.id)).length;
+  const accuracy = saved.attempts ? `${Math.round(saved.correct / saved.attempts * 100)}%` : '—';
+  return `
+    <section class="card report-card ${world.color}">
+      <h2>${world.title}</h2>
+      <dl class="stats">
+        <div><dt>已作答題目</dt><dd>${unique}/${banks[subject].length}</dd></div>
+        <div><dt>累積作答</dt><dd>${saved.attempts}</dd></div>
+        <div><dt>累積正確率</dt><dd>${accuracy}</dd></div>
+        <div><dt>待重溫</dt><dd>${missed(subject).length}</dd></div>
+        <div><dt>經驗值</dt><dd>${saved.xp} XP</dd></div>
+        <div><dt>Boss 最佳</dt><dd>${saved.boss === null ? '—' : `${saved.boss}%`}</dd></div>
+      </dl>
+      <ul class="report-levels">${world.levels.map((title, index) => `
+        <li><span lang="${world.lang}">${escape(title)}</span>
+        <span class="stars" aria-label="${saved.stars[index + 1] || 0} 顆星（共 3 顆）">${stars(saved.stars[index + 1])}</span></li>`).join('')}</ul>
+      <div class="actions"><a class="button" href="#${subject}/review">錯題重練</a>
+        <button data-reset="${subject}">重設${world.title}進度</button></div>
+    </section>`;
+}
+
+function report(subject, focus) {
+  render(`<a class="back" href="#${subject || 'home'}">← ${subject ? worlds[subject].title : '世界地圖'}</a>
+    <h1>學習進度</h1><div class="report-grid">${(subject ? [subject] : Object.keys(worlds)).map(progressCard).join('')}</div>`, focus);
+  app.querySelectorAll('[data-reset]').forEach(button => {
+    button.onclick = () => {
+      const id = button.dataset.reset;
+      if (!window.confirm(`確定重設${worlds[id].title}的全部學習進度？`)) return;
+      progress[id] = blank();
+      save(id);
+      report(subject, true);
+    };
+  });
+}
+
+function route(focus = true) {
+  round = null;
+  const [subject, mode, rawLevel] = location.hash.slice(1).split('/');
+  if (subject === 'progress') return report(null, focus);
+  if (subject === 'soon') {
+    const island = islands.find(([id]) => id === mode && !worlds[id] && id !== 'progress');
+    if (island) return render(`<a class="back" href="#home">← 世界地圖</a>
+      <div class="card"><h1>${island[1]}島即將開放</h1><p>可先前往中國歷史或英文島溫習。</p>
+      <div class="actions"><a class="button" href="#chinese-history">中國歷史</a>
+      <a class="button" href="#english">英文</a></div></div>`, focus);
+  }
+  if (!Object.hasOwn(worlds, subject)) return home(focus);
+  if (mode === 'report') return report(subject, focus);
+  const level = Number(rawLevel);
+  if (mode === 'boss' || mode === 'review' ||
+      (mode === 'level' && Number.isInteger(level) && level >= 1 && level <= worlds[subject].levels.length)) {
+    return start(subject, mode, level);
+  }
+  subjectMap(subject, focus);
+}
+
+try {
+  const response = await fetch('./data/questions.json');
+  if (!response.ok) throw new Error(`Question bank HTTP ${response.status}`);
+  const bank = await response.json();
+  banks = Object.fromEntries(Object.keys(worlds).map(subject => [subject, bank.filter(q => q.subject === subject)]));
+  window.addEventListener('hashchange', () => route());
+  route(false);
+} catch (error) {
+  console.error(error);
+  render('<section class="card"><h1>無法載入題庫</h1><p>請透過網站伺服器開啟遊戲，然後重新載入。</p><a class="button" href="./">重新載入</a></section>', false);
+}
