@@ -292,8 +292,8 @@ function play() {
       kind: 'answer', subject, generation: current.generation, question: q.id, correct,
       xp: correct ? (streak >= 3 ? 15 : 10) : 0,
     };
-    if (index + 1 === questions.length) {
-      const rating = roundRating({ score, questions });
+    const rating = index + 1 === questions.length ? roundRating({ score, questions }) : null;
+    if (rating) {
       if (mode === 'level') Object.assign(operation, { chapter: level, rating: rating.stars });
       if (mode === 'boss') operation.boss = rating.percent;
     }
@@ -322,14 +322,20 @@ function play() {
     app.querySelector('#score-line').textContent = `${progress[subject].xp} XP · 連對 ${current.streak} 題`;
     const feedback = app.querySelector('#feedback');
     const newlyEarned = badges(subject).filter((badge, index) => badge.earned && !earnedBefore[index].earned);
-    feedback.innerHTML = `<div class="feedback ${correct ? 'correct' : 'incorrect'}" tabindex="-1">
+    feedback.innerHTML = `${rating ? `<section class="stage-complete" tabindex="-1" aria-labelledby="stage-complete-title">
+      <h2 id="stage-complete-title">✓ ${mode === 'level' ? '關卡完成' : '任務完成'}</h2>
+      ${resultSummary(rating, score, questions.length)}
+    </section>` : ''}
+    <div class="feedback ${correct ? 'correct' : 'incorrect'}" tabindex="-1">
       <strong>${correct ? '答對了！' : '答錯了。正確答案是 '}<span lang="${world.lang}">${correct ? '' : escape(q.answer)}</span></strong>
       ${correct ? `<span class="xp-reward">+${operation.xp} XP</span>` : ''}
       <p lang="${world.lang}">${escape(q.explanation)}</p>
       ${newlyEarned.map(badge => `<span class="earned-badge">${badge.symbol} 解鎖徽章 · ${badge.title}</span>`).join('')}</div>
       ${persistent ? '' : '<p class="notice">進度只會暫存在此分頁。</p>'}
-      <button class="primary next">${index + 1 === questions.length ? '查看結果' : '下一題'} →</button>`;
-    feedback.firstElementChild.focus();
+      <button class="primary next">${rating ? '查看詳情' : '下一題'} →</button>`;
+    const target = feedback.firstElementChild;
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ block: 'nearest' });
     feedback.querySelector('button').onclick = () => {
       current.index++;
       if (current.index === questions.length) finish(current);
@@ -343,6 +349,13 @@ function roundRating({ score, questions }) {
   return { percent, stars: percent === 100 ? 3 : percent >= 80 ? 2 : percent >= 60 ? 1 : 0 };
 }
 
+function resultSummary(rating, score, total) {
+  return `<div class="result-summary">
+    <div><div class="result-score">${rating.percent}%</div><span>答對 ${score} / ${total} 題</span></div>
+    <div><div class="stars" aria-hidden="true">${stars(rating.stars)}</div><span>${rating.stars} / 3 顆星</span></div>
+  </div>`;
+}
+
 function finish(current) {
   const { subject, mode, level, pool, score, questions, wrong } = current;
   const rating = roundRating(current);
@@ -350,10 +363,9 @@ function finish(current) {
   render(`<a class="back" href="#${subject}">← ${world.title}</a>
     <section class="card results">
       <p class="eyebrow" lang="${mode === 'level' ? world.lang : 'zh-Hant'}">${escape(roundTitle(current))}</p>
-      <h1>任務完成</h1>
-      <div class="result-score">${rating.percent}%</div>
-      <div class="stars" aria-label="${rating.stars} 顆星（共 3 顆）">${stars(rating.stars)}</div>
-      <p>答對 ${score} / ${questions.length} 題 · ${progress[subject].xp} XP</p>
+      <h1>${mode === 'level' ? '關卡完成' : '任務完成'}</h1>
+      ${resultSummary(rating, score, questions.length)}
+      <p class="result-xp">累積 ${progress[subject].xp} XP</p>
       <div class="actions">
         ${completedIslands().length === Object.keys(worlds).length ? '<a class="button primary" href="#rewards">領取浮島大獎 →</a>' : ''}
         <button class="primary" id="again">再挑戰</button>
