@@ -17844,5 +17844,193 @@
       "安培計量度電流。"
     ],
     "relatedPracticeIds": []
+  },
+  {
+    "id": "science-83-audit-experiment-direction",
+    "subject": "science",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "實驗8.8增加電池數目時，為甚麼所有電池須以相同方向連接？",
+    "answer": "使電池的電壓相加",
+    "options": [
+      "使電池的電壓相加",
+      "使電池電壓互相抵消",
+      "使安培計不用接線",
+      "使燈泡的電阻必然為零"
+    ],
+    "explanation": "同向連接的電池電壓相加。",
+    "topic": "8.3 電壓",
+    "difficulty": "理解",
+    "knowledgeId": "sci-83-experiment-direction",
+    "source": "IMG_4695.jpeg.pdf PDF p.120",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        120
+      ],
+      "section": "8.3"
+    },
+    "verificationStatus": "page image inspected 2026-12-07",
+    "stepByStepExplanation": [
+      "同向相加，反向相減。",
+      "同向連接的電池電壓相加。"
+    ],
+    "optionExplanations": {
+      "使電池的電壓相加": "同向連接的電池電壓相加。",
+      "使電池電壓互相抵消": "反向連接才會令電壓相減。",
+      "使安培計不用接線": "安培計仍須接入電路。",
+      "使燈泡的電阻必然為零": "增加電池不會令燈泡電阻為零。"
+    },
+    "memoryTips": [
+      "同向相加，反向相減。"
+    ],
+    "commonMistakes": [
+      "反向連接才會令電壓相減。"
+    ],
+    "relatedPracticeIds": [
+      "science-l10-core-08",
+      "science-l10-core-03"
+    ]
+  },
+  {
+    "id": "science-83-audit-experiment-brightness",
+    "subject": "science",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "實驗8.8中，增加同向連接的電池數目後，燈泡亮度有何變化？",
+    "answer": "增加",
+    "options": [
+      "減少",
+      "保持不變",
+      "必定熄滅",
+      "增加"
+    ],
+    "explanation": "教材指出電壓增加時電流增加，燈泡變亮。",
+    "topic": "8.3 電壓",
+    "difficulty": "理解",
+    "knowledgeId": "sci-83-experiment-brightness",
+    "source": "IMG_4695.jpeg.pdf PDF p.121",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        121
+      ],
+      "section": "8.3"
+    },
+    "verificationStatus": "page image inspected 2026-12-07",
+    "stepByStepExplanation": [
+      "電壓增加 → 電流增加 → 燈泡變亮。",
+      "教材指出電壓增加時電流增加，燈泡變亮。"
+    ],
+    "optionExplanations": {
+      "增加": "教材指出電壓增加時電流增加，燈泡變亮。",
+      "減少": "這與實驗觀察相反。",
+      "保持不變": "實驗中亮度有變化。",
+      "必定熄滅": "正常閉合電路不會因此必定熄滅。"
+    },
+    "memoryTips": [
+      "電壓增加 → 電流增加 → 燈泡變亮。"
+    ],
+    "commonMistakes": [
+      "這與實驗觀察相反。"
+    ],
+    "relatedPracticeIds": [
+      "science-l10-core-08",
+      "science-l10-core-03"
+    ]
+  },
+  {
+    "id": "science-83-audit-rated-output",
+    "subject": "science",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "某USB充電器標示 OUTPUT: 5.0 V、2.0 A MAX，2.0 A代表甚麼？",
+    "answer": "最大輸出電流",
+    "options": [
+      "輸出電壓",
+      "電阻",
+      "最大輸出電流",
+      "輸入電壓"
+    ],
+    "explanation": "A是電流單位，MAX表示最大值。",
+    "topic": "8.3 電壓",
+    "difficulty": "理解",
+    "knowledgeId": "sci-83-rated-output",
+    "source": "IMG_4695.jpeg.pdf PDF p.121",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        121
+      ],
+      "section": "8.3"
+    },
+    "verificationStatus": "page image inspected 2026-12-07",
+    "stepByStepExplanation": [
+      "OUTPUT看輸出，A看電流，V看電壓。",
+      "A是電流單位，MAX表示最大值。"
+    ],
+    "optionExplanations": {
+      "最大輸出電流": "A是電流單位，MAX表示最大值。",
+      "輸入電壓": "輸入電壓以V表示，並列於INPUT。",
+      "輸出電壓": "輸出電壓是5.0 V。",
+      "電阻": "電阻以Ω表示。"
+    },
+    "memoryTips": [
+      "OUTPUT看輸出，A看電流，V看電壓。"
+    ],
+    "commonMistakes": [
+      "輸入電壓以V表示，並列於INPUT。"
+    ],
+    "relatedPracticeIds": [
+      "science-l10-core-08",
+      "science-l10-core-03"
+    ]
+  },
+  {
+    "id": "science-83-audit-voltmeter-symbol",
+    "subject": "science",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "電路圖中圓圈內有字母V的符號代表甚麼？",
+    "answer": "伏特計",
+    "options": [
+      "開關",
+      "伏特計",
+      "安培計",
+      "電池"
+    ],
+    "explanation": "本節重點以圓圈內V表示伏特計。",
+    "topic": "8.3 電壓",
+    "difficulty": "理解",
+    "knowledgeId": "sci-83-voltmeter-symbol",
+    "source": "IMG_4695.jpeg.pdf PDF p.122",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        122
+      ],
+      "section": "8.3"
+    },
+    "verificationStatus": "page image inspected 2026-12-07",
+    "stepByStepExplanation": [
+      "V是伏特計，A是安培計。",
+      "本節重點以圓圈內V表示伏特計。"
+    ],
+    "optionExplanations": {
+      "伏特計": "本節重點以圓圈內V表示伏特計。",
+      "安培計": "安培計使用字母A。",
+      "電池": "電池使用長短平行線。",
+      "開關": "開關使用接點及開關線。"
+    },
+    "memoryTips": [
+      "V是伏特計，A是安培計。"
+    ],
+    "commonMistakes": [
+      "安培計使用字母A。"
+    ],
+    "relatedPracticeIds": [
+      "science-l10-core-08",
+      "science-l10-core-03"
+    ]
   }
 ]
