@@ -2,11 +2,11 @@ import { artworkFiles } from './artwork.js';
 
 const scope = self.registration.scope;
 const cachePrefix = `exam-quest:${scope}:`;
-const cacheName = cachePrefix + 'automatic-bank-v2';
+const cacheName = cachePrefix + 'automatic-bank-v3';
 const bankUrl = new URL('./data/questions.json', scope).href;
 const resources = new Set([
   './', './index.html', './style.css', './game.js', './cloud-save.js', './cloud-config.json',
-  './data/questions.json', './question-types.js',
+  './data/questions.json', './data/korean-subunits.json', './question-types.js',
   './artwork.js', ...artworkFiles,
 ].map(path => new URL(path, scope).href));
 
@@ -38,7 +38,7 @@ self.addEventListener('fetch', event => {
     const cache = await caches.open(cacheName);
     let response;
     try {
-      response = url.href === bankUrl
+      response = (url.href === bankUrl || url.href.endsWith('/data/korean-subunits.json'))
         ? await fetch(request, { cache: 'no-store' })
         : await fetch(request);
     } catch {
