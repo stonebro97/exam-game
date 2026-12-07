@@ -34,7 +34,7 @@ begin
 
   hash := sha256(convert_to(save_code, 'UTF8'));
   if initial_progress is not null then
-    if jsonb_typeof(initial_progress) <> 'object' or octet_length(initial_progress::text) > 16384 then
+    if jsonb_typeof(initial_progress) <> 'object' or octet_length(initial_progress::text) > 65536 then
       raise exception 'Invalid initial progress' using errcode = '22023';
     end if;
     saved := '{}';

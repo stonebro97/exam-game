@@ -133,6 +133,27 @@ const bank = require(process.cwd() + '/site/data/questions.json').filter(
       'korean',
       'science',
     ]);
+    const fullProgress = Object.fromEntries(
+      Object.keys(fresh).map((subject) => {
+        const questions = require('../site/data/questions.json').filter(
+          (q) => q.subject === subject,
+        );
+        return [
+          subject,
+          {
+            ...blank,
+            xp: questions.length * 10,
+            attempts: questions.length,
+            correct: questions.length,
+            last: Object.fromEntries(questions.map((q) => [q.id, true])),
+          },
+        ];
+      }),
+    );
+    const populated = await request('93'.repeat(32), fullProgress, []);
+    for (const [subject, progress] of Object.entries(fullProgress)) {
+      assert.deepEqual(populated[subject].progress, progress);
+    }
     console.log(
       'PASS: four-to-five subject migration, old codes, new save, idempotent local imports from two origins, conflict-safe mistakes/stars, all ' +
         bank.length +
