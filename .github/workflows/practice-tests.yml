@@ -29,12 +29,6 @@ jobs:
         env:
           BROWSER: ${{ matrix.browser }}
         run: |
-          python3 -m http.server 3042 --bind 127.0.0.1 --directory site &
-          trap 'kill $!' EXIT
-          for attempt in {1..10}; do
-            if curl --silent --fail http://localhost:3042/ >/dev/null; then break; fi
-            sleep 1
-          done
           node tests/practice-resume.cjs
           if [[ "$BROWSER" == chromium ]]; then
             node tests/science-migration.cjs

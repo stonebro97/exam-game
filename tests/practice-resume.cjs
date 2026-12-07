@@ -1,11 +1,17 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs/promises');
+const http = require('node:http');
 const os = require('node:os');
 const path = require('node:path');
 const { chromium, webkit, devices } = require('playwright');
 const bank = require(process.cwd() + '/site/data/questions.json');
 const { units } = require(process.cwd() + '/site/data/korean-subunits.json');
-const base = process.env.EXAM_URL ?? 'http://localhost:3042/';
+const formats = {
+  '.html': 'text/html',
+  '.css': 'text/css',
+  '.js': 'text/javascript',
+  '.webp': 'image/webp',
+};
 const chromiumOptions = process.env.CHROMIUM_EXECUTABLE_PATH
   ? { executablePath: process.env.CHROMIUM_EXECUTABLE_PATH }
   : {};
@@ -48,6 +54,31 @@ async function choose(p, q, correct = true) {
     ...devices[isWebKit ? 'iPhone 13' : 'Pixel 7'],
     ...(isWebKit ? {} : { ...chromiumOptions, args: ['--no-sandbox'] }),
   };
+  let unavailable = false;
+  let published = bank;
+  const server = http.createServer(async (request, response) => {
+    if (unavailable) return response.destroy();
+    const pathname = new URL(request.url, 'http://localhost').pathname;
+    if (pathname === '/data/questions.json') {
+      response.setHeader('content-type', 'application/json');
+      response.setHeader('cache-control', 'max-age=86400');
+      response.end(JSON.stringify(published));
+      return;
+    }
+    const file = pathname === '/' ? 'index.html' : pathname.slice(1);
+    try {
+      response.setHeader(
+        'content-type',
+        formats[path.extname(file)] ?? 'application/json',
+      );
+      response.end(await fs.readFile(path.join('site', file)));
+    } catch {
+      response.statusCode = 404;
+      response.end();
+    }
+  });
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+  const base = `http://127.0.0.1:${server.address().port}/`;
   let c;
   try {
     c = await type.launchPersistentContext(tmp, options);
@@ -139,46 +170,41 @@ async function choose(p, q, correct = true) {
     await p.locator('#restart-practice').click();
     await p.getByText('13 / 30 題 · 答對 13 · 答錯 0').waitFor();
     assert.deepEqual(await progress(p), after);
-    // The installed worker and session survive offline reopening.
-    await c.setOffline(true);
+    // Force real network failures at the server, avoiding engine-specific offline emulation.
+    await p.waitForFunction(() => navigator.serviceWorker.controller !== null);
+    unavailable = true;
     await p.reload();
     await p.locator('#continue-practice').click();
     await p.getByText('第 14 / 30 題').waitFor();
-    await c.setOffline(false);
-    // Serve a changed bank to a separate non-SW context with the same storage.
-    const storage = await c.storageState();
+    unavailable = false;
+
+    // Serve the updated bank at the same URL with the existing worker and profile.
     const offlineSession = await session(p, 'science:review::');
-    const removed = offlineSession.questions[13].id,
-      changed = offlineSession.questions[14].id;
+    const removed = offlineSession.questions[13].id;
+    const changed = offlineSession.questions[14].id;
+    published = bank
+      .filter((q) => q.id !== removed)
+      .map((q) =>
+        q.id === changed
+          ? { ...q, question: q.question + ' [test revision]' }
+          : q,
+      );
+    published.push({
+      ...bank.find((q) => q.id === removed),
+      id: 'science-test-only-added',
+    });
+    await p.reload();
+    await p.getByText(/題庫已更新/).waitFor();
+    await p.locator('#continue-practice').click();
+    await p.getByText('第 16 / 30 題').waitFor();
+    assert.equal((await session(p, 'science:review::')).skipped, 2);
+    assert.deepEqual(await progress(p), after);
+    published = bank;
+
     const browser = await type.launch(
       isWebKit ? {} : { ...chromiumOptions, args: ['--no-sandbox'] },
     );
     try {
-      const update = await browser.newContext({
-        storageState: storage,
-        serviceWorkers: 'block',
-      });
-      const newBank = bank
-        .filter((q) => q.id !== removed)
-        .map((q) =>
-          q.id === changed
-            ? { ...q, question: q.question + ' [test revision]' }
-            : q,
-        );
-      newBank.push({
-        ...bank.find((q) => q.id === removed),
-        id: 'science-test-only-added',
-      });
-      await update.route('**/data/questions.json', (route) =>
-        route.fulfill({ json: newBank }),
-      );
-      const page = await update.newPage();
-      await page.goto(base + '#science/review');
-      await page.getByText(/題庫已更新/).waitFor();
-      await page.locator('#continue-practice').click();
-      await page.getByText('第 16 / 30 題').waitFor();
-      assert.equal((await session(page, 'science:review::')).skipped, 2);
-      assert.deepEqual(await progress(page), after);
       const blocked = await browser.newContext();
       await blocked.addInitScript(() => {
         Object.defineProperty(window, 'localStorage', {
@@ -218,12 +244,17 @@ async function choose(p, q, correct = true) {
     );
   } finally {
     if (c) await c.close();
+    server.closeAllConnections();
+    await new Promise((resolve) => server.close(resolve));
     await fs.rm(tmp, { recursive: true, force: true });
   }
 })().catch((e) => {
   console.error(e);
   if (process.env.GITHUB_ACTIONS) {
-    const details = String(e.stack ?? e).replace(/%/g, '%25').replace(/\r/g, '%0D').replace(/\n/g, '%0A');
+    const details = String(e.stack ?? e)
+      .replace(/%/g, '%25')
+      .replace(/\r/g, '%0D')
+      .replace(/\n/g, '%0A');
     console.log(`::error title=Practice acceptance failure::${details}`);
   }
   process.exit(1);
