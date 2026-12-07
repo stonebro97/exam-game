@@ -188,6 +188,11 @@ function explanationSections(q, selected, related) {
   const steps = listItems(q.stepByStepExplanation, 'ol');
   const tips = listItems(q.memoryTips);
   const mistakes = listItems(q.commonMistakes);
+  const reference = q.sourceReference;
+  const pages = Array.isArray(reference?.pdfPages) ? reference.pdfPages.join('、') : reference?.pdfPages;
+  const citation = [reference?.file, reference?.section && `第 ${reference.section} 節`, pages && `PDF 頁 ${pages}`]
+    .filter(Boolean).join(' · ');
+  const source = pages ? citation : q.source || citation;
   const analyses = (q.options ?? []).filter(option => typeof q.optionExplanations?.[option] === 'string');
   return `
     ${steps ? `<details open><summary>逐步解說</summary>${steps}</details>` : ''}
@@ -197,7 +202,7 @@ function explanationSections(q, selected, related) {
     </dl></details>` : ''}
     ${tips ? `<details><summary>記憶提示</summary>${tips}</details>` : ''}
     ${mistakes ? `<details><summary>常見錯誤</summary>${mistakes}</details>` : ''}
-    ${q.source ? `<details><summary>參考來源</summary><p>${escape(q.source)}</p></details>` : ''}
+    ${source ? `<details><summary>參考來源</summary><p>${escape(source)}</p></details>` : ''}
     ${related.length ? `<details><summary>相關練習</summary><ul>
       ${related.map(item => `<li><a href="#${escape(item.subject)}/related/${encodeURIComponent(item.id)}">${escape(item.question)}</a></li>`).join('')}
     </ul></details>` : ''}`;

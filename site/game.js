@@ -85,6 +85,7 @@ const progress = Object.fromEntries(Object.keys(worlds).map(subject => {
   }
 }));
 let banks;
+let levelCounts;
 let round;
 let cloud;
 
@@ -113,7 +114,7 @@ function hotspot(label, x, y, color, destination, extra = '') {
 }
 
 function levelReady(subject, level) {
-  return banks[subject].some(question => question.level === level);
+  return (levelCounts[subject].get(level) ?? 0) > 0;
 }
 
 function cloudConnected(subject) {
@@ -244,7 +245,7 @@ function subjectMap(subject, focus) {
         <p class="eyebrow" lang="en">${world.english}</p>
         <h1>${world.title}</h1>
         <p class="island-intro">選擇島上的關卡，開始探索。</p>
-        <p class="chips"><span>${saved.xp} XP</span><span>${tasks.count} / ${tasks.total} ${world.partial ? '開放章節已完成' : '任務完成'}</span></p>
+        <p class="chips"><span>${saved.xp} XP</span><span>${banks[subject].length} 題</span><span>${tasks.count} / ${tasks.total} ${world.partial ? '開放章節已完成' : '任務完成'}</span></p>
         ${world.partial ? '<p class="notice science-scope">部分考試範圍 · 目前只有標示開放的章節可練習。解說及來源為初步整理，手寫答案尚未全部核對。</p>' : ''}
         ${!cloudSubjects.includes(subject) ? '<p class="science-storage">科學進度只儲存在此裝置。</p>' : ''}
       </div>
@@ -265,7 +266,7 @@ function subjectMap(subject, focus) {
             <span class="level-stop" aria-hidden="true">${tasks.chapters[i] ? '✓' : i + 1}</span>
             ${illustration(chapterArt(subject, i + 1), { sizes: '(max-width: 420px) 72px, 112px', lazy: i >= 4 })}
             <div class="level-title"><h3 lang="${world.lang}">${escape(title)}</h3>
-              ${ready ? `<span class="stars" aria-label="${saved.stars[i + 1] || 0} 顆星（共 3 顆）">${stars(saved.stars[i + 1])}</span>` : ''}</div>
+              ${ready ? `<small class="chapter-question-count">${levelCounts[subject].get(i + 1)} 題</small> <span class="stars" aria-label="${saved.stars[i + 1] || 0} 顆星（共 3 顆）">${stars(saved.stars[i + 1])}</span>` : ''}</div>
             ${tasks.chapters[i] ? '<span class="level-complete"><span aria-hidden="true">✓</span> 完成</span>' : ''}`;
           return ready
             ? `<a class="level ${color}" href="#${subject}/level/${i + 1}">${row}</a>`
@@ -691,10 +692,15 @@ function route(focus = true) {
 }
 
 try {
-  const response = await fetch('./data/questions.json', { cache: 'no-cache' });
+  const response = await fetch('./data/questions.json', { cache: 'no-store' });
   if (!response.ok) throw new Error(`Question bank HTTP ${response.status}`);
   const bank = await response.json();
   banks = Object.fromEntries(Object.keys(worlds).map(subject => [subject, bank.filter(q => q.subject === subject)]));
+  levelCounts = Object.fromEntries(Object.entries(banks).map(([subject, questions]) => {
+    const counts = new Map();
+    for (const { level } of questions) counts.set(level, (counts.get(level) ?? 0) + 1);
+    return [subject, counts];
+  }));
   cloud = initCloud({
     getProgress: () => Object.fromEntries(cloudSubjects.map(subject => [subject, progress[subject]])),
     onProgress: snapshot => {
