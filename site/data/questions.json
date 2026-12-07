@@ -1973,16 +1973,50 @@
     "subject": "ces",
     "level": 1,
     "type": "multiple-choice",
-    "question": "哪一組最能概括全人健康的四個相互關聯範疇？",
-    "answer": "身體、心理、社交、靈性",
-    "explanation": "全人健康兼顧身體、心理、社交及靈性；靈性可包括意義、價值及生命方向。",
+    "question": "按照課本，全人健康的四個範疇是甚麼？",
+    "answer": "生理健康、心智健康、情緒健康、社交健康",
+    "explanation": "V1.pdf第3頁的圖示明確列出四個範疇：生理、心智、情緒、社交健康。原答案並非本教材的分類。",
     "topic": "2.1 跨越成長挑戰",
     "difficulty": "基礎",
     "options": [
+      "生理健康、心智健康、情緒健康、社交健康",
       "身體、心理、社交、靈性",
-      "飲食、功課、金錢、比賽",
-      "視力、聽力、體重、身高",
-      "家庭、學校、交通、商店"
+      "飲食、睡眠、運動、衛生",
+      "家庭、朋輩、科技、社會"
+    ],
+    "source": "V1.pdf PDF p.3",
+    "sourceReference": {
+      "file": "V1.pdf",
+      "pdfPages": [
+        3
+      ]
+    },
+    "knowledgeId": "ces-holistic-health-four",
+    "verificationStatus": "corrected against original textbook diagram",
+    "stepByStepExplanation": [
+      "先辨認教材的四個健康範疇。",
+      "生理指身體機能；心智指記憶、推理及決定；情緒指辨識與管理感受；社交指溝通及維持關係。"
+    ],
+    "optionExplanations": {
+      "生理健康、心智健康、情緒健康、社交健康": "符合教材圖示。",
+      "身體、心理、社交、靈性": "不是本教材的四個範疇；教材分開心智及情緒，沒有列靈性。",
+      "飲食、睡眠、運動、衛生": "屬健康生活習慣，而不是四個範疇。",
+      "家庭、朋輩、科技、社會": "屬可能影響行為的因素，不是四個健康範疇。"
+    },
+    "memoryTips": [
+      "生理、心智、情緒、社交。"
+    ],
+    "commonMistakes": [
+      "不要用其他全人健康模型代替本課本分類。"
+    ],
+    "relatedPractice": [
+      {
+        "question": "分析資料並作合理決定屬哪個健康範疇？",
+        "answer": "心智健康"
+      }
+    ],
+    "relatedPracticeIds": [
+      "ces-cover-2"
     ]
   },
   {
@@ -22912,6 +22946,1210 @@
         "question": "She ran ___ slowly that she missed the bus.",
         "answer": "so"
       }
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-01",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "按課本青少年健康飲食金字塔，每天最少應吃多少份蔬菜？",
+    "answer": "3份",
+    "options": [
+      "3份",
+      "1份",
+      "2份",
+      "6份"
+    ],
+    "explanation": "金字塔建議蔬菜每天最少3份，水果最少2份。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-01",
+    "source": "V1.pdf PDF p.4",
+    "sourceReference": {
+      "file": "V1.pdf",
+      "pdfPages": [
+        4
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "金字塔建議蔬菜每天最少3份，水果最少2份。",
+      "因此答案是「3份」。"
+    ],
+    "optionExplanations": {
+      "3份": "金字塔建議蔬菜每天最少3份，水果最少2份。",
+      "1份": "低於蔬菜建議量。",
+      "2份": "這是水果的最低份數。",
+      "6份": "不是圖示蔬菜的最低份數。"
+    },
+    "memoryTips": [
+      "金字塔建議蔬菜每天最少3份，水果最少2份。"
+    ],
+    "commonMistakes": [
+      "低於蔬菜建議量。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-02",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "按課本青少年健康飲食金字塔，每天流質建議量是多少？",
+    "answer": "6至8杯",
+    "options": [
+      "1至2杯",
+      "2至3杯",
+      "12至15杯",
+      "6至8杯"
+    ],
+    "explanation": "圖中流質包括清水、奶、湯，建議每天6至8杯。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-02",
+    "source": "V1.pdf PDF p.4",
+    "sourceReference": {
+      "file": "V1.pdf",
+      "pdfPages": [
+        4
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "圖中流質包括清水、奶、湯，建議每天6至8杯。",
+      "因此答案是「6至8杯」。"
+    ],
+    "optionExplanations": {
+      "6至8杯": "圖中流質包括清水、奶、湯，建議每天6至8杯。",
+      "1至2杯": "低於圖示建議。",
+      "2至3杯": "低於圖示建議。",
+      "12至15杯": "並非圖示的數量。"
+    },
+    "memoryTips": [
+      "圖中流質包括清水、奶、湯，建議每天6至8杯。"
+    ],
+    "commonMistakes": [
+      "低於圖示建議。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-03",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "按課本，每天奶類及代替品建議多少？",
+    "answer": "2杯",
+    "options": [
+      "半杯",
+      "8杯",
+      "2杯",
+      "6杯"
+    ],
+    "explanation": "金字塔列明奶類及代替品每天2杯。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-03",
+    "source": "V1.pdf PDF p.4",
+    "sourceReference": {
+      "file": "V1.pdf",
+      "pdfPages": [
+        4
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "金字塔列明奶類及代替品每天2杯。",
+      "因此答案是「2杯」。"
+    ],
+    "optionExplanations": {
+      "2杯": "金字塔列明奶類及代替品每天2杯。",
+      "6杯": "不是奶類建議量。",
+      "半杯": "低於教材建議。",
+      "8杯": "不是奶類建議量。"
+    },
+    "memoryTips": [
+      "金字塔列明奶類及代替品每天2杯。"
+    ],
+    "commonMistakes": [
+      "不是奶類建議量。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-04",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "均衡飲食的意思是甚麼？",
+    "answer": "攝取多種類及適當分量的食物",
+    "options": [
+      "只吃自己喜歡的食物",
+      "攝取多種類及適當分量的食物",
+      "只吃蔬菜",
+      "完全不吃穀物"
+    ],
+    "explanation": "均衡飲食須攝取不同食物及適當分量，以取得不同營養素。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-04",
+    "source": "V1.pdf PDF p.4",
+    "sourceReference": {
+      "file": "V1.pdf",
+      "pdfPages": [
+        4
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "均衡飲食須攝取不同食物及適當分量，以取得不同營養素。",
+      "因此答案是「攝取多種類及適當分量的食物」。"
+    ],
+    "optionExplanations": {
+      "攝取多種類及適當分量的食物": "均衡飲食須攝取不同食物及適當分量，以取得不同營養素。",
+      "只吃蔬菜": "單一類食物不符合多樣性。",
+      "完全不吃穀物": "穀物是金字塔中的食物類別。",
+      "只吃自己喜歡的食物": "個人喜好不等於營養均衡。"
+    },
+    "memoryTips": [
+      "均衡飲食須攝取不同食物及適當分量，以取得不同營養素。"
+    ],
+    "commonMistakes": [
+      "單一類食物不符合多樣性。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-05",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "課本建議青少年每天睡眠時間為多少？",
+    "answer": "8至10小時",
+    "options": [
+      "8至10小時",
+      "4至5小時",
+      "2至3小時",
+      "11至14小時"
+    ],
+    "explanation": "課本圖片說明青少年每日睡眠時間應為8至10小時。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-05",
+    "source": "V1.pdf PDF p.5",
+    "sourceReference": {
+      "file": "V1.pdf",
+      "pdfPages": [
+        5
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "課本圖片說明青少年每日睡眠時間應為8至10小時。",
+      "因此答案是「8至10小時」。"
+    ],
+    "optionExplanations": {
+      "8至10小時": "課本圖片說明青少年每日睡眠時間應為8至10小時。",
+      "4至5小時": "低於建議。",
+      "2至3小時": "遠低於建議。",
+      "11至14小時": "不是教材所列範圍。"
+    },
+    "memoryTips": [
+      "課本圖片說明青少年每日睡眠時間應為8至10小時。"
+    ],
+    "commonMistakes": [
+      "低於建議。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-06",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "充足睡眠對青少年的發育有何幫助？",
+    "answer": "有助增強免疫力及促進生長激素分泌",
+    "options": [
+      "令身體不再需要飲食",
+      "取代所有運動",
+      "使人不再需要休息",
+      "有助增強免疫力及促進生長激素分泌"
+    ],
+    "explanation": "教材指出規律作息和充足睡眠有助免疫力及發育。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-06",
+    "source": "V1.pdf PDF p.5",
+    "sourceReference": {
+      "file": "V1.pdf",
+      "pdfPages": [
+        5
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "教材指出規律作息和充足睡眠有助免疫力及發育。",
+      "因此答案是「有助增強免疫力及促進生長激素分泌」。"
+    ],
+    "optionExplanations": {
+      "有助增強免疫力及促進生長激素分泌": "教材指出規律作息和充足睡眠有助免疫力及發育。",
+      "令身體不再需要飲食": "仍需營養。",
+      "取代所有運動": "睡眠不能取代運動。",
+      "使人不再需要休息": "睡眠本身是休息。"
+    },
+    "memoryTips": [
+      "教材指出規律作息和充足睡眠有助免疫力及發育。"
+    ],
+    "commonMistakes": [
+      "仍需營養。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-07",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "哪個做法可避免共用私人物品帶來的衛生風險？",
+    "answer": "使用自己的毛巾及個人用品",
+    "options": [
+      "每天不換衣服",
+      "咳嗽時不用遮掩",
+      "使用自己的毛巾及個人用品",
+      "與所有同學共用毛巾"
+    ],
+    "explanation": "個人衛生包括避免共用私人物品，以及注意清潔。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-07",
+    "source": "V1.pdf PDF p.5",
+    "sourceReference": {
+      "file": "V1.pdf",
+      "pdfPages": [
+        5
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "個人衛生包括避免共用私人物品，以及注意清潔。",
+      "因此答案是「使用自己的毛巾及個人用品」。"
+    ],
+    "optionExplanations": {
+      "使用自己的毛巾及個人用品": "個人衛生包括避免共用私人物品，以及注意清潔。",
+      "與所有同學共用毛巾": "增加交叉污染風險。",
+      "每天不換衣服": "不符合清潔習慣。",
+      "咳嗽時不用遮掩": "咳嗽應遮掩口鼻。"
+    },
+    "memoryTips": [
+      "個人衛生包括避免共用私人物品，以及注意清潔。"
+    ],
+    "commonMistakes": [
+      "增加交叉污染風險。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-08",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "教材所載2021年調查中，每天運動不足20分鐘的受訪學生佔43.1%，20分鐘至1小時佔31.4%。兩組合計是多少？",
+    "answer": "74.5%",
+    "options": [
+      "84.5%",
+      "74.5%",
+      "11.7%",
+      "31.4%"
+    ],
+    "explanation": "兩組互不重疊，將百分比相加：43.1+31.4=74.5%。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-08",
+    "source": "V1.pdf PDF p.6",
+    "sourceReference": {
+      "file": "V1.pdf",
+      "pdfPages": [
+        6
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "兩組互不重疊，將百分比相加：43.1+31.4=74.5%。",
+      "因此答案是「74.5%」。"
+    ],
+    "optionExplanations": {
+      "74.5%": "兩組互不重疊，將百分比相加：43.1+31.4=74.5%。",
+      "11.7%": "這是兩組相減。",
+      "31.4%": "只計一組。",
+      "84.5%": "加法錯誤。"
+    },
+    "memoryTips": [
+      "兩組互不重疊，將百分比相加：43.1+31.4=74.5%。"
+    ],
+    "commonMistakes": [
+      "這是兩組相減。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-09",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "課本建議遇到挫折時，哪個做法有助保持心理健康？",
+    "answer": "與家人朋友溝通並以積極態度面對",
+    "options": [
+      "與家人朋友溝通並以積極態度面對",
+      "把所有感受永遠隱藏",
+      "以吸煙逃避壓力",
+      "停止一切社交"
+    ],
+    "explanation": "課本指出溝通、分享感受及勇敢積極面對挫折有助心理健康。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-09",
+    "source": "V1.pdf PDF p.6",
+    "sourceReference": {
+      "file": "V1.pdf",
+      "pdfPages": [
+        6
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "課本指出溝通、分享感受及勇敢積極面對挫折有助心理健康。",
+      "因此答案是「與家人朋友溝通並以積極態度面對」。"
+    ],
+    "optionExplanations": {
+      "與家人朋友溝通並以積極態度面對": "課本指出溝通、分享感受及勇敢積極面對挫折有助心理健康。",
+      "把所有感受永遠隱藏": "不利表達及求助。",
+      "以吸煙逃避壓力": "吸煙屬不良行為。",
+      "停止一切社交": "可能減少支援。"
+    },
+    "memoryTips": [
+      "課本指出溝通、分享感受及勇敢積極面對挫折有助心理健康。"
+    ],
+    "commonMistakes": [
+      "不利表達及求助。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-10",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "保持良好家庭及友儕關係，滿足情感需要，屬哪項建立有意義生活的方法？",
+    "answer": "維繫人際關係",
+    "options": [
+      "發揮個人潛能",
+      "探索自我",
+      "拒絕不良行為",
+      "維繫人際關係"
+    ],
+    "explanation": "教材將維繫家庭與友儕關係列為建立有意義生活的方法。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-10",
+    "source": "V1.pdf PDF p.7",
+    "sourceReference": {
+      "file": "V1.pdf",
+      "pdfPages": [
+        7
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "教材將維繫家庭與友儕關係列為建立有意義生活的方法。",
+      "因此答案是「維繫人際關係」。"
+    ],
+    "optionExplanations": {
+      "維繫人際關係": "教材將維繫家庭與友儕關係列為建立有意義生活的方法。",
+      "發揮個人潛能": "這主要指學習及發展能力。",
+      "探索自我": "這主要指認識自身需要及目標。",
+      "拒絕不良行為": "這不是此段所描述的方法。"
+    },
+    "memoryTips": [
+      "教材將維繫家庭與友儕關係列為建立有意義生活的方法。"
+    ],
+    "commonMistakes": [
+      "這主要指學習及發展能力。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-11",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "課本如何界定賭博？",
+    "answer": "以金錢或有價值財物下注，進行有輸贏的遊戲",
+    "options": [
+      "任何免費的桌上遊戲",
+      "所有學校比賽",
+      "以金錢或有價值財物下注，進行有輸贏的遊戲",
+      "所有不涉及下注的運動"
+    ],
+    "explanation": "賭博涉及下注及輸贏，參與者期望獲得彩金。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-11",
+    "source": "V2.pdf PDF p.1",
+    "sourceReference": {
+      "file": "V2.pdf",
+      "pdfPages": [
+        1
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "賭博涉及下注及輸贏，參與者期望獲得彩金。",
+      "因此答案是「以金錢或有價值財物下注，進行有輸贏的遊戲」。"
+    ],
+    "optionExplanations": {
+      "以金錢或有價值財物下注，進行有輸贏的遊戲": "賭博涉及下注及輸贏，參與者期望獲得彩金。",
+      "所有不涉及下注的運動": "沒有下注不符合此定義。",
+      "任何免費的桌上遊戲": "免費遊戲不必然涉及下注。",
+      "所有學校比賽": "學校比賽不必然涉及賭博。"
+    },
+    "memoryTips": [
+      "賭博涉及下注及輸贏，參與者期望獲得彩金。"
+    ],
+    "commonMistakes": [
+      "沒有下注不符合此定義。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-12",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "同學為獲朋友認同而參與賭博，屬哪項成因？",
+    "answer": "朋輩因素",
+    "options": [
+      "生理健康",
+      "朋輩因素",
+      "家庭因素",
+      "科技因素"
+    ],
+    "explanation": "受朋友接納及融入群體的需要影響，屬朋輩因素。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-12",
+    "source": "V2.pdf PDF p.2",
+    "sourceReference": {
+      "file": "V2.pdf",
+      "pdfPages": [
+        2
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "受朋友接納及融入群體的需要影響，屬朋輩因素。",
+      "因此答案是「朋輩因素」。"
+    ],
+    "optionExplanations": {
+      "朋輩因素": "受朋友接納及融入群體的需要影響，屬朋輩因素。",
+      "家庭因素": "題目不是家人影響。",
+      "科技因素": "題目不是網上平台增加機會。",
+      "生理健康": "健康範疇不是此成因。"
+    },
+    "memoryTips": [
+      "受朋友接納及融入群體的需要影響，屬朋輩因素。"
+    ],
+    "commonMistakes": [
+      "題目不是家人影響。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-13",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "青少年從家人身上模仿賭博習慣，屬哪項因素？",
+    "answer": "家庭因素",
+    "options": [
+      "家庭因素",
+      "科技因素",
+      "朋輩因素",
+      "社交健康"
+    ],
+    "explanation": "家人的習慣及示範會影響青少年。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-13",
+    "source": "V2.pdf PDF p.2",
+    "sourceReference": {
+      "file": "V2.pdf",
+      "pdfPages": [
+        2
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "家人的習慣及示範會影響青少年。",
+      "因此答案是「家庭因素」。"
+    ],
+    "optionExplanations": {
+      "家庭因素": "家人的習慣及示範會影響青少年。",
+      "科技因素": "沒有提及科技。",
+      "朋輩因素": "影響者是家人。",
+      "社交健康": "不是教材此處的成因分類。"
+    },
+    "memoryTips": [
+      "家人的習慣及示範會影響青少年。"
+    ],
+    "commonMistakes": [
+      "沒有提及科技。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-14",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "賭博廣告及媒體內容令青少年覺得賭博普遍，屬哪項因素？",
+    "answer": "社會因素",
+    "options": [
+      "家庭因素",
+      "個人因素",
+      "心智健康",
+      "社會因素"
+    ],
+    "explanation": "課本指出媒體充斥賭博資訊可造成社會環境影響。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-14",
+    "source": "V2.pdf PDF p.2",
+    "sourceReference": {
+      "file": "V2.pdf",
+      "pdfPages": [
+        2
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "課本指出媒體充斥賭博資訊可造成社會環境影響。",
+      "因此答案是「社會因素」。"
+    ],
+    "optionExplanations": {
+      "社會因素": "課本指出媒體充斥賭博資訊可造成社會環境影響。",
+      "家庭因素": "沒有提及家人。",
+      "個人因素": "題目重點不是個人尋求刺激。",
+      "心智健康": "不是此處因素分類。"
+    },
+    "memoryTips": [
+      "課本指出媒體充斥賭博資訊可造成社會環境影響。"
+    ],
+    "commonMistakes": [
+      "沒有提及家人。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-15",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "手機應用程式增加青少年接觸賭博的機會，屬哪項因素？",
+    "answer": "科技因素",
+    "options": [
+      "朋輩因素",
+      "情緒健康",
+      "科技因素",
+      "家庭因素"
+    ],
+    "explanation": "教材指出網上平台及手機應用程式增加接觸賭博機會，屬科技因素。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-15",
+    "source": "V2.pdf PDF p.3",
+    "sourceReference": {
+      "file": "V2.pdf",
+      "pdfPages": [
+        3
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "教材指出網上平台及手機應用程式增加接觸賭博機會，屬科技因素。",
+      "因此答案是「科技因素」。"
+    ],
+    "optionExplanations": {
+      "科技因素": "教材指出網上平台及手機應用程式增加接觸賭博機會，屬科技因素。",
+      "家庭因素": "不是家人影響。",
+      "朋輩因素": "不是朋友施壓。",
+      "情緒健康": "不是成因分類。"
+    },
+    "memoryTips": [
+      "教材指出網上平台及手機應用程式增加接觸賭博機會，屬科技因素。"
+    ],
+    "commonMistakes": [
+      "不是家人影響。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-16",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "因賭博而減少溫習時間，反映哪方面的影響？",
+    "answer": "斷送個人前途",
+    "options": [
+      "提高社交技巧",
+      "斷送個人前途",
+      "改善學業",
+      "增強免疫力"
+    ],
+    "explanation": "教材指出沉迷賭博會減少學習時間、影響學業及前途。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-16",
+    "source": "V2.pdf PDF p.3",
+    "sourceReference": {
+      "file": "V2.pdf",
+      "pdfPages": [
+        3
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "教材指出沉迷賭博會減少學習時間、影響學業及前途。",
+      "因此答案是「斷送個人前途」。"
+    ],
+    "optionExplanations": {
+      "斷送個人前途": "教材指出沉迷賭博會減少學習時間、影響學業及前途。",
+      "改善學業": "與情境相反。",
+      "增強免疫力": "沒有此健康益處。",
+      "提高社交技巧": "不能由此推斷社交改善。"
+    },
+    "memoryTips": [
+      "教材指出沉迷賭博會減少學習時間、影響學業及前途。"
+    ],
+    "commonMistakes": [
+      "與情境相反。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-17",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "過度投入社交網站上的人際關係，屬哪類網絡成癮？",
+    "answer": "網絡關係成癮",
+    "options": [
+      "網絡關係成癮",
+      "網絡資訊成癮",
+      "網絡交易成癮",
+      "網絡遊戲成癮"
+    ],
+    "explanation": "教材分類以沉迷的活動判斷；社交網站及即時通訊屬網絡關係。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-17",
+    "source": "V2.pdf PDF p.5",
+    "sourceReference": {
+      "file": "V2.pdf",
+      "pdfPages": [
+        5
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "教材分類以沉迷的活動判斷；社交網站及即時通訊屬網絡關係。",
+      "因此答案是「網絡關係成癮」。"
+    ],
+    "optionExplanations": {
+      "網絡關係成癮": "教材分類以沉迷的活動判斷；社交網站及即時通訊屬網絡關係。",
+      "網絡資訊成癮": "資訊成癮指不斷搜尋資訊。",
+      "網絡交易成癮": "交易成癮指網上購物等。",
+      "網絡遊戲成癮": "遊戲成癮指沉迷網絡遊戲。"
+    },
+    "memoryTips": [
+      "教材分類以沉迷的活動判斷；社交網站及即時通訊屬網絡關係。"
+    ],
+    "commonMistakes": [
+      "資訊成癮指不斷搜尋資訊。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-18",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "沒有學習或工作需要仍不斷搜尋網上資料，屬哪類網絡成癮？",
+    "answer": "網絡資訊成癮",
+    "options": [
+      "網絡關係成癮",
+      "網絡交易成癮",
+      "網絡遊戲成癮",
+      "網絡資訊成癮"
+    ],
+    "explanation": "教材將無需要仍執着搜尋資料歸為網絡資訊成癮。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-18",
+    "source": "V2.pdf PDF p.5",
+    "sourceReference": {
+      "file": "V2.pdf",
+      "pdfPages": [
+        5
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "教材將無需要仍執着搜尋資料歸為網絡資訊成癮。",
+      "因此答案是「網絡資訊成癮」。"
+    ],
+    "optionExplanations": {
+      "網絡資訊成癮": "教材將無需要仍執着搜尋資料歸為網絡資訊成癮。",
+      "網絡關係成癮": "關係成癮重點為網上人際關係。",
+      "網絡交易成癮": "交易成癮重點為交易活動。",
+      "網絡遊戲成癮": "遊戲成癮重點為遊戲。"
+    },
+    "memoryTips": [
+      "教材將無需要仍執着搜尋資料歸為網絡資訊成癮。"
+    ],
+    "commonMistakes": [
+      "關係成癮重點為網上人際關係。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-19",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "沉迷網絡遊戲至忽略日常責任，屬哪類網絡成癮？",
+    "answer": "網絡遊戲成癮",
+    "options": [
+      "網絡交易成癮",
+      "網絡關係成癮",
+      "網絡遊戲成癮",
+      "網絡資訊成癮"
+    ],
+    "explanation": "以網絡遊戲為主要沉迷活動，符合教材分類。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-19",
+    "source": "V2.pdf PDF p.5",
+    "sourceReference": {
+      "file": "V2.pdf",
+      "pdfPages": [
+        5
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "以網絡遊戲為主要沉迷活動，符合教材分類。",
+      "因此答案是「網絡遊戲成癮」。"
+    ],
+    "optionExplanations": {
+      "網絡遊戲成癮": "以網絡遊戲為主要沉迷活動，符合教材分類。",
+      "網絡資訊成癮": "不是搜尋資訊。",
+      "網絡交易成癮": "不是網上交易。",
+      "網絡關係成癮": "不是主要沉迷網上人際關係。"
+    },
+    "memoryTips": [
+      "以網絡遊戲為主要沉迷活動，符合教材分類。"
+    ],
+    "commonMistakes": [
+      "不是搜尋資訊。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-20",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "青少年為獲得網上讚好和認同而長時間上網，反映哪個原因？",
+    "answer": "尋求他人認同",
+    "options": [
+      "均衡飲食",
+      "尋求他人認同",
+      "維持個人衛生",
+      "增強體能"
+    ],
+    "explanation": "教材指出部分青少年透過虛擬世界及社交平台獲取成就感和認同。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-20",
+    "source": "V2.pdf PDF p.6",
+    "sourceReference": {
+      "file": "V2.pdf",
+      "pdfPages": [
+        6
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "教材指出部分青少年透過虛擬世界及社交平台獲取成就感和認同。",
+      "因此答案是「尋求他人認同」。"
+    ],
+    "optionExplanations": {
+      "尋求他人認同": "教材指出部分青少年透過虛擬世界及社交平台獲取成就感和認同。",
+      "維持個人衛生": "與衛生無關。",
+      "增強體能": "不是運動活動。",
+      "均衡飲食": "不是飲食問題。"
+    },
+    "memoryTips": [
+      "教材指出部分青少年透過虛擬世界及社交平台獲取成就感和認同。"
+    ],
+    "commonMistakes": [
+      "與衛生無關。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-21",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "因網上遊戲畫面及刺激玩法而沉迷，反映哪個原因？",
+    "answer": "滿足刺激享樂",
+    "options": [
+      "滿足刺激享樂",
+      "維持生活規律",
+      "發揮社區服務",
+      "改善個人衛生"
+    ],
+    "explanation": "教材把網絡娛樂的吸引力及刺激感列為沉迷原因。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-21",
+    "source": "V2.pdf PDF p.6",
+    "sourceReference": {
+      "file": "V2.pdf",
+      "pdfPages": [
+        6
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "教材把網絡娛樂的吸引力及刺激感列為沉迷原因。",
+      "因此答案是「滿足刺激享樂」。"
+    ],
+    "optionExplanations": {
+      "滿足刺激享樂": "教材把網絡娛樂的吸引力及刺激感列為沉迷原因。",
+      "維持生活規律": "沉迷可能打亂作息。",
+      "發揮社區服務": "並非志願服務。",
+      "改善個人衛生": "與衛生無關。"
+    },
+    "memoryTips": [
+      "教材把網絡娛樂的吸引力及刺激感列為沉迷原因。"
+    ],
+    "commonMistakes": [
+      "沉迷可能打亂作息。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-22",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "長時間在虛擬世界扮演另一身份，以致難以正確認識自己，反映哪項影響？",
+    "answer": "混淆虛擬與現實",
+    "options": [
+      "改善體能",
+      "提高睡眠質素",
+      "維持均衡飲食",
+      "混淆虛擬與現實"
+    ],
+    "explanation": "教材指出沉迷虛擬身份可令青少年身份混亂。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-22",
+    "source": "V2.pdf PDF p.7",
+    "sourceReference": {
+      "file": "V2.pdf",
+      "pdfPages": [
+        7
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "教材指出沉迷虛擬身份可令青少年身份混亂。",
+      "因此答案是「混淆虛擬與現實」。"
+    ],
+    "optionExplanations": {
+      "混淆虛擬與現實": "教材指出沉迷虛擬身份可令青少年身份混亂。",
+      "改善體能": "並非體能改善。",
+      "提高睡眠質素": "長時間上網可能影響睡眠。",
+      "維持均衡飲食": "沒有飲食方面的證據。"
+    },
+    "memoryTips": [
+      "教材指出沉迷虛擬身份可令青少年身份混亂。"
+    ],
+    "commonMistakes": [
+      "並非體能改善。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-23",
+    "subject": "ces",
+    "level": 1,
+    "type": "multiple-choice",
+    "question": "沉迷網上購物和遊戲付費，最直接可能帶來哪項影響？",
+    "answer": "經濟困難",
+    "options": [
+      "改善睡眠",
+      "改善學業",
+      "經濟困難",
+      "必然增加儲蓄"
+    ],
+    "explanation": "教材指出過度消費可導致經濟困難。",
+    "topic": "2.1 跨越成長挑戰",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-23",
+    "source": "V2.pdf PDF p.8",
+    "sourceReference": {
+      "file": "V2.pdf",
+      "pdfPages": [
+        8
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "教材指出過度消費可導致經濟困難。",
+      "因此答案是「經濟困難」。"
+    ],
+    "optionExplanations": {
+      "經濟困難": "教材指出過度消費可導致經濟困難。",
+      "必然增加儲蓄": "過度花費會減少儲蓄。",
+      "改善睡眠": "不是此情境的直接影響。",
+      "改善學業": "沒有學習改善的證據。"
+    },
+    "memoryTips": [
+      "教材指出過度消費可導致經濟困難。"
+    ],
+    "commonMistakes": [
+      "過度花費會減少儲蓄。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-24",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按教材分類，保障和平及安全利用核能屬哪個安全領域？",
+    "answer": "核安全",
+    "options": [
+      "金融安全",
+      "核安全",
+      "糧食安全",
+      "太空安全"
+    ],
+    "explanation": "教材將和平、安全使用核能及防範核事故歸入核安全。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-24",
+    "source": "V5.pdf PDF p.1",
+    "sourceReference": {
+      "file": "V5.pdf",
+      "pdfPages": [
+        1
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "教材將和平、安全使用核能及防範核事故歸入核安全。",
+      "因此答案是「核安全」。"
+    ],
+    "optionExplanations": {
+      "核安全": "教材將和平、安全使用核能及防範核事故歸入核安全。",
+      "糧食安全": "糧食安全涉及食物供應。",
+      "太空安全": "太空安全涉及外太空活動。",
+      "金融安全": "金融安全涉及金融體系。"
+    },
+    "memoryTips": [
+      "教材將和平、安全使用核能及防範核事故歸入核安全。"
+    ],
+    "commonMistakes": [
+      "糧食安全涉及食物供應。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-25",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按教材分類，防範重大傳染病及生物危害屬哪個領域？",
+    "answer": "生物安全",
+    "options": [
+      "生物安全",
+      "金融安全",
+      "太空安全",
+      "糧食安全"
+    ],
+    "explanation": "教材以防範重大傳染病和生物危害說明生物安全。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-25",
+    "source": "V5.pdf PDF p.1",
+    "sourceReference": {
+      "file": "V5.pdf",
+      "pdfPages": [
+        1
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "教材以防範重大傳染病和生物危害說明生物安全。",
+      "因此答案是「生物安全」。"
+    ],
+    "optionExplanations": {
+      "生物安全": "教材以防範重大傳染病和生物危害說明生物安全。",
+      "金融安全": "金融安全涉及金融運作。",
+      "太空安全": "太空安全涉及外太空活動。",
+      "糧食安全": "糧食安全涉及糧食供應。"
+    },
+    "memoryTips": [
+      "教材以防範重大傳染病和生物危害說明生物安全。"
+    ],
+    "commonMistakes": [
+      "金融安全涉及金融運作。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-26",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按教材分類，防範人工智能濫用及相關風險屬哪個領域？",
+    "answer": "人工智能安全",
+    "options": [
+      "核安全",
+      "糧食安全",
+      "資源安全",
+      "人工智能安全"
+    ],
+    "explanation": "教材將人工智能的安全發展和風險列為人工智能安全。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-26",
+    "source": "V5.pdf PDF p.1",
+    "sourceReference": {
+      "file": "V5.pdf",
+      "pdfPages": [
+        1
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "教材將人工智能的安全發展和風險列為人工智能安全。",
+      "因此答案是「人工智能安全」。"
+    ],
+    "optionExplanations": {
+      "人工智能安全": "教材將人工智能的安全發展和風險列為人工智能安全。",
+      "核安全": "核安全涉及核能。",
+      "糧食安全": "糧食安全涉及食物供應。",
+      "資源安全": "資源安全涉及資源供應。"
+    },
+    "memoryTips": [
+      "教材將人工智能的安全發展和風險列為人工智能安全。"
+    ],
+    "commonMistakes": [
+      "核安全涉及核能。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-27",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "教材指出哪個機構負責統籌協調涉及國家安全的事務？",
+    "answer": "中央國家安全委員會",
+    "options": [
+      "香港終審法院",
+      "香港立法會",
+      "中央國家安全委員會",
+      "香港區議會"
+    ],
+    "explanation": "按課本文字，中央國家安全委員會負責統籌及協調國家安全事務。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-27",
+    "source": "V5.pdf PDF p.2",
+    "sourceReference": {
+      "file": "V5.pdf",
+      "pdfPages": [
+        2
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "按課本文字，中央國家安全委員會負責統籌及協調國家安全事務。",
+      "因此答案是「中央國家安全委員會」。"
+    ],
+    "optionExplanations": {
+      "中央國家安全委員會": "按課本文字，中央國家安全委員會負責統籌及協調國家安全事務。",
+      "香港區議會": "區議會屬地區組織。",
+      "香港終審法院": "法院負責司法審判。",
+      "香港立法會": "立法會負責特區立法等職能。"
+    },
+    "memoryTips": [
+      "按課本文字，中央國家安全委員會負責統籌及協調國家安全事務。"
+    ],
+    "commonMistakes": [
+      "區議會屬地區組織。"
+    ],
+    "relatedPracticeIds": []
+  },
+  {
+    "id": "ces-review-20261207-28",
+    "subject": "ces",
+    "level": 2,
+    "type": "multiple-choice",
+    "question": "按課本，維護國家安全的重要性分為哪三項？",
+    "answer": "維護人民利益、控制當前風險、保障持續發展",
+    "options": [
+      "只管理醫院、只管理圖書館、只管理公園",
+      "維護人民利益、控制當前風險、保障持續發展",
+      "只增加收入、只增加人口、只增加土地",
+      "只管理交通、只管理學校、只管理體育"
+    ],
+    "explanation": "教材三個小標題分別為維護人民利益、控制當前風險及保障持續發展。",
+    "topic": "2.2 香港特區的管治",
+    "difficulty": "理解",
+    "knowledgeId": "ces-review-20261207-28",
+    "source": "V5.pdf PDF p.4",
+    "sourceReference": {
+      "file": "V5.pdf",
+      "pdfPages": [
+        4
+      ]
+    },
+    "verificationStatus": "source page reviewed; original item",
+    "stepByStepExplanation": [
+      "教材三個小標題分別為維護人民利益、控制當前風險及保障持續發展。",
+      "因此答案是「維護人民利益、控制當前風險、保障持續發展」。"
+    ],
+    "optionExplanations": {
+      "維護人民利益、控制當前風險、保障持續發展": "教材三個小標題分別為維護人民利益、控制當前風險及保障持續發展。",
+      "只增加收入、只增加人口、只增加土地": "不是教材三項分類。",
+      "只管理交通、只管理學校、只管理體育": "只列個別公共服務，非教材分類。",
+      "只管理醫院、只管理圖書館、只管理公園": "只列個別設施，非教材分類。"
+    },
+    "memoryTips": [
+      "教材三個小標題分別為維護人民利益、控制當前風險及保障持續發展。"
+    ],
+    "commonMistakes": [
+      "不是教材三項分類。"
     ],
     "relatedPracticeIds": []
   }
