@@ -1,0 +1,2656 @@
+{
+  "status": "partial; all 31 PDF pages visually inspected; atomic coverage not certified",
+  "sourcePages": {
+    "Unit.pdf": 24,
+    "19.4.pdf": 7
+  },
+  "missingPage": "Printed textbook page 136 (section 19.6 introduction) absent from uploaded sequence; practice on printed pp137–139 supports purpose/result patterns.",
+  "questions": [
+    {
+      "id": "eng-audit-senses",
+      "subject": "english",
+      "level": 1,
+      "type": "multiple-choice",
+      "question": "The soup ___ delicious. (Choose the form for a state of taste.)",
+      "answer": "tastes",
+      "options": [
+        "tastes",
+        "is tasting",
+        "taste",
+        "are tasting"
+      ],
+      "explanation": "描述味道的感官動詞 taste 通常用現在簡單式；主語 soup 是單數。",
+      "topic": "Tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-senses",
+      "source": "Unit.pdf PDF p.1",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "描述味道的感官動詞 taste 通常用現在簡單式；主語 soup 是單數。",
+        "因此答案是 tastes。"
+      ],
+      "optionExplanations": {
+        "tastes": "描述味道的感官動詞 taste 通常用現在簡單式；主語 soup 是單數。",
+        "is tasting": "此句描述味道而非正在品嚐的動作。",
+        "taste": "單數主語需要 -s。",
+        "are tasting": "主語不是複數。"
+      },
+      "memoryTips": [
+        "感官狀態用 present simple。"
+      ],
+      "commonMistakes": [
+        "此句描述味道而非正在品嚐的動作。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "She ___ a strange smell. (notice/noticing)",
+          "answer": "notices"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-have-action",
+      "subject": "english",
+      "level": 1,
+      "type": "multiple-choice",
+      "question": "Look at Ben! He ___ lunch right now.",
+      "answer": "is having",
+      "options": [
+        "has",
+        "have",
+        "had",
+        "is having"
+      ],
+      "explanation": "have 表示吃飯等正在進行的動作時，可用現在進行式。",
+      "topic": "Tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-have-action",
+      "source": "Unit.pdf PDF p.1",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "have 表示吃飯等正在進行的動作時，可用現在進行式。",
+        "因此答案是 is having。"
+      ],
+      "optionExplanations": {
+        "is having": "have 表示吃飯等正在進行的動作時，可用現在進行式。",
+        "has": "has 表示一般情況，未突出正在吃飯。",
+        "have": "主語 he 不配 have。",
+        "had": "had 是過去式。"
+      },
+      "memoryTips": [
+        "have 表示動作可用 continuous。"
+      ],
+      "commonMistakes": [
+        "has 表示一般情況，未突出正在吃飯。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "Mum ___ a cup of tea right now. (have)",
+          "answer": "is having"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-when-short",
+      "subject": "english",
+      "level": 1,
+      "type": "multiple-choice",
+      "question": "I was reading when the doorbell ___.",
+      "answer": "rang",
+      "options": [
+        "rings",
+        "has rung",
+        "rang",
+        "was ringing"
+      ],
+      "explanation": "when 引出突然發生的較短過去動作，使用 past simple。",
+      "topic": "Tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-when-short",
+      "source": "Unit.pdf PDF p.2",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          2
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "when 引出突然發生的較短過去動作，使用 past simple。",
+        "因此答案是 rang。"
+      ],
+      "optionExplanations": {
+        "rang": "when 引出突然發生的較短過去動作，使用 past simple。",
+        "was ringing": "此處鈴聲是打斷閱讀的短動作，非持續背景。",
+        "rings": "rings 是現在式。",
+        "has rung": "has rung 未配合指定過去情境。"
+      },
+      "memoryTips": [
+        "長動作 was/were + ing；短動作 past simple。"
+      ],
+      "commonMistakes": [
+        "此處鈴聲是打斷閱讀的短動作，非持續背景。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "We were sleeping when the alarm ___. (ring)",
+          "answer": "rang"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-will-decision",
+      "subject": "english",
+      "level": 1,
+      "type": "multiple-choice",
+      "question": "At the counter: ‘I've just made up my mind. I ___ the chicken sandwich, please.’",
+      "answer": "will have",
+      "options": [
+        "was having",
+        "will have",
+        "had",
+        "have had"
+      ],
+      "explanation": "說話當刻才決定，用 will + 原形。",
+      "topic": "Tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-will-decision",
+      "source": "Unit.pdf PDF p.2",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          2
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "說話當刻才決定，用 will + 原形。",
+        "因此答案是 will have。"
+      ],
+      "optionExplanations": {
+        "will have": "說話當刻才決定，用 will + 原形。",
+        "had": "had 表示過去。",
+        "have had": "have had 表示已發生的動作。",
+        "was having": "was having 是過去進行式。"
+      },
+      "memoryTips": [
+        "即時決定用 will。"
+      ],
+      "commonMistakes": [
+        "had 表示過去。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "‘I've just decided. I ___ the blue one.’ (take)",
+          "answer": "will take"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-will-offer",
+      "subject": "english",
+      "level": 1,
+      "type": "multiple-choice",
+      "question": "‘These bags are heavy.’ ‘Don't worry. I ___ them for you.’",
+      "answer": "will carry",
+      "options": [
+        "will carry",
+        "carried",
+        "have carried",
+        "was carrying"
+      ],
+      "explanation": "主動提出幫忙時，使用 will + 原形表示 offer。",
+      "topic": "Tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-will-offer",
+      "source": "Unit.pdf PDF p.2",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          2
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "主動提出幫忙時，使用 will + 原形表示 offer。",
+        "因此答案是 will carry。"
+      ],
+      "optionExplanations": {
+        "will carry": "主動提出幫忙時，使用 will + 原形表示 offer。",
+        "carried": "carried 是過去式。",
+        "have carried": "have carried 表示已經做過。",
+        "was carrying": "was carrying 描述過去正在做的事。"
+      },
+      "memoryTips": [
+        "will 可用於 offer、promise、prediction。"
+      ],
+      "commonMistakes": [
+        "carried 是過去式。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "‘You look tired. I ___ the dishes for you.’ (wash)",
+          "answer": "will wash"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-instruction",
+      "subject": "english",
+      "level": 1,
+      "type": "multiple-choice",
+      "question": "To get to the library, you ___ left at the next junction. (Giving directions.)",
+      "answer": "turn",
+      "options": [
+        "turned",
+        "have turned",
+        "were turning",
+        "turn"
+      ],
+      "explanation": "給予路線指示可用現在簡單式。",
+      "topic": "Tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-instruction",
+      "source": "Unit.pdf PDF p.4",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          4
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "給予路線指示可用現在簡單式。",
+        "因此答案是 turn。"
+      ],
+      "optionExplanations": {
+        "turn": "給予路線指示可用現在簡單式。",
+        "turned": "turned 是過去式。",
+        "have turned": "have turned 表示過去動作與現在相關。",
+        "were turning": "were turning 是過去進行式。"
+      },
+      "memoryTips": [
+        "Present simple 可表示 instructions。"
+      ],
+      "commonMistakes": [
+        "turned 是過去式。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "To reach the station, you ___ straight ahead. (go)",
+          "answer": "go"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-until",
+      "subject": "english",
+      "level": 1,
+      "type": "multiple-choice",
+      "question": "Please stay here until your dad ___.",
+      "answer": "arrives",
+      "options": [
+        "arrived",
+        "would arrive",
+        "arrives",
+        "will arrive"
+      ],
+      "explanation": "until 引出的未來時間子句用現在簡單式，主語 dad 單數加 -s。",
+      "topic": "Tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-until",
+      "source": "Unit.pdf PDF p.4",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          4
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "until 引出的未來時間子句用現在簡單式，主語 dad 單數加 -s。",
+        "因此答案是 arrives。"
+      ],
+      "optionExplanations": {
+        "arrives": "until 引出的未來時間子句用現在簡單式，主語 dad 單數加 -s。",
+        "will arrive": "未來時間子句一般不用 will。",
+        "arrived": "此處尚未發生，不用過去式。",
+        "would arrive": "would 未配合此時間子句。"
+      },
+      "memoryTips": [
+        "when/before/after/until + present simple 表未來。"
+      ],
+      "commonMistakes": [
+        "未來時間子句一般不用 will。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "I will wait until she ___. (return)",
+          "answer": "returns"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-before",
+      "subject": "english",
+      "level": 1,
+      "type": "multiple-choice",
+      "question": "I'll check the address before I ___ home tomorrow.",
+      "answer": "leave",
+      "options": [
+        "had left",
+        "leave",
+        "will leave",
+        "left"
+      ],
+      "explanation": "before 引出未來時間子句，使用現在簡單式。",
+      "topic": "Tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-before",
+      "source": "Unit.pdf PDF p.4",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          4
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "before 引出未來時間子句，使用現在簡單式。",
+        "因此答案是 leave。"
+      ],
+      "optionExplanations": {
+        "leave": "before 引出未來時間子句，使用現在簡單式。",
+        "will leave": "will 不用於此時間子句。",
+        "left": "left 是過去式。",
+        "had left": "had left 表示較早過去。"
+      },
+      "memoryTips": [
+        "主句 will，時間子句 present simple。"
+      ],
+      "commonMistakes": [
+        "will 不用於此時間子句。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "We will eat before we ___. (go)",
+          "answer": "go"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-imminent",
+      "subject": "english",
+      "level": 1,
+      "type": "multiple-choice",
+      "question": "‘Are you ready?’ ‘Yes, I ___ now.’ (An action about to begin.)",
+      "answer": "am leaving",
+      "options": [
+        "am leaving",
+        "left",
+        "had left",
+        "have left"
+      ],
+      "explanation": "現在進行式可表示正在開始的動作。",
+      "topic": "Tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-imminent",
+      "source": "Unit.pdf PDF p.4",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          4
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "現在進行式可表示正在開始的動作。",
+        "因此答案是 am leaving。"
+      ],
+      "optionExplanations": {
+        "am leaving": "現在進行式可表示正在開始的動作。",
+        "left": "left 表示已經離開。",
+        "had left": "had left 須有較後的過去時間。",
+        "have left": "have left 表示已經離開。"
+      },
+      "memoryTips": [
+        "Present continuous 可表示即將開始的動作。"
+      ],
+      "commonMistakes": [
+        "left 表示已經離開。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "‘Wait! I ___ downstairs now.’ (come)",
+          "answer": "am coming"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-news",
+      "subject": "english",
+      "level": 2,
+      "type": "multiple-choice",
+      "question": "Breaking news: A fire ___ at the shopping centre. Details are not yet available.",
+      "answer": "has broken out",
+      "options": [
+        "breaks out",
+        "was breaking out",
+        "had broken out",
+        "has broken out"
+      ],
+      "explanation": "新消息、沒有指定過去時間，使用現在完成式。",
+      "topic": "Perfect tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-news",
+      "source": "Unit.pdf PDF p.7",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          7
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "新消息、沒有指定過去時間，使用現在完成式。",
+        "因此答案是 has broken out。"
+      ],
+      "optionExplanations": {
+        "has broken out": "新消息、沒有指定過去時間，使用現在完成式。",
+        "breaks out": "breaks out 表一般情況。",
+        "was breaking out": "was breaking out 需要過去背景。",
+        "had broken out": "had broken out 需要較後過去參照點。"
+      },
+      "memoryTips": [
+        "Present perfect 可引入新消息。"
+      ],
+      "commonMistakes": [
+        "breaks out 表一般情況。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "News just in: The police ___ the suspect. (arrest)",
+          "answer": "have arrested"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-unspecified",
+      "subject": "english",
+      "level": 2,
+      "type": "multiple-choice",
+      "question": "I ___ that author’s novel before, but I cannot remember when.",
+      "answer": "have read",
+      "options": [
+        "am reading",
+        "had read",
+        "have read",
+        "readed"
+      ],
+      "explanation": "before 表示未指定時間的過去經驗，使用現在完成式；read 的過去分詞仍拼作 read。",
+      "topic": "Perfect tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-unspecified",
+      "source": "Unit.pdf PDF p.7",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          7
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "before 表示未指定時間的過去經驗，使用現在完成式；read 的過去分詞仍拼作 read。",
+        "因此答案是 have read。"
+      ],
+      "optionExplanations": {
+        "have read": "before 表示未指定時間的過去經驗，使用現在完成式；read 的過去分詞仍拼作 read。",
+        "readed": "readed 不是正確詞形。",
+        "am reading": "am reading 表現在正在讀。",
+        "had read": "had read 缺少較後的過去參照點。"
+      },
+      "memoryTips": [
+        "have/has + past participle。"
+      ],
+      "commonMistakes": [
+        "readed 不是正確詞形。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "I ___ this museum before. (visit)",
+          "answer": "have visited"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-negative",
+      "subject": "english",
+      "level": 2,
+      "type": "multiple-choice",
+      "question": "Tom ___ the email yet, so I am still waiting.",
+      "answer": "has not sent",
+      "options": [
+        "is not send",
+        "has not sent",
+        "have not sent",
+        "did not sent"
+      ],
+      "explanation": "yet 配合仍未完成的動作；Tom 單數用 has not + sent。",
+      "topic": "Perfect tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-negative",
+      "source": "Unit.pdf PDF p.7",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          7
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "yet 配合仍未完成的動作；Tom 單數用 has not + sent。",
+        "因此答案是 has not sent。"
+      ],
+      "optionExplanations": {
+        "has not sent": "yet 配合仍未完成的動作；Tom 單數用 has not + sent。",
+        "have not sent": "Tom 是第三身單數。",
+        "did not sent": "did 後應接 send，不是 sent。",
+        "is not send": "is not 後不能直接接 send。"
+      },
+      "memoryTips": [
+        "hasn't + past participle + yet。"
+      ],
+      "commonMistakes": [
+        "Tom 是第三身單數。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "She ___ her project yet. (not finish)",
+          "answer": "has not finished"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-participle-written",
+      "subject": "english",
+      "level": 2,
+      "type": "multiple-choice",
+      "question": "Choose the correct past participle: write → wrote → ___.",
+      "answer": "written",
+      "options": [
+        "written",
+        "wrote",
+        "writed",
+        "writing"
+      ],
+      "explanation": "write 是不規則動詞，其過去分詞為 written。",
+      "topic": "Perfect tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-participle-written",
+      "source": "Unit.pdf PDF p.8",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          8
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "write 是不規則動詞，其過去分詞為 written。",
+        "因此答案是 written。"
+      ],
+      "optionExplanations": {
+        "written": "write 是不規則動詞，其過去分詞為 written。",
+        "wrote": "wrote 是過去式。",
+        "writed": "writed 不是正確詞形。",
+        "writing": "writing 是 -ing 形式。"
+      },
+      "memoryTips": [
+        "write–wrote–written。"
+      ],
+      "commonMistakes": [
+        "wrote 是過去式。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "Choose the past participle of forget.",
+          "answer": "forgotten"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-participle-caught",
+      "subject": "english",
+      "level": 2,
+      "type": "multiple-choice",
+      "question": "The goalkeeper has ___ the ball. (catch)",
+      "answer": "caught",
+      "options": [
+        "catched",
+        "catch",
+        "catching",
+        "caught"
+      ],
+      "explanation": "has 後接過去分詞；catch 的過去分詞是 caught。",
+      "topic": "Perfect tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-participle-caught",
+      "source": "Unit.pdf PDF p.8",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          8
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "has 後接過去分詞；catch 的過去分詞是 caught。",
+        "因此答案是 caught。"
+      ],
+      "optionExplanations": {
+        "caught": "has 後接過去分詞；catch 的過去分詞是 caught。",
+        "catched": "catched 不是正確詞形。",
+        "catch": "catch 是原形。",
+        "catching": "catching 是現在分詞。"
+      },
+      "memoryTips": [
+        "catch–caught–caught。"
+      ],
+      "commonMistakes": [
+        "catched 不是正確詞形。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "She has ___ the way. (forget)",
+          "answer": "forgotten"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-participle-preferred",
+      "subject": "english",
+      "level": 2,
+      "type": "multiple-choice",
+      "question": "Choose the correct past participle of prefer.",
+      "answer": "preferred",
+      "options": [
+        "preferring",
+        "prefer",
+        "preferred",
+        "prefered"
+      ],
+      "explanation": "prefer 的過去分詞須雙寫最後的 r，再加 -ed。",
+      "topic": "Perfect tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-participle-preferred",
+      "source": "Unit.pdf PDF p.8",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          8
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "prefer 的過去分詞須雙寫最後的 r，再加 -ed。",
+        "因此答案是 preferred。"
+      ],
+      "optionExplanations": {
+        "preferred": "prefer 的過去分詞須雙寫最後的 r，再加 -ed。",
+        "prefered": "少了一個 r。",
+        "preferring": "preferring 是 -ing 形式。",
+        "prefer": "prefer 是原形。"
+      },
+      "memoryTips": [
+        "prefer → preferred；study → studied。"
+      ],
+      "commonMistakes": [
+        "少了一個 r。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "Choose the past participle of study.",
+          "answer": "studied"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-since-event",
+      "subject": "english",
+      "level": 2,
+      "type": "multiple-choice",
+      "question": "We have been friends since we ___ primary school.",
+      "answer": "left",
+      "options": [
+        "will leave",
+        "left",
+        "have leave",
+        "leaving"
+      ],
+      "explanation": "since 後可接表示過去起點的事件子句，使用 past simple。",
+      "topic": "Perfect tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-since-event",
+      "source": "Unit.pdf PDF p.8",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          8
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "since 後可接表示過去起點的事件子句，使用 past simple。",
+        "因此答案是 left。"
+      ],
+      "optionExplanations": {
+        "left": "since 後可接表示過去起點的事件子句，使用 past simple。",
+        "have leave": "have leave 詞形錯誤。",
+        "leaving": "leaving 不能獨立作此子句謂語。",
+        "will leave": "will leave 表未來，並非已發生的起點。"
+      },
+      "memoryTips": [
+        "since + 時間點或過去事件。"
+      ],
+      "commonMistakes": [
+        "have leave 詞形錯誤。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "I have lived here since I ___ school. (start)",
+          "answer": "started"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-after-order",
+      "subject": "english",
+      "level": 2,
+      "type": "multiple-choice",
+      "question": "After she ___ her essay, she handed it to the teacher. (Emphasise the earlier action.)",
+      "answer": "had finished",
+      "options": [
+        "had finished",
+        "has finished",
+        "finishes",
+        "is finishing"
+      ],
+      "explanation": "完成作文是交作文之前的過去動作，用 had + past participle 強調先後。",
+      "topic": "Perfect tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-after-order",
+      "source": "Unit.pdf PDF p.9",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          9
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "完成作文是交作文之前的過去動作，用 had + past participle 強調先後。",
+        "因此答案是 had finished。"
+      ],
+      "optionExplanations": {
+        "had finished": "完成作文是交作文之前的過去動作，用 had + past participle 強調先後。",
+        "has finished": "has finished 連繫現在。",
+        "finishes": "finishes 是現在式。",
+        "is finishing": "is finishing 描述現在進行。"
+      },
+      "memoryTips": [
+        "較早過去：had done；較後：did。"
+      ],
+      "commonMistakes": [
+        "has finished 連繫現在。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "After we ___ dinner, we went out. (finish)",
+          "answer": "had finished"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-finished-time",
+      "subject": "english",
+      "level": 2,
+      "type": "multiple-choice",
+      "question": "She ___ the report at 3 p.m. yesterday.",
+      "answer": "completed",
+      "options": [
+        "has completed",
+        "completes",
+        "is completing",
+        "completed"
+      ],
+      "explanation": "yesterday at 3 p.m. 是已結束的指定過去時間，用 past simple。",
+      "topic": "Perfect tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-finished-time",
+      "source": "Unit.pdf PDF p.11",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          11
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "yesterday at 3 p.m. 是已結束的指定過去時間，用 past simple。",
+        "因此答案是 completed。"
+      ],
+      "optionExplanations": {
+        "completed": "yesterday at 3 p.m. 是已結束的指定過去時間，用 past simple。",
+        "has completed": "現在完成式一般不與已結束的指定過去時間連用。",
+        "completes": "completes 是現在簡單式。",
+        "is completing": "is completing 是現在進行式。"
+      },
+      "memoryTips": [
+        "last/yesterday/ago + past simple。"
+      ],
+      "commonMistakes": [
+        "現在完成式一般不與已結束的指定過去時間連用。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "We ___ the match two days ago. (win)",
+          "answer": "won"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-gone-now",
+      "subject": "english",
+      "level": 2,
+      "type": "multiple-choice",
+      "question": "Leo is not at home now. He ___ to the library.",
+      "answer": "has gone",
+      "options": [
+        "goes",
+        "was going",
+        "has gone",
+        "had gone"
+      ],
+      "explanation": "has gone 表示去了某處，目前未回來；句子以 now 為參照。",
+      "topic": "Perfect tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-gone-now",
+      "source": "Unit.pdf PDF p.12",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          12
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "has gone 表示去了某處，目前未回來；句子以 now 為參照。",
+        "因此答案是 has gone。"
+      ],
+      "optionExplanations": {
+        "has gone": "has gone 表示去了某處，目前未回來；句子以 now 為參照。",
+        "had gone": "had gone 以過去時間為參照。",
+        "goes": "goes 表習慣。",
+        "was going": "was going 是過去進行。"
+      },
+      "memoryTips": [
+        "has gone：目前不在；had gone：較早的過去。"
+      ],
+      "commonMistakes": [
+        "had gone 以過去時間為參照。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "Mia is not here now. She ___ to the shop. (go)",
+          "answer": "has gone"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-gone-past",
+      "subject": "english",
+      "level": 2,
+      "type": "multiple-choice",
+      "question": "When I called Leo yesterday, he was not at home. He ___ to the library.",
+      "answer": "had gone",
+      "options": [
+        "is going",
+        "had gone",
+        "has gone",
+        "goes"
+      ],
+      "explanation": "到圖書館發生在昨天打電話之前，因此使用 past perfect。",
+      "topic": "Perfect tenses",
+      "difficulty": "理解",
+      "knowledgeId": "eng-gone-past",
+      "source": "Unit.pdf PDF p.12",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          12
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "到圖書館發生在昨天打電話之前，因此使用 past perfect。",
+        "因此答案是 had gone。"
+      ],
+      "optionExplanations": {
+        "had gone": "到圖書館發生在昨天打電話之前，因此使用 past perfect。",
+        "has gone": "has gone 以現在為參照。",
+        "goes": "goes 表習慣。",
+        "is going": "is going 是現在進行式。"
+      },
+      "memoryTips": [
+        "先找時間參照點，再決定 has/had。"
+      ],
+      "commonMistakes": [
+        "has gone 以現在為參照。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "When I arrived yesterday, they ___ home. (go)",
+          "answer": "had gone"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-clause-order",
+      "subject": "english",
+      "level": 3,
+      "type": "multiple-choice",
+      "question": "Which sentence uses the comma correctly?",
+      "answer": "If you are tired, take a break.",
+      "options": [
+        "If you are tired, take a break.",
+        "Take a break, if you are tired.",
+        "If, you are tired take a break.",
+        "If you are tired take, a break."
+      ],
+      "explanation": "if-clause 放在句首時，與主句之間用逗號。",
+      "topic": "Conditionals",
+      "difficulty": "理解",
+      "knowledgeId": "eng-clause-order",
+      "source": "Unit.pdf PDF p.15",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          15
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "if-clause 放在句首時，與主句之間用逗號。",
+        "因此答案是 If you are tired, take a break.。"
+      ],
+      "optionExplanations": {
+        "If you are tired, take a break.": "if-clause 放在句首時，與主句之間用逗號。",
+        "Take a break, if you are tired.": "主句在前通常不用逗號，教材要求此規則。",
+        "If, you are tired take a break.": "逗號不能分隔 if 與其主語。",
+        "If you are tired take, a break.": "逗號不能分隔 take 與 a break。"
+      },
+      "memoryTips": [
+        "If-clause 在前：逗號；主句在前：通常無逗號。"
+      ],
+      "commonMistakes": [
+        "主句在前通常不用逗號，教材要求此規則。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "Punctuate: If it rains we will stay in.",
+          "answer": "If it rains, we will stay in."
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-zero-predictable",
+      "subject": "english",
+      "level": 3,
+      "type": "multiple-choice",
+      "question": "Which sentence describes a general rule (Type 0)?",
+      "answer": "When the signal drops, the device disconnects.",
+      "options": [
+        "If I win tomorrow, I will celebrate.",
+        "If I were rich, I would travel.",
+        "If she came tomorrow, I would meet her.",
+        "When the signal drops, the device disconnects."
+      ],
+      "explanation": "Type 0 可用 when + present simple，主句也是 present simple，表示可預測的一般情況。",
+      "topic": "Conditionals",
+      "difficulty": "理解",
+      "knowledgeId": "eng-zero-predictable",
+      "source": "Unit.pdf PDF p.15",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          15
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "Type 0 可用 when + present simple，主句也是 present simple，表示可預測的一般情況。",
+        "因此答案是 When the signal drops, the device disconnects.。"
+      ],
+      "optionExplanations": {
+        "When the signal drops, the device disconnects.": "Type 0 可用 when + present simple，主句也是 present simple，表示可預測的一般情況。",
+        "If I win tomorrow, I will celebrate.": "這是 Type 1。",
+        "If I were rich, I would travel.": "這是 Type 2。",
+        "If she came tomorrow, I would meet her.": "這是 Type 2 假設。"
+      },
+      "memoryTips": [
+        "Type 0: present simple + present simple。"
+      ],
+      "commonMistakes": [
+        "這是 Type 1。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "Complete: When the correct password is entered, the screen ___. (unlock)",
+          "answer": "unlocks"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-unless-logic",
+      "subject": "english",
+      "level": 3,
+      "type": "multiple-choice",
+      "question": "Which sentence means ‘If you do not wear a helmet, you will not be allowed to ride’?",
+      "answer": "Unless you wear a helmet, you will not be allowed to ride.",
+      "options": [
+        "Unless you wear a helmet, you will be allowed to ride.",
+        "If you wear a helmet, you will not be allowed to ride.",
+        "Unless you wear a helmet, you will not be allowed to ride.",
+        "Unless you do not wear a helmet, you will not be allowed to ride."
+      ],
+      "explanation": "unless 等於 if ... not，替換時保留主句否定。",
+      "topic": "Conditionals",
+      "difficulty": "理解",
+      "knowledgeId": "eng-unless-logic",
+      "source": "Unit.pdf PDF p.16",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          16
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "unless 等於 if ... not，替換時保留主句否定。",
+        "因此答案是 Unless you wear a helmet, you will not be allowed to ride.。"
+      ],
+      "optionExplanations": {
+        "Unless you wear a helmet, you will not be allowed to ride.": "unless 等於 if ... not，替換時保留主句否定。",
+        "Unless you do not wear a helmet, you will not be allowed to ride.": "重複使用否定，意思反轉。",
+        "Unless you wear a helmet, you will be allowed to ride.": "主句否定被移除。",
+        "If you wear a helmet, you will not be allowed to ride.": "條件相反。"
+      },
+      "memoryTips": [
+        "unless = if ... not，留意整句意思。"
+      ],
+      "commonMistakes": [
+        "重複使用否定，意思反轉。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "Rewrite: If you do not practise, you will not improve.",
+          "answer": "Unless you practise, you will not improve."
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-type2-question",
+      "subject": "english",
+      "level": 3,
+      "type": "multiple-choice",
+      "question": "What ___ if you won a free trip? (An imaginary situation.)",
+      "answer": "would you do",
+      "options": [
+        "did you do",
+        "would you do",
+        "will you do",
+        "do you do"
+      ],
+      "explanation": "假設情況用 Type 2；疑問句主句為 would + 主語 + 原形。",
+      "topic": "Conditionals",
+      "difficulty": "理解",
+      "knowledgeId": "eng-type2-question",
+      "source": "Unit.pdf PDF p.17",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          17
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "假設情況用 Type 2；疑問句主句為 would + 主語 + 原形。",
+        "因此答案是 would you do。"
+      ],
+      "optionExplanations": {
+        "would you do": "假設情況用 Type 2；疑問句主句為 would + 主語 + 原形。",
+        "will you do": "will 配合較可能的 Type 1。",
+        "do you do": "do you do 表一般習慣。",
+        "did you do": "did you do 問過去已發生的事。"
+      },
+      "memoryTips": [
+        "Type 2 question: What would you do if ...?"
+      ],
+      "commonMistakes": [
+        "will 配合較可能的 Type 1。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "Where ___ if you had enough money? (you/go)",
+          "answer": "would you go"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-modal-necessity",
+      "subject": "english",
+      "level": 3,
+      "type": "multiple-choice",
+      "question": "If you want to enter this restricted area, you ___ show your pass. It is compulsory.",
+      "answer": "must",
+      "options": [
+        "must",
+        "might",
+        "may",
+        "would"
+      ],
+      "explanation": "compulsory 表必須；Type 1 主句可用 must 表 necessity。",
+      "topic": "Conditionals",
+      "difficulty": "理解",
+      "knowledgeId": "eng-modal-necessity",
+      "source": "Unit.pdf PDF p.18",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          18
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "compulsory 表必須；Type 1 主句可用 must 表 necessity。",
+        "因此答案是 must。"
+      ],
+      "optionExplanations": {
+        "must": "compulsory 表必須；Type 1 主句可用 must 表 necessity。",
+        "might": "might 表可能性。",
+        "may": "may 表許可或可能性。",
+        "would": "would 不表此處的強制要求。"
+      },
+      "memoryTips": [
+        "must = necessity。"
+      ],
+      "commonMistakes": [
+        "might 表可能性。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "If you want to take the exam, you ___ bring your ID. (compulsory)",
+          "answer": "must"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-modal-ability",
+      "subject": "english",
+      "level": 3,
+      "type": "multiple-choice",
+      "question": "If I get new glasses, I ___ read the board more clearly. (Ability.)",
+      "answer": "can",
+      "options": [
+        "must",
+        "may",
+        "should",
+        "can"
+      ],
+      "explanation": "can 表能力，符合教材 Type 1 的 ability 用法。",
+      "topic": "Conditionals",
+      "difficulty": "理解",
+      "knowledgeId": "eng-modal-ability",
+      "source": "Unit.pdf PDF p.18",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          18
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "can 表能力，符合教材 Type 1 的 ability 用法。",
+        "因此答案是 can。"
+      ],
+      "optionExplanations": {
+        "can": "can 表能力，符合教材 Type 1 的 ability 用法。",
+        "must": "must 表必要。",
+        "may": "may 表許可或可能性。",
+        "should": "should 表建議。"
+      },
+      "memoryTips": [
+        "can 表能力。"
+      ],
+      "commonMistakes": [
+        "must 表必要。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "If I get some help, I ___ finish the work. (ability)",
+          "answer": "can"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-modal-might",
+      "subject": "english",
+      "level": 3,
+      "type": "multiple-choice",
+      "question": "If our teacher is absent tomorrow, another teacher ___ take the lesson. We are not sure.",
+      "answer": "might",
+      "options": [
+        "should",
+        "can",
+        "might",
+        "must"
+      ],
+      "explanation": "不確定的可能情況用 might。",
+      "topic": "Conditionals",
+      "difficulty": "理解",
+      "knowledgeId": "eng-modal-might",
+      "source": "Unit.pdf PDF p.18",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          18
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "不確定的可能情況用 might。",
+        "因此答案是 might。"
+      ],
+      "optionExplanations": {
+        "might": "不確定的可能情況用 might。",
+        "must": "must 表必要或強烈推斷。",
+        "should": "should 表建議或預期，非題目要求的可能性。",
+        "can": "can 主要表能力或許可。"
+      },
+      "memoryTips": [
+        "might 表可能性。"
+      ],
+      "commonMistakes": [
+        "must 表必要或強烈推斷。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "If it rains tomorrow, the event ___ be cancelled. (possibility)",
+          "answer": "might"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-type2-could",
+      "subject": "english",
+      "level": 3,
+      "type": "multiple-choice",
+      "question": "If Jack were stronger, he ___ lift the box. (Ability.)",
+      "answer": "could",
+      "options": [
+        "will",
+        "could",
+        "can",
+        "must"
+      ],
+      "explanation": "Type 2 的假設能力使用 could + 原形。",
+      "topic": "Conditionals",
+      "difficulty": "理解",
+      "knowledgeId": "eng-type2-could",
+      "source": "Unit.pdf PDF p.18",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          18
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "Type 2 的假設能力使用 could + 原形。",
+        "因此答案是 could。"
+      ],
+      "optionExplanations": {
+        "could": "Type 2 的假設能力使用 could + 原形。",
+        "can": "can 配合真實或 Type 1 情況。",
+        "must": "must 表必要。",
+        "will": "will 用於較可能的未來情況。"
+      },
+      "memoryTips": [
+        "If + past simple, could + bare infinitive。"
+      ],
+      "commonMistakes": [
+        "can 配合真實或 Type 1 情況。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "If I had a bigger desk, I ___ draw more comfortably. (ability)",
+          "answer": "could"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-type2-might",
+      "subject": "english",
+      "level": 3,
+      "type": "multiple-choice",
+      "question": "If I had more free time, I ___ join the drama club, but I am not certain.",
+      "answer": "might",
+      "options": [
+        "might",
+        "must",
+        "will",
+        "can"
+      ],
+      "explanation": "Type 2 主句可用 might 表示假設情況的可能性。",
+      "topic": "Conditionals",
+      "difficulty": "理解",
+      "knowledgeId": "eng-type2-might",
+      "source": "Unit.pdf PDF p.18",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          18
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "Type 2 主句可用 might 表示假設情況的可能性。",
+        "因此答案是 might。"
+      ],
+      "optionExplanations": {
+        "might": "Type 2 主句可用 might 表示假設情況的可能性。",
+        "must": "must 表必要。",
+        "will": "will 不符合此假設結構。",
+        "can": "can 是現在能力形式。"
+      },
+      "memoryTips": [
+        "Type 2: would/could/might + 原形。"
+      ],
+      "commonMistakes": [
+        "must 表必要。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "If I lived near the beach, I ___ go surfing. (possibility)",
+          "answer": "might"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-or-choice",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "Would you like tea ___ coffee? (Choose one.)",
+      "answer": "or",
+      "options": [
+        "and",
+        "so",
+        "since",
+        "or"
+      ],
+      "explanation": "or 連接供選擇的兩項。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-or-choice",
+      "source": "Unit.pdf PDF p.23",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          23
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "or 連接供選擇的兩項。",
+        "因此答案是 or。"
+      ],
+      "optionExplanations": {
+        "or": "or 連接供選擇的兩項。",
+        "and": "and 表兩項並列，非二選一。",
+        "so": "so 表結果。",
+        "since": "since 表原因或時間。"
+      },
+      "memoryTips": [
+        "or = 或者。"
+      ],
+      "commonMistakes": [
+        "and 表兩項並列，非二選一。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "You may choose a pen ___ a pencil.",
+          "answer": "or"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-sequence",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "___, wash the vegetables. Next, cut them into pieces.",
+      "answer": "First",
+      "options": [
+        "Therefore",
+        "Similarly",
+        "First",
+        "However"
+      ],
+      "explanation": "First 表步驟開始，與 Next 配合。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-sequence",
+      "source": "Unit.pdf PDF p.23",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          23
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "First 表步驟開始，與 Next 配合。",
+        "因此答案是 First。"
+      ],
+      "optionExplanations": {
+        "First": "First 表步驟開始，與 Next 配合。",
+        "However": "However 表轉折。",
+        "Therefore": "Therefore 表結果。",
+        "Similarly": "Similarly 表相似。"
+      },
+      "memoryTips": [
+        "First → Next → Last but not least。"
+      ],
+      "commonMistakes": [
+        "However 表轉折。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "First, open the book. ___, read the instructions.",
+          "answer": "Next"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-last",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "We thanked our teachers and parents. ___, we thanked our classmates for their support. (Final but important point.)",
+      "answer": "Last but not least",
+      "options": [
+        "Similarly",
+        "Last but not least",
+        "Because of",
+        "As"
+      ],
+      "explanation": "Last but not least 引入最後但同樣重要的一點。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-last",
+      "source": "Unit.pdf PDF p.23",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          23
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "Last but not least 引入最後但同樣重要的一點。",
+        "因此答案是 Last but not least。"
+      ],
+      "optionExplanations": {
+        "Last but not least": "Last but not least 引入最後但同樣重要的一點。",
+        "Because of": "Because of 表原因並接名詞。",
+        "As": "As 可引出原因子句。",
+        "Similarly": "Similarly 表相似。"
+      },
+      "memoryTips": [
+        "Last but not least = 最後但同樣重要。"
+      ],
+      "commonMistakes": [
+        "Because of 表原因並接名詞。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "Which connective introduces a final important point?",
+          "answer": "Last but not least"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-since-reason",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "___ everyone has arrived, let's begin the meeting. (Give a reason.)",
+      "answer": "Since",
+      "options": [
+        "Since",
+        "Despite",
+        "Due to",
+        "Nevertheless"
+      ],
+      "explanation": "Since 可接完整子句表原因。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-since-reason",
+      "source": "Unit.pdf PDF p.23",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          23
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "Since 可接完整子句表原因。",
+        "因此答案是 Since。"
+      ],
+      "optionExplanations": {
+        "Since": "Since 可接完整子句表原因。",
+        "Despite": "Despite 後通常接名詞或 -ing。",
+        "Due to": "Due to 後接名詞短語。",
+        "Nevertheless": "Nevertheless 是轉折副詞，不能這樣引出原因子句。"
+      },
+      "memoryTips": [
+        "since/as/because + clause。"
+      ],
+      "commonMistakes": [
+        "Despite 後通常接名詞或 -ing。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "___ it is getting late, let's go home. (reason)",
+          "answer": "Since"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-due-to",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "The flight was delayed ___ thick fog.",
+      "answer": "due to",
+      "options": [
+        "although",
+        "because",
+        "so that",
+        "due to"
+      ],
+      "explanation": "due to 後接名詞短語 thick fog，表示原因。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-due-to",
+      "source": "Unit.pdf PDF p.24",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          24
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "due to 後接名詞短語 thick fog，表示原因。",
+        "因此答案是 due to。"
+      ],
+      "optionExplanations": {
+        "due to": "due to 後接名詞短語 thick fog，表示原因。",
+        "although": "although 接完整子句。",
+        "because": "because 接完整子句。",
+        "so that": "so that 引出目的。"
+      },
+      "memoryTips": [
+        "due to + noun phrase。"
+      ],
+      "commonMistakes": [
+        "although 接完整子句。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "The concert was cancelled ___ a power cut. (due to/because)",
+          "answer": "due to"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-in-view",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "___ the safety concerns, the organisers changed the venue. (Give a reason using a phrase.)",
+      "answer": "In view of",
+      "options": [
+        "Because",
+        "While",
+        "In view of",
+        "Although"
+      ],
+      "explanation": "in view of 後接名詞短語表示考慮到某原因。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-in-view",
+      "source": "Unit.pdf PDF p.24",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          24
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "in view of 後接名詞短語表示考慮到某原因。",
+        "因此答案是 In view of。"
+      ],
+      "optionExplanations": {
+        "In view of": "in view of 後接名詞短語表示考慮到某原因。",
+        "Although": "Although 接子句表轉折。",
+        "Because": "Because 接完整子句。",
+        "While": "While 接子句。"
+      },
+      "memoryTips": [
+        "in view of + noun phrase。"
+      ],
+      "commonMistakes": [
+        "Although 接子句表轉折。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "___ the weather warning, the event was postponed. (in view of/although)",
+          "answer": "In view of"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-on-account",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "The match was cancelled ___ the damaged pitch.",
+      "answer": "on account of",
+      "options": [
+        "while",
+        "on account of",
+        "even though",
+        "because"
+      ],
+      "explanation": "on account of 是原因短語，後接名詞短語。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-on-account",
+      "source": "Unit.pdf PDF p.24",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          24
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "on account of 是原因短語，後接名詞短語。",
+        "因此答案是 on account of。"
+      ],
+      "optionExplanations": {
+        "on account of": "on account of 是原因短語，後接名詞短語。",
+        "even though": "even though 引出讓步子句。",
+        "because": "because 後需完整子句。",
+        "while": "while 後需子句。"
+      },
+      "memoryTips": [
+        "on account of + noun phrase。"
+      ],
+      "commonMistakes": [
+        "even though 引出讓步子句。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "The road was closed ___ the accident. (on account of/although)",
+          "answer": "on account of"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-likewise",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "Sam enjoys hiking. ___, his sister likes outdoor activities too. (Similarity.)",
+      "answer": "Likewise",
+      "options": [
+        "Likewise",
+        "However",
+        "Consequently",
+        "Despite"
+      ],
+      "explanation": "Likewise 表兩個情況相似。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-likewise",
+      "source": "Unit.pdf PDF p.24",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          24
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "Likewise 表兩個情況相似。",
+        "因此答案是 Likewise。"
+      ],
+      "optionExplanations": {
+        "Likewise": "Likewise 表兩個情況相似。",
+        "However": "However 表轉折。",
+        "Consequently": "Consequently 表結果。",
+        "Despite": "Despite 後接名詞或 -ing，且表轉折。"
+      },
+      "memoryTips": [
+        "Likewise/Similarly = 同樣地。"
+      ],
+      "commonMistakes": [
+        "However 表轉折。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "Tom studies every evening. ___, his brother revises daily. (similarity)",
+          "answer": "Similarly"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-in-spite",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "___ feeling nervous, she completed the speech.",
+      "answer": "In spite of",
+      "options": [
+        "Although",
+        "Because",
+        "Even though",
+        "In spite of"
+      ],
+      "explanation": "in spite of 可接 -ing 形式表讓步。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-in-spite",
+      "source": "Unit.pdf PDF p.24",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          24
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "in spite of 可接 -ing 形式表讓步。",
+        "因此答案是 In spite of。"
+      ],
+      "optionExplanations": {
+        "In spite of": "in spite of 可接 -ing 形式表讓步。",
+        "Although": "Although 通常接完整子句。",
+        "Because": "Because 通常接完整原因子句。",
+        "Even though": "Even though 通常接完整子句。"
+      },
+      "memoryTips": [
+        "in spite of/despite + noun/-ing。"
+      ],
+      "commonMistakes": [
+        "Although 通常接完整子句。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "___ the delay, we enjoyed the journey. (in spite of/although)",
+          "answer": "In spite of"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-while-contrast",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "My brother prefers the city, ___ I prefer the countryside. (Contrast.)",
+      "answer": "while",
+      "options": [
+        "because of",
+        "such as",
+        "while",
+        "so that"
+      ],
+      "explanation": "while 可連接兩個情況以作對比。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-while-contrast",
+      "source": "Unit.pdf PDF p.24",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          24
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "while 可連接兩個情況以作對比。",
+        "因此答案是 while。"
+      ],
+      "optionExplanations": {
+        "while": "while 可連接兩個情況以作對比。",
+        "so that": "so that 表目的。",
+        "because of": "because of 接名詞表原因。",
+        "such as": "such as 引入例子。"
+      },
+      "memoryTips": [
+        "while + clause 可表對比。"
+      ],
+      "commonMistakes": [
+        "so that 表目的。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "Dad likes tea, ___ Mum prefers coffee. (contrast)",
+          "answer": "while"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-contrast-sentence",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "The flat is small. ___, it is very comfortable. (Contrast.)",
+      "answer": "However",
+      "options": [
+        "Similarly",
+        "However",
+        "Therefore",
+        "For this reason"
+      ],
+      "explanation": "However 表示前後轉折。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-contrast-sentence",
+      "source": "Unit.pdf PDF p.24",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          24
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "However 表示前後轉折。",
+        "因此答案是 However。"
+      ],
+      "optionExplanations": {
+        "However": "However 表示前後轉折。",
+        "Therefore": "Therefore 表結果。",
+        "For this reason": "For this reason 表結果。",
+        "Similarly": "Similarly 表相似。"
+      },
+      "memoryTips": [
+        "However/On the other hand/In contrast 表轉折。"
+      ],
+      "commonMistakes": [
+        "Therefore 表結果。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "The bag is old. ___, it is still useful. (contrast)",
+          "answer": "However"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-therefore-position",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "She missed the bus. She ___ arrived late. (Choose the result connective.)",
+      "answer": "therefore",
+      "options": [
+        "therefore",
+        "although",
+        "despite",
+        "such as"
+      ],
+      "explanation": "therefore 可放在主語後，表示結果。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-therefore-position",
+      "source": "Unit.pdf PDF p.24",
+      "sourceReference": {
+        "file": "Unit.pdf",
+        "pdfPages": [
+          24
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "therefore 可放在主語後，表示結果。",
+        "因此答案是 therefore。"
+      ],
+      "optionExplanations": {
+        "therefore": "therefore 可放在主語後，表示結果。",
+        "although": "although 引出子句。",
+        "despite": "despite 接名詞或 -ing。",
+        "such as": "such as 引入例子。"
+      },
+      "memoryTips": [
+        "therefore 可放句首或主語後。"
+      ],
+      "commonMistakes": [
+        "although 引出子句。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "The road was blocked. We ___ took another route. (result)",
+          "answer": "therefore"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-apart-from",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "___ studying French, Mei is learning Korean too.",
+      "answer": "Apart from",
+      "options": [
+        "Although",
+        "Therefore",
+        "For example",
+        "Apart from"
+      ],
+      "explanation": "Apart from + -ing 可表示除了某活動外，還有其他活動。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-apart-from",
+      "source": "19.4.pdf PDF p.1",
+      "sourceReference": {
+        "file": "19.4.pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "Apart from + -ing 可表示除了某活動外，還有其他活動。",
+        "因此答案是 Apart from。"
+      ],
+      "optionExplanations": {
+        "Apart from": "Apart from + -ing 可表示除了某活動外，還有其他活動。",
+        "Although": "Although 接子句。",
+        "Therefore": "Therefore 表結果。",
+        "For example": "For example 引入例句，不這樣接 -ing。"
+      },
+      "memoryTips": [
+        "Apart from + noun/-ing。"
+      ],
+      "commonMistakes": [
+        "Although 接子句。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "___ playing tennis, I enjoy swimming. (addition)",
+          "answer": "Apart from"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-as-well-as",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "The club offers music lessons ___ drama classes.",
+      "answer": "as well as",
+      "options": [
+        "so that",
+        "consequently",
+        "as well as",
+        "although"
+      ],
+      "explanation": "as well as 連接並列的名詞短語，表額外資訊。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-as-well-as",
+      "source": "19.4.pdf PDF p.1",
+      "sourceReference": {
+        "file": "19.4.pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "as well as 連接並列的名詞短語，表額外資訊。",
+        "因此答案是 as well as。"
+      ],
+      "optionExplanations": {
+        "as well as": "as well as 連接並列的名詞短語，表額外資訊。",
+        "although": "although 引出子句。",
+        "so that": "so that 表目的。",
+        "consequently": "consequently 表結果。"
+      },
+      "memoryTips": [
+        "as well as + noun phrase。"
+      ],
+      "commonMistakes": [
+        "although 引出子句。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "She bought a notebook ___ a pen. (addition)",
+          "answer": "as well as"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-also-be",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "The room is bright. It ___ spacious. (Use also correctly.)",
+      "answer": "is also",
+      "options": [
+        "is too also",
+        "is also",
+        "also is being",
+        "also are"
+      ],
+      "explanation": "also 放在 be 動詞之後，主語 it 用 is。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-also-be",
+      "source": "19.4.pdf PDF p.1",
+      "sourceReference": {
+        "file": "19.4.pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "also 放在 be 動詞之後，主語 it 用 is。",
+        "因此答案是 is also。"
+      ],
+      "optionExplanations": {
+        "is also": "also 放在 be 動詞之後，主語 it 用 is。",
+        "also is being": "此處描述狀態，不需進行式。",
+        "also are": "主語 it 不配 are。",
+        "is too also": "too 與 also 在此重複。"
+      },
+      "memoryTips": [
+        "be + also；主語 + also + 一般動詞；modal + also + 原形。"
+      ],
+      "commonMistakes": [
+        "此處描述狀態，不需進行式。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "They are friendly. They ___ helpful. (also/be)",
+          "answer": "are also"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-also-modal",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "You may ___ the library after class. (Correct position of also.)",
+      "answer": "also visit",
+      "options": [
+        "also visit",
+        "visit also to",
+        "also visiting",
+        "visits also"
+      ],
+      "explanation": "also 可放在情態動詞 may 後、原形 visit 前。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-also-modal",
+      "source": "19.4.pdf PDF p.1",
+      "sourceReference": {
+        "file": "19.4.pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "also 可放在情態動詞 may 後、原形 visit 前。",
+        "因此答案是 also visit。"
+      ],
+      "optionExplanations": {
+        "also visit": "also 可放在情態動詞 may 後、原形 visit 前。",
+        "visit also to": "visit 後不需 to。",
+        "also visiting": "may 後接原形。",
+        "visits also": "may 後不加 -s。"
+      },
+      "memoryTips": [
+        "modal + also + bare infinitive。"
+      ],
+      "commonMistakes": [
+        "visit 後不需 to。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "You can ___ the museum. (also/visit)",
+          "answer": "also visit"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-furthermore",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "The course is affordable. ___, all materials are included. (Additional information.)",
+      "answer": "Furthermore",
+      "options": [
+        "Consequently",
+        "However",
+        "Although",
+        "Furthermore"
+      ],
+      "explanation": "Furthermore 引入補充資料。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-furthermore",
+      "source": "19.4.pdf PDF p.1",
+      "sourceReference": {
+        "file": "19.4.pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "Furthermore 引入補充資料。",
+        "因此答案是 Furthermore。"
+      ],
+      "optionExplanations": {
+        "Furthermore": "Furthermore 引入補充資料。",
+        "Consequently": "Consequently 表結果，價格低不必然導致包含教材。",
+        "However": "However 表轉折，題意要補充。",
+        "Although": "Although 不能單獨作此句開頭的連接副詞。"
+      },
+      "memoryTips": [
+        "Furthermore/Moreover/Besides/In addition 表補充。"
+      ],
+      "commonMistakes": [
+        "Consequently 表結果，價格低不必然導致包含教材。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "The park is free. ___, it is close to our school. (addition)",
+          "answer": "Furthermore"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-including",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "Several students, ___ Amy and Ben, joined the club.",
+      "answer": "including",
+      "options": [
+        "therefore",
+        "although",
+        "including",
+        "for instance"
+      ],
+      "explanation": "including 後接名詞，列出群體中的例子。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-including",
+      "source": "19.4.pdf PDF p.1",
+      "sourceReference": {
+        "file": "19.4.pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "including 後接名詞，列出群體中的例子。",
+        "因此答案是 including。"
+      ],
+      "optionExplanations": {
+        "including": "including 後接名詞，列出群體中的例子。",
+        "for instance": "for instance 通常引出例子，不能直接替代此介詞結構。",
+        "therefore": "therefore 表結果。",
+        "although": "although 引出子句。"
+      },
+      "memoryTips": [
+        "including/like/such as + noun phrase。"
+      ],
+      "commonMistakes": [
+        "for instance 通常引出例子，不能直接替代此介詞結構。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "The box contains stationery, ___ pens and rulers.",
+          "answer": "including"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-for-instance",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "Some birds cannot fly. ___, penguins cannot fly. (Give an example.)",
+      "answer": "For instance",
+      "options": [
+        "So that",
+        "For instance",
+        "As well as",
+        "Due to"
+      ],
+      "explanation": "For instance 引入一個完整例句。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-for-instance",
+      "source": "19.4.pdf PDF p.1",
+      "sourceReference": {
+        "file": "19.4.pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "For instance 引入一個完整例句。",
+        "因此答案是 For instance。"
+      ],
+      "optionExplanations": {
+        "For instance": "For instance 引入一個完整例句。",
+        "As well as": "As well as 連接詞語或短語。",
+        "Due to": "Due to 表原因。",
+        "So that": "So that 表目的。"
+      },
+      "memoryTips": [
+        "for instance 可放句首、句中或句末。"
+      ],
+      "commonMistakes": [
+        "As well as 連接詞語或短語。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "Some animals are nocturnal. ___, many bats are active at night.",
+          "answer": "For instance"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-addition-error",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "Which is grammatically correct?",
+      "answer": "In addition to the library, we visited the museum.",
+      "options": [
+        "In addition to the library, we visited the museum.",
+        "In addition the library, we visited the museum.",
+        "In addition to, we visited the museum.",
+        "As well as, we visited the museum."
+      ],
+      "explanation": "In addition to 後接名詞或名詞短語。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-addition-error",
+      "source": "19.4.pdf PDF p.1",
+      "sourceReference": {
+        "file": "19.4.pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "In addition to 後接名詞或名詞短語。",
+        "因此答案是 In addition to the library, we visited the museum.。"
+      ],
+      "optionExplanations": {
+        "In addition to the library, we visited the museum.": "In addition to 後接名詞或名詞短語。",
+        "In addition the library, we visited the museum.": "缺少 to。",
+        "In addition to, we visited the museum.": "to 後缺少賓語。",
+        "As well as, we visited the museum.": "as well as 後缺少連接對象。"
+      },
+      "memoryTips": [
+        "In addition, + clause；in addition to + noun。"
+      ],
+      "commonMistakes": [
+        "缺少 to。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "Correct: In addition maths, she studies science.",
+          "answer": "In addition to maths, she studies science."
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-such-uncountable",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "The storm caused ___ damage that the road was closed.",
+      "answer": "such serious",
+      "options": [
+        "so serious",
+        "such a serious",
+        "so many",
+        "such serious"
+      ],
+      "explanation": "such + adjective + uncountable noun + that，damage 是不可數名詞。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-such-uncountable",
+      "source": "19.4.pdf PDF p.3",
+      "sourceReference": {
+        "file": "19.4.pdf",
+        "pdfPages": [
+          3
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "such + adjective + uncountable noun + that，damage 是不可數名詞。",
+        "因此答案是 such serious。"
+      ],
+      "optionExplanations": {
+        "such serious": "such + adjective + uncountable noun + that，damage 是不可數名詞。",
+        "so serious": "so serious 後不能直接接 damage 作此結構。",
+        "such a serious": "damage 不可數，不加 a。",
+        "so many": "many 修飾可數複數。"
+      },
+      "memoryTips": [
+        "such + adjective + uncountable noun + that。"
+      ],
+      "commonMistakes": [
+        "so serious 後不能直接接 damage 作此結構。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "There was ___ heavy traffic that we were late. (such/so)",
+          "answer": "such"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-such-a",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "He has ___ good memory that he remembers every name.",
+      "answer": "such a",
+      "options": [
+        "such an",
+        "so many",
+        "such a",
+        "so a"
+      ],
+      "explanation": "memory 在 a good memory 中是可數單數；good 以輔音音素開始。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-such-a",
+      "source": "19.4.pdf PDF p.3",
+      "sourceReference": {
+        "file": "19.4.pdf",
+        "pdfPages": [
+          3
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "memory 在 a good memory 中是可數單數；good 以輔音音素開始。",
+        "因此答案是 such a。"
+      ],
+      "optionExplanations": {
+        "such a": "memory 在 a good memory 中是可數單數；good 以輔音音素開始。",
+        "so a": "so 不能這樣接 a + adjective + noun。",
+        "such an": "good 前用 a 而非 an。",
+        "so many": "many 接可數複數。"
+      },
+      "memoryTips": [
+        "such a/an + adjective + singular countable noun。"
+      ],
+      "commonMistakes": [
+        "so 不能這樣接 a + adjective + noun。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "It was ___ unusual story that we discussed it for hours.",
+          "answer": "such an"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-so-much-choice",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "She received ___ advice that she did not know which suggestion to follow.",
+      "answer": "so much",
+      "options": [
+        "so",
+        "so much",
+        "so many",
+        "such a"
+      ],
+      "explanation": "advice 是不可數名詞，表示數量用 so much。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-so-much-choice",
+      "source": "19.4.pdf PDF p.3",
+      "sourceReference": {
+        "file": "19.4.pdf",
+        "pdfPages": [
+          3
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "advice 是不可數名詞，表示數量用 so much。",
+        "因此答案是 so much。"
+      ],
+      "optionExplanations": {
+        "so much": "advice 是不可數名詞，表示數量用 so much。",
+        "so many": "many 接可數複數。",
+        "such a": "advice 不可數，不加 a。",
+        "so": "so 不能直接修飾 advice。"
+      },
+      "memoryTips": [
+        "much + uncountable noun。"
+      ],
+      "commonMistakes": [
+        "many 接可數複數。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "He had ___ information that he felt confused.",
+          "answer": "so much"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-purpose-v-result",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "He set an alarm ___ he could wake up early. (Express purpose, not degree.)",
+      "answer": "so that",
+      "options": [
+        "so that",
+        "so early that",
+        "such that",
+        "so much that"
+      ],
+      "explanation": "so that + clause 表目的：設鬧鐘是為了早起。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-purpose-v-result",
+      "source": "19.4.pdf PDF p.4",
+      "sourceReference": {
+        "file": "19.4.pdf",
+        "pdfPages": [
+          4
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "so that + clause 表目的：設鬧鐘是為了早起。",
+        "因此答案是 so that。"
+      ],
+      "optionExplanations": {
+        "so that": "so that + clause 表目的：設鬧鐘是為了早起。",
+        "so early that": "so early that 表程度造成的結果，與前文不合。",
+        "such that": "such that 不是教材此目的結構。",
+        "so much that": "so much that 表程度或數量結果，與題意不符。"
+      },
+      "memoryTips": [
+        "目的：so that + 主語 + can/could ...。"
+      ],
+      "commonMistakes": [
+        "so early that 表程度造成的結果，與前文不合。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "She left a note ___ her brother could find the keys.",
+          "answer": "so that"
+        }
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "eng-audit-result-adverb",
+      "subject": "english",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "The machine worked ___ quickly that the task was finished in minutes.",
+      "answer": "so",
+      "options": [
+        "such",
+        "so that",
+        "such a",
+        "so"
+      ],
+      "explanation": "so + adverb + that 表程度及結果；quickly 是副詞。",
+      "topic": "Connectives",
+      "difficulty": "理解",
+      "knowledgeId": "eng-result-adverb",
+      "source": "19.4.pdf PDF p.4",
+      "sourceReference": {
+        "file": "19.4.pdf",
+        "pdfPages": [
+          4
+        ]
+      },
+      "verificationStatus": "source grammar rule reviewed; original practice item",
+      "stepByStepExplanation": [
+        "so + adverb + that 表程度及結果；quickly 是副詞。",
+        "因此答案是 so。"
+      ],
+      "optionExplanations": {
+        "so": "so + adverb + that 表程度及結果；quickly 是副詞。",
+        "such": "such 修飾名詞短語。",
+        "so that": "so that 後直接接目的子句。",
+        "such a": "such a 後需要可數單數名詞。"
+      },
+      "memoryTips": [
+        "so + adjective/adverb + that。"
+      ],
+      "commonMistakes": [
+        "such 修飾名詞短語。"
+      ],
+      "relatedPractice": [
+        {
+          "question": "She ran ___ slowly that she missed the bus.",
+          "answer": "so"
+        }
+      ],
+      "relatedPracticeIds": []
+    }
+  ]
+}
