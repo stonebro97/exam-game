@@ -13,17 +13,23 @@ permissions:
 
 jobs:
   browser:
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.runner }}
     strategy:
       fail-fast: false
       matrix:
-        browser: [chromium, webkit]
+        include:
+          - browser: chromium
+            runner: ubuntu-latest
+          - browser: webkit
+            runner: macos-latest
     steps:
       - uses: actions/checkout@v7
       - name: Install browser test tools
         run: |
           npm install --prefix "$RUNNER_TEMP/exam-tests" playwright@1.62.1 @electric-sql/pglite@0.6.1
-          "$RUNNER_TEMP/exam-tests/node_modules/.bin/playwright" install --with-deps "${{ matrix.browser }}"
+          options=()
+          if [[ "$RUNNER_OS" == Linux ]]; then options+=(--with-deps); fi
+          "$RUNNER_TEMP/exam-tests/node_modules/.bin/playwright" install "${options[@]}" "${{ matrix.browser }}"
           echo "NODE_PATH=$RUNNER_TEMP/exam-tests/node_modules" >> "$GITHUB_ENV"
       - name: Test mobile practice sessions and Science migration
         env:
