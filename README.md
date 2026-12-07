@@ -37,7 +37,7 @@ Keep existing IDs, subjects, and level assignments stable so saved progress stil
 
 The 13 chapter numbers listed in [SCIENCE_CODEX_UPDATE.md](SCIENCE_CODEX_UPDATE.md) are stable. Adding a question with `subject: "science"` and one of those level numbers enables that chapter when the updated bank is deployed. Sections 7.1–7.6 and 8.1–8.6 are open. Section 7.7, Science Boss and mock exams remain unavailable. The existing four-subject treasure criteria still apply.
 
-Science progress is saved on the current browser, including when the player has a cloud save for the other four subjects. This release requires no Supabase schema change.
+Science saves on the current browser until the cloud service supports it. Apply the Science migration below to enable cross-device Science progress.
 
 Future questions can supply optional `stepByStepExplanation`, `memoryTips` and `commonMistakes` arrays, an `optionExplanations` object keyed by the exact option text, a `source` string and `relatedPracticeIds` with same-subject question IDs. The existing plain explanation still works. The initial Science source page ranges and handwritten answers are only partially audited.
 
@@ -57,8 +57,9 @@ Local play works with the empty, checked-in `site/cloud-config.json`. Players ca
    - [Initial cloud-save migration](supabase/migrations/202612060001_cloud_saves.sql)
    - [Four-subject migration](supabase/migrations/202612060002_four_subject_cloud_saves.sql)
    - [Expanded question ID migration](supabase/migrations/202612060003_expanded_question_ids.sql)
+   - [Science cloud progress migration](supabase/migrations/202612070004_science_cloud_progress.sql)
 
-   If both earlier migrations are already applied, run only the third. Queued answers retry automatically or when players choose **立即同步**.
+   If the first three migrations are already applied, run only the fourth. Queued answers retry automatically or when players choose **立即同步**.
 3. In the project's **Connect** dialog, copy the **Project URL** and the **Publishable key** (starts with `sb_publishable_`). These two values are designed to be public. Keep the database password, `sb_secret_` key, and legacy `service_role` key out of the site and repository.
 4. In GitHub, open **Settings → Secrets and variables → Actions → Variables → New repository variable**. Add `SUPABASE_URL` for the Project URL and `SUPABASE_PUBLISHABLE_KEY` for the publishable key.
 5. The next push to `main` applies the variables at deployment. To apply changes to variables immediately, use **Actions → Deploy Exam Quest to GitHub Pages → Run workflow** on `main`. The workflow generates the public configuration for that deployment. For local development or a manual Netlify deploy, supply the same public values as `{"url":"https://YOUR_PROJECT.supabase.co","key":"sb_publishable_..."}` in `site/cloud-config.json` before serving or uploading `site/`.
