@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-07",
+  "source": "IMG_4695.jpeg.pdf",
+  "fileId": "file_00000000ddb481f587a152bdbe442973",
+  "accessiblePageCount": 150,
+  "previousReportedPageCount": 234,
+  "status": "partial",
+  "pages": [
+    {
+      "page": 120,
+      "points": [
+        [
+          "實驗8.8 同向連接電池",
+          "science-83-audit-experiment-direction"
+        ],
+        [
+          "量度電壓及電流",
+          "science-l10-core-02",
+          "science-l10-core-04"
+        ]
+      ],
+      "gap": "Full apparatus list and handwritten diagram not fully legible"
+    },
+    {
+      "page": 121,
+      "points": [
+        [
+          "電壓增加，電流增加",
+          "science-l10-core-08"
+        ],
+        [
+          "燈泡亮度增加",
+          "science-83-audit-experiment-brightness"
+        ],
+        [
+          "額定值標籤最大輸出電流",
+          "science-83-audit-rated-output"
+        ]
+      ],
+      "gap": "Input rating interpretation and experimental table design not separately tested"
+    },
+    {
+      "page": 122,
+      "points": [
+        [
+          "電壓定義",
+          "science-l10-core-01"
+        ],
+        [
+          "伏特計及符號",
+          "science-l10-core-02",
+          "science-83-audit-voltmeter-symbol"
+        ],
+        [
+          "伏特",
+          "science-l10-core-03"
+        ],
+        [
+          "同向電壓相加",
+          "science-l10-core-05"
+        ],
+        [
+          "反向電壓相減",
+          "science-l10-core-06"
+        ],
+        [
+          "電壓愈高電流愈大",
+          "science-l10-core-08"
+        ]
+      ]
+    }
+  ],
+  "unreviewed": "All other pages not inspected in this run; no global coverage claim",
+  "validation": {
+    "identical": true,
+    "total": 699,
+    "uniqueIds": 699,
+    "science": 129
+  }
+}
