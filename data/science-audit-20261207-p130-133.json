@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-07",
+  "source": "IMG_4695.jpeg.pdf",
+  "observedPdfPageCount": 150,
+  "reviewed": [
+    {
+      "page": 130,
+      "covered": [
+        "science-l11-core-05",
+        "science-l11-core-06"
+      ],
+      "gap": "部分陰影；不推斷其他細節"
+    },
+    {
+      "page": 131,
+      "covered": [
+        "science-l11-core-07",
+        "science-l11-audit-811-dependent"
+      ],
+      "gap": "器材表部分陰影"
+    },
+    {
+      "page": 132,
+      "covered": [
+        "science-l11-core-08",
+        "science-l11-audit-811-length-variable"
+      ],
+      "gap": "結果表空白，不推斷讀數"
+    },
+    {
+      "page": 133,
+      "covered": [
+        "science-l11-audit-811-graph"
+      ],
+      "gap": "實驗步驟及數據空白，不推斷讀數"
+    }
+  ],
+  "questions": [
+    {
+      "id": "science-l11-audit-811-dependent",
+      "subject": "science",
+      "level": 11,
+      "type": "multiple-choice",
+      "question": "比較金屬線粗幼對電阻的影響時，實驗直接量度哪個因變量？",
+      "answer": "流過電路的電流大小",
+      "options": [
+        "流過電路的電流大小",
+        "金屬線的粗幼",
+        "電池的數目",
+        "金屬線的材料"
+      ],
+      "explanation": "用電流大小比較電阻；電流愈大表示電阻愈低。",
+      "topic": "8.4 電阻",
+      "difficulty": "理解",
+      "knowledgeId": "SCI-8.4-811-dependent",
+      "source": "IMG_4695.jpeg.pdf PDF p.131",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          131
+        ]
+      },
+      "verificationStatus": "source page visually reviewed; no experimental readings inferred",
+      "stepByStepExplanation": [
+        "先找出實驗研究的因素。",
+        "用電流大小比較電阻；電流愈大表示電阻愈低。"
+      ],
+      "optionExplanations": {
+        "流過電路的電流大小": "用電流大小比較電阻；電流愈大表示電阻愈低。",
+        "金屬線的粗幼": "這是刻意改變的自變量。",
+        "電池的數目": "這是應保持相同的控制變量。",
+        "金屬線的材料": "這也是控制變量。"
+      },
+      "memoryTips": [
+        "自變量是刻意改變的因素；因變量是量度的結果。"
+      ],
+      "commonMistakes": [
+        "不要把控制變量當作研究結果。"
+      ],
+      "relatedPracticeIds": [
+        "science-l11-core-07"
+      ]
+    },
+    {
+      "id": "science-l11-audit-811-length-variable",
+      "subject": "science",
+      "level": 11,
+      "type": "multiple-choice",
+      "question": "實驗8.11第二部分研究金屬線長短對電阻的影響，哪項應刻意改變？",
+      "answer": "金屬線的長度",
+      "options": [
+        "金屬線的長度",
+        "金屬線的粗幼",
+        "金屬線的材料",
+        "電池的數目"
+      ],
+      "explanation": "研究長短，所以改變長度。",
+      "topic": "8.4 電阻",
+      "difficulty": "理解",
+      "knowledgeId": "SCI-8.4-811-length-variable",
+      "source": "IMG_4695.jpeg.pdf PDF p.132",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          132
+        ]
+      },
+      "verificationStatus": "source page visually reviewed; no experimental readings inferred",
+      "stepByStepExplanation": [
+        "先找出實驗研究的因素。",
+        "研究長短，所以改變長度。"
+      ],
+      "optionExplanations": {
+        "金屬線的長度": "研究長短，所以改變長度。",
+        "金屬線的粗幼": "粗幼應保持相同。",
+        "金屬線的材料": "材料應保持相同。",
+        "電池的數目": "電池數目應保持相同。"
+      },
+      "memoryTips": [
+        "自變量是刻意改變的因素；因變量是量度的結果。"
+      ],
+      "commonMistakes": [
+        "不要把控制變量當作研究結果。"
+      ],
+      "relatedPracticeIds": [
+        "science-l11-core-09"
+      ]
+    },
+    {
+      "id": "science-l11-audit-811-graph",
+      "subject": "science",
+      "level": 11,
+      "type": "multiple-choice",
+      "question": "實驗8.11第二部分要求繪畫哪兩個量的關係線圖？",
+      "answer": "電流與金屬線長度",
+      "options": [
+        "電流與金屬線長度",
+        "電流與金屬線粗幼",
+        "電壓與時間",
+        "溫度與電池數目"
+      ],
+      "explanation": "教材要求繪畫電流對金屬線長度的關係線圖。",
+      "topic": "8.4 電阻",
+      "difficulty": "理解",
+      "knowledgeId": "SCI-8.4-811-graph",
+      "source": "IMG_4695.jpeg.pdf PDF p.133",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          133
+        ]
+      },
+      "verificationStatus": "source page visually reviewed; no experimental readings inferred",
+      "stepByStepExplanation": [
+        "先找出實驗研究的因素。",
+        "教材要求繪畫電流對金屬線長度的關係線圖。"
+      ],
+      "optionExplanations": {
+        "電流與金屬線長度": "教材要求繪畫電流對金屬線長度的關係線圖。",
+        "電流與金屬線粗幼": "粗幼是第一部分研究的因素。",
+        "電壓與時間": "這不是第二部分研究的關係。",
+        "溫度與電池數目": "這兩個量不是該線圖的研究對象。"
+      },
+      "memoryTips": [
+        "自變量是刻意改變的因素；因變量是量度的結果。"
+      ],
+      "commonMistakes": [
+        "不要把控制變量當作研究結果。"
+      ],
+      "relatedPracticeIds": [
+        "science-l11-core-09"
+      ]
+    }
+  ],
+  "status": "partial audit only"
+}
