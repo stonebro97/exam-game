@@ -222,5 +222,9 @@ async function choose(p, q, correct = true) {
   }
 })().catch((e) => {
   console.error(e);
+  if (process.env.GITHUB_ACTIONS) {
+    const details = String(e.stack ?? e).replace(/%/g, '%25').replace(/\r/g, '%0D').replace(/\n/g, '%0A');
+    console.log(`::error title=Practice acceptance failure::${details}`);
+  }
   process.exit(1);
 });
