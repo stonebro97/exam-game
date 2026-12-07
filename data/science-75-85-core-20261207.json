@@ -1,0 +1,3836 @@
+{
+  "source": "IMG_4695.jpeg.pdf",
+  "pages": 234,
+  "scope": "7.5–8.5 except unconfirmed 7.7",
+  "status": "partial; no full coverage certification",
+  "questions": [
+    {
+      "id": "science-l5-core-01",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "麵包蟲呼吸作用會釋出哪種氣體？",
+      "answer": "二氧化碳",
+      "options": [
+        "二氧化碳",
+        "氧",
+        "氮",
+        "氫"
+      ],
+      "explanation": "動物細胞進行呼吸作用，消耗氧並生成二氧化碳。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-01",
+      "source": "IMG_4695.jpeg.pdf PDF p.49",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          49
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "動物細胞進行呼吸作用，消耗氧並生成二氧化碳。",
+        "因此正確答案是「二氧化碳」。"
+      ],
+      "optionExplanations": {
+        "二氧化碳": "動物細胞進行呼吸作用，消耗氧並生成二氧化碳。",
+        "氧": "氧是反應物。",
+        "氮": "氮不是此反應生成物。",
+        "氫": "氫不是此反應生成物。"
+      },
+      "memoryTips": [
+        "動物細胞進行呼吸作用，消耗氧並生成二氧化碳。"
+      ],
+      "commonMistakes": [
+        "氧是反應物。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-02",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "探究麵包蟲是否釋出二氧化碳，沒有麵包蟲的試管有何作用？",
+      "answer": "作對照",
+      "options": [
+        "增加二氧化碳",
+        "提供食物",
+        "量度溫度",
+        "作對照"
+      ],
+      "explanation": "對照裝置沒有麵包蟲，其餘條件相同，便可判斷變化是否由麵包蟲造成。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-02",
+      "source": "IMG_4695.jpeg.pdf PDF p.50",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          50
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "對照裝置沒有麵包蟲，其餘條件相同，便可判斷變化是否由麵包蟲造成。",
+        "因此正確答案是「作對照」。"
+      ],
+      "optionExplanations": {
+        "作對照": "對照裝置沒有麵包蟲，其餘條件相同，便可判斷變化是否由麵包蟲造成。",
+        "增加二氧化碳": "對照並非用來增加氣體。",
+        "提供食物": "沒有提供食物的目的。",
+        "量度溫度": "指示劑用於比較二氧化碳而非量度溫度。"
+      },
+      "memoryTips": [
+        "對照裝置沒有麵包蟲，其餘條件相同，便可判斷變化是否由麵包蟲造成。"
+      ],
+      "commonMistakes": [
+        "對照並非用來增加氣體。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-03",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "呼吸實驗中的鹼石灰有甚麼作用？",
+      "answer": "吸收二氧化碳",
+      "options": [
+        "製造氧",
+        "增加氣壓",
+        "吸收二氧化碳",
+        "吸收氧"
+      ],
+      "explanation": "鹼石灰吸收呼吸產生的二氧化碳，方便觀察氧被消耗造成的氣壓變化。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-03",
+      "source": "IMG_4695.jpeg.pdf PDF p.51",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          51
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "鹼石灰吸收呼吸產生的二氧化碳，方便觀察氧被消耗造成的氣壓變化。",
+        "因此正確答案是「吸收二氧化碳」。"
+      ],
+      "optionExplanations": {
+        "吸收二氧化碳": "鹼石灰吸收呼吸產生的二氧化碳，方便觀察氧被消耗造成的氣壓變化。",
+        "吸收氧": "氧由動物消耗。",
+        "製造氧": "鹼石灰不製造氧。",
+        "增加氣壓": "吸收氣體不會用來增加氣壓。"
+      },
+      "memoryTips": [
+        "鹼石灰吸收呼吸產生的二氧化碳，方便觀察氧被消耗造成的氣壓變化。"
+      ],
+      "commonMistakes": [
+        "氧由動物消耗。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-04",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "密封試管內動物消耗氧，二氧化碳被鹼石灰吸收。管內氣壓如何改變？",
+      "answer": "下降",
+      "options": [
+        "變成零",
+        "下降",
+        "上升",
+        "必然不變"
+      ],
+      "explanation": "氣體總量減少，溫度相同時氣壓下降。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-04",
+      "source": "IMG_4695.jpeg.pdf PDF p.51",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          51
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "氣體總量減少，溫度相同時氣壓下降。",
+        "因此正確答案是「下降」。"
+      ],
+      "optionExplanations": {
+        "下降": "氣體總量減少，溫度相同時氣壓下降。",
+        "上升": "氣體減少不是增加氣壓。",
+        "必然不變": "氣體總量有變化。",
+        "變成零": "試管仍有其他氣體。"
+      },
+      "memoryTips": [
+        "氣體總量減少，溫度相同時氣壓下降。"
+      ],
+      "commonMistakes": [
+        "氣體減少不是增加氣壓。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-05",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "比較吸入與呼出空氣時，哪一瓶內蠟燭通常燃燒較久？",
+      "answer": "吸入的空氣",
+      "options": [
+        "吸入的空氣",
+        "呼出的空氣",
+        "兩瓶必定相同",
+        "沒有氧的空氣"
+      ],
+      "explanation": "吸入的空氣氧含量較高，氧能助燃。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-05",
+      "source": "IMG_4695.jpeg.pdf PDF p.54",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          54
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "吸入的空氣氧含量較高，氧能助燃。",
+        "因此正確答案是「吸入的空氣」。"
+      ],
+      "optionExplanations": {
+        "吸入的空氣": "吸入的空氣氧含量較高，氧能助燃。",
+        "呼出的空氣": "呼出的空氣氧含量較低。",
+        "兩瓶必定相同": "兩者氧含量不同。",
+        "沒有氧的空氣": "缺氧不能維持燃燒。"
+      },
+      "memoryTips": [
+        "吸入的空氣氧含量較高，氧能助燃。"
+      ],
+      "commonMistakes": [
+        "呼出的空氣氧含量較低。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-06",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "呼出的空氣與吸入的空氣相比，二氧化碳含量有何分別？",
+      "answer": "較高",
+      "options": [
+        "較低",
+        "必定相同",
+        "完全沒有",
+        "較高"
+      ],
+      "explanation": "細胞呼吸生成二氧化碳，經血液運到肺排出。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-06",
+      "source": "IMG_4695.jpeg.pdf PDF p.55",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          55
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "細胞呼吸生成二氧化碳，經血液運到肺排出。",
+        "因此正確答案是「較高」。"
+      ],
+      "optionExplanations": {
+        "較高": "細胞呼吸生成二氧化碳，經血液運到肺排出。",
+        "較低": "呼吸作用增加而非減少呼出氣體的二氧化碳。",
+        "必定相同": "兩者比例不同。",
+        "完全沒有": "呼出的空氣含二氧化碳。"
+      },
+      "memoryTips": [
+        "細胞呼吸生成二氧化碳，經血液運到肺排出。"
+      ],
+      "commonMistakes": [
+        "呼吸作用增加而非減少呼出氣體的二氧化碳。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-07",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "向鏡面呼氣後出現小水滴，主要反映甚麼？",
+      "answer": "呼出的空氣含水汽",
+      "options": [
+        "鏡面製造水",
+        "水滴是氮",
+        "呼出的空氣含水汽",
+        "呼出的空氣只有氧"
+      ],
+      "explanation": "呼出的水汽接觸較冷鏡面凝結成水滴。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-07",
+      "source": "IMG_4695.jpeg.pdf PDF p.56",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          56
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "呼出的水汽接觸較冷鏡面凝結成水滴。",
+        "因此正確答案是「呼出的空氣含水汽」。"
+      ],
+      "optionExplanations": {
+        "呼出的空氣含水汽": "呼出的水汽接觸較冷鏡面凝結成水滴。",
+        "呼出的空氣只有氧": "呼出空氣含多種氣體。",
+        "鏡面製造水": "水來自呼出的水汽。",
+        "水滴是氮": "水滴是液態水。"
+      },
+      "memoryTips": [
+        "呼出的水汽接觸較冷鏡面凝結成水滴。"
+      ],
+      "commonMistakes": [
+        "呼出空氣含多種氣體。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-08",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "空氣由氣管進入肺後，先經哪種構造？",
+      "answer": "支氣管",
+      "options": [
+        "肋骨",
+        "支氣管",
+        "氣囊",
+        "橫膈膜"
+      ],
+      "explanation": "氣管分成支氣管，再分成小支氣管，最後通往氣囊。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-08",
+      "source": "IMG_4695.jpeg.pdf PDF p.58",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          58
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "氣管分成支氣管，再分成小支氣管，最後通往氣囊。",
+        "因此正確答案是「支氣管」。"
+      ],
+      "optionExplanations": {
+        "支氣管": "氣管分成支氣管，再分成小支氣管，最後通往氣囊。",
+        "氣囊": "氣囊位於路徑末端。",
+        "橫膈膜": "橫膈膜是肌肉。",
+        "肋骨": "肋骨保護肺。"
+      },
+      "memoryTips": [
+        "氣管分成支氣管，再分成小支氣管，最後通往氣囊。"
+      ],
+      "commonMistakes": [
+        "氣囊位於路徑末端。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-09",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "人體氣體交換主要在哪裏進行？",
+      "answer": "氣囊",
+      "options": [
+        "氣囊",
+        "鼻孔",
+        "氣管",
+        "肋骨"
+      ],
+      "explanation": "氣囊外有微血管，空氣與血液在此交換氧和二氧化碳。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-09",
+      "source": "IMG_4695.jpeg.pdf PDF p.58",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          58
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "氣囊外有微血管，空氣與血液在此交換氧和二氧化碳。",
+        "因此正確答案是「氣囊」。"
+      ],
+      "optionExplanations": {
+        "氣囊": "氣囊外有微血管，空氣與血液在此交換氧和二氧化碳。",
+        "鼻孔": "鼻孔是空氣入口。",
+        "氣管": "氣管負責輸送空氣。",
+        "肋骨": "肋骨是保護構造。"
+      },
+      "memoryTips": [
+        "氣囊外有微血管，空氣與血液在此交換氧和二氧化碳。"
+      ],
+      "commonMistakes": [
+        "鼻孔是空氣入口。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-10",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "下列哪個構造有助保護肺？",
+      "answer": "肋骨籠",
+      "options": [
+        "鼻毛",
+        "小支氣管",
+        "氣囊",
+        "肋骨籠"
+      ],
+      "explanation": "肋骨籠圍繞肺，提供保護。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-10",
+      "source": "IMG_4695.jpeg.pdf PDF p.59",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          59
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "肋骨籠圍繞肺，提供保護。",
+        "因此正確答案是「肋骨籠」。"
+      ],
+      "optionExplanations": {
+        "肋骨籠": "肋骨籠圍繞肺，提供保護。",
+        "鼻毛": "鼻毛主要阻隔部分塵粒。",
+        "小支氣管": "小支氣管輸送空氣。",
+        "氣囊": "氣囊負責氣體交換。"
+      },
+      "memoryTips": [
+        "肋骨籠圍繞肺，提供保護。"
+      ],
+      "commonMistakes": [
+        "鼻毛主要阻隔部分塵粒。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-11",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "在氣囊內，氧的移動方向是甚麼？",
+      "answer": "由氣囊進入微血管血液",
+      "options": [
+        "由肋骨進入氣囊",
+        "由血液進入鼻孔",
+        "由氣囊進入微血管血液",
+        "由血液進入氣囊"
+      ],
+      "explanation": "吸入的氧經氣囊壁進入微血管，再由血液輸送到細胞。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-11",
+      "source": "IMG_4695.jpeg.pdf PDF p.61",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          61
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "吸入的氧經氣囊壁進入微血管，再由血液輸送到細胞。",
+        "因此正確答案是「由氣囊進入微血管血液」。"
+      ],
+      "optionExplanations": {
+        "由氣囊進入微血管血液": "吸入的氧經氣囊壁進入微血管，再由血液輸送到細胞。",
+        "由血液進入氣囊": "這是二氧化碳的主要交換方向。",
+        "由肋骨進入氣囊": "肋骨不供應氧。",
+        "由血液進入鼻孔": "血液不直接流入鼻孔。"
+      },
+      "memoryTips": [
+        "吸入的氧經氣囊壁進入微血管，再由血液輸送到細胞。"
+      ],
+      "commonMistakes": [
+        "這是二氧化碳的主要交換方向。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-12",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "氣囊附近的二氧化碳主要向哪裏移動？",
+      "answer": "由微血管血液進入氣囊",
+      "options": [
+        "由肋骨進入血液",
+        "由微血管血液進入氣囊",
+        "由氣囊進入血液",
+        "由鼻孔進入血液"
+      ],
+      "explanation": "細胞產生的二氧化碳由血液運到肺，進入氣囊後呼出。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-12",
+      "source": "IMG_4695.jpeg.pdf PDF p.61",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          61
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "細胞產生的二氧化碳由血液運到肺，進入氣囊後呼出。",
+        "因此正確答案是「由微血管血液進入氣囊」。"
+      ],
+      "optionExplanations": {
+        "由微血管血液進入氣囊": "細胞產生的二氧化碳由血液運到肺，進入氣囊後呼出。",
+        "由氣囊進入血液": "這是氧的主要方向。",
+        "由鼻孔進入血液": "鼻孔不是交換位置。",
+        "由肋骨進入血液": "肋骨不負責這項交換。"
+      },
+      "memoryTips": [
+        "細胞產生的二氧化碳由血液運到肺，進入氣囊後呼出。"
+      ],
+      "commonMistakes": [
+        "這是氧的主要方向。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-13",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "每100份吸入空氣約有21份氧，呼出空氣約有多少份氧？",
+      "answer": "16",
+      "options": [
+        "16",
+        "0",
+        "78",
+        "4"
+      ],
+      "explanation": "教材表列呼出空氣氧約16%，低於吸入的21%。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-13",
+      "source": "IMG_4695.jpeg.pdf PDF p.62",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          62
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "教材表列呼出空氣氧約16%，低於吸入的21%。",
+        "因此正確答案是「16」。"
+      ],
+      "optionExplanations": {
+        "0": "呼出空氣仍含氧。",
+        "4": "4%是呼出二氧化碳的比例。",
+        "16": "教材表列呼出空氣氧約16%，低於吸入的21%。",
+        "78": "78%是氮的比例。"
+      },
+      "memoryTips": [
+        "教材表列呼出空氣氧約16%，低於吸入的21%。"
+      ],
+      "commonMistakes": [
+        "呼出空氣仍含氧。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-14",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "呼出空氣的二氧化碳約佔多少？",
+      "answer": "4%",
+      "options": [
+        "0.04%",
+        "21%",
+        "78%",
+        "4%"
+      ],
+      "explanation": "教材表列呼出二氧化碳約4%，吸入則約0.04%。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-14",
+      "source": "IMG_4695.jpeg.pdf PDF p.62",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          62
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "教材表列呼出二氧化碳約4%，吸入則約0.04%。",
+        "因此正確答案是「4%」。"
+      ],
+      "optionExplanations": {
+        "4%": "教材表列呼出二氧化碳約4%，吸入則約0.04%。",
+        "0.04%": "這是吸入空氣的比例。",
+        "21%": "21%是吸入氧的比例。",
+        "78%": "78%是氮的比例。"
+      },
+      "memoryTips": [
+        "教材表列呼出二氧化碳約4%，吸入則約0.04%。"
+      ],
+      "commonMistakes": [
+        "這是吸入空氣的比例。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-15",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "吸入及呼出空氣中哪種氣體的比例大致不變？",
+      "answer": "氮",
+      "options": [
+        "二氧化碳",
+        "水汽",
+        "氮",
+        "氧"
+      ],
+      "explanation": "教材表列兩者氮均約78%。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-15",
+      "source": "IMG_4695.jpeg.pdf PDF p.62",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          62
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "教材表列兩者氮均約78%。",
+        "因此正確答案是「氮」。"
+      ],
+      "optionExplanations": {
+        "氮": "教材表列兩者氮均約78%。",
+        "氧": "氧比例下降。",
+        "二氧化碳": "二氧化碳比例上升。",
+        "水汽": "呼出水汽較多。"
+      },
+      "memoryTips": [
+        "教材表列兩者氮均約78%。"
+      ],
+      "commonMistakes": [
+        "氧比例下降。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-16",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "大量氣囊如何提高氣體交換效率？",
+      "answer": "提供較大表面積",
+      "options": [
+        "阻止二氧化碳排出",
+        "提供較大表面積",
+        "令氧完全消失",
+        "令血液停止流動"
+      ],
+      "explanation": "氣囊數量多，總表面積大，有利氣體交換。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-16",
+      "source": "IMG_4695.jpeg.pdf PDF p.63",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          63
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "氣囊數量多，總表面積大，有利氣體交換。",
+        "因此正確答案是「提供較大表面積」。"
+      ],
+      "optionExplanations": {
+        "提供較大表面積": "氣囊數量多，總表面積大，有利氣體交換。",
+        "令氧完全消失": "氧須進入血液。",
+        "令血液停止流動": "血液須流動才能運送氣體。",
+        "阻止二氧化碳排出": "二氧化碳需要排出。"
+      },
+      "memoryTips": [
+        "氣囊數量多，總表面積大，有利氣體交換。"
+      ],
+      "commonMistakes": [
+        "氧須進入血液。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-17",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "香煙中的一氧化碳對血液有何影響？",
+      "answer": "降低血液攜氧能力",
+      "options": [
+        "降低血液攜氧能力",
+        "增加血液攜氧能力",
+        "使血液製造氧",
+        "使氣囊面積增大"
+      ],
+      "explanation": "一氧化碳降低血液攜氧能力，令輸送到細胞的氧減少。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-17",
+      "source": "IMG_4695.jpeg.pdf PDF p.65",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          65
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "一氧化碳降低血液攜氧能力，令輸送到細胞的氧減少。",
+        "因此正確答案是「降低血液攜氧能力」。"
+      ],
+      "optionExplanations": {
+        "降低血液攜氧能力": "一氧化碳降低血液攜氧能力，令輸送到細胞的氧減少。",
+        "增加血液攜氧能力": "方向相反。",
+        "使血液製造氧": "血液不製造氧。",
+        "使氣囊面積增大": "並非氣囊表面積的增加。"
+      },
+      "memoryTips": [
+        "一氧化碳降低血液攜氧能力，令輸送到細胞的氧減少。"
+      ],
+      "commonMistakes": [
+        "方向相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-18",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "焦油覆蓋部分氣囊表面會有甚麼影響？",
+      "answer": "降低氣體交換效率",
+      "options": [
+        "增加氣體交換效率",
+        "增加吸入氧比例至100%",
+        "令氣囊製造葡萄糖",
+        "降低氣體交換效率"
+      ],
+      "explanation": "焦油阻礙氣體交換，令交換效率下降。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-18",
+      "source": "IMG_4695.jpeg.pdf PDF p.65",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          65
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "焦油阻礙氣體交換，令交換效率下降。",
+        "因此正確答案是「降低氣體交換效率」。"
+      ],
+      "optionExplanations": {
+        "降低氣體交換效率": "焦油阻礙氣體交換，令交換效率下降。",
+        "增加氣體交換效率": "與實際影響相反。",
+        "增加吸入氧比例至100%": "吸入空氣不是純氧。",
+        "令氣囊製造葡萄糖": "氣囊不進行光合作用。"
+      },
+      "memoryTips": [
+        "焦油阻礙氣體交換，令交換效率下降。"
+      ],
+      "commonMistakes": [
+        "與實際影響相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l5-core-19",
+      "subject": "science",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "以下哪種疾病與吸煙有關？",
+      "answer": "肺癌",
+      "options": [
+        "植物缺水",
+        "電路短路",
+        "肺癌",
+        "光合作用停止"
+      ],
+      "explanation": "教材列出吸煙可引致肺癌等疾病。",
+      "topic": "7.5 動物的氣體交換",
+      "difficulty": "理解",
+      "knowledgeId": "science-l5-core-19",
+      "source": "IMG_4695.jpeg.pdf PDF p.68",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          68
+        ],
+        "section": "7.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "教材列出吸煙可引致肺癌等疾病。",
+        "因此正確答案是「肺癌」。"
+      ],
+      "optionExplanations": {
+        "肺癌": "教材列出吸煙可引致肺癌等疾病。",
+        "光合作用停止": "光合作用是植物過程。",
+        "植物缺水": "植物缺水不是人體疾病。",
+        "電路短路": "短路是電學現象。"
+      },
+      "memoryTips": [
+        "教材列出吸煙可引致肺癌等疾病。"
+      ],
+      "commonMistakes": [
+        "光合作用是植物過程。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l6-core-01",
+      "subject": "science",
+      "level": 6,
+      "type": "multiple-choice",
+      "question": "大自然中哪兩個過程有助維持氧與二氧化碳平衡？",
+      "answer": "光合作用和呼吸作用",
+      "options": [
+        "溶解和過濾",
+        "光合作用和呼吸作用",
+        "蒸發和凝結",
+        "熔化和凝固"
+      ],
+      "explanation": "光合作用消耗二氧化碳並釋出氧，呼吸作用消耗氧並釋出二氧化碳。",
+      "topic": "7.6 大自然中氧和二氧化碳的平衡",
+      "difficulty": "理解",
+      "knowledgeId": "science-l6-core-01",
+      "source": "IMG_4695.jpeg.pdf PDF p.70",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          70
+        ],
+        "section": "7.6"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "光合作用消耗二氧化碳並釋出氧，呼吸作用消耗氧並釋出二氧化碳。",
+        "因此正確答案是「光合作用和呼吸作用」。"
+      ],
+      "optionExplanations": {
+        "光合作用和呼吸作用": "光合作用消耗二氧化碳並釋出氧，呼吸作用消耗氧並釋出二氧化碳。",
+        "蒸發和凝結": "水的狀態變化不是這兩種氣體的主要交換過程。",
+        "熔化和凝固": "熔化凝固是物態變化。",
+        "溶解和過濾": "溶解過濾並非教材所述平衡機制。"
+      },
+      "memoryTips": [
+        "光合作用消耗二氧化碳並釋出氧，呼吸作用消耗氧並釋出二氧化碳。"
+      ],
+      "commonMistakes": [
+        "水的狀態變化不是這兩種氣體的主要交換過程。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l6-core-02",
+      "subject": "science",
+      "level": 6,
+      "type": "multiple-choice",
+      "question": "大量燃燒化石燃料會令大氣中哪種氣體增加？",
+      "answer": "二氧化碳",
+      "options": [
+        "二氧化碳",
+        "氧",
+        "氮必然倍增",
+        "氦"
+      ],
+      "explanation": "燃燒化石燃料會釋出二氧化碳。",
+      "topic": "7.6 大自然中氧和二氧化碳的平衡",
+      "difficulty": "理解",
+      "knowledgeId": "science-l6-core-02",
+      "source": "IMG_4695.jpeg.pdf PDF p.71",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          71
+        ],
+        "section": "7.6"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "燃燒化石燃料會釋出二氧化碳。",
+        "因此正確答案是「二氧化碳」。"
+      ],
+      "optionExplanations": {
+        "二氧化碳": "燃燒化石燃料會釋出二氧化碳。",
+        "氧": "燃燒消耗氧。",
+        "氮必然倍增": "教材未指出氮倍增。",
+        "氦": "氦不是主要燃燒產物。"
+      },
+      "memoryTips": [
+        "燃燒化石燃料會釋出二氧化碳。"
+      ],
+      "commonMistakes": [
+        "燃燒消耗氧。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l6-core-03",
+      "subject": "science",
+      "level": 6,
+      "type": "multiple-choice",
+      "question": "砍伐森林如何干擾二氧化碳平衡？",
+      "answer": "減少植物吸收二氧化碳",
+      "options": [
+        "增加光合作用",
+        "使呼吸作用完全停止",
+        "令二氧化碳必然歸零",
+        "減少植物吸收二氧化碳"
+      ],
+      "explanation": "樹木減少，整體光合作用吸收二氧化碳的能力下降。",
+      "topic": "7.6 大自然中氧和二氧化碳的平衡",
+      "difficulty": "理解",
+      "knowledgeId": "science-l6-core-03",
+      "source": "IMG_4695.jpeg.pdf PDF p.72",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          72
+        ],
+        "section": "7.6"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "樹木減少，整體光合作用吸收二氧化碳的能力下降。",
+        "因此正確答案是「減少植物吸收二氧化碳」。"
+      ],
+      "optionExplanations": {
+        "減少植物吸收二氧化碳": "樹木減少，整體光合作用吸收二氧化碳的能力下降。",
+        "增加光合作用": "樹木減少通常令光合作用總量下降。",
+        "使呼吸作用完全停止": "其他生物仍呼吸。",
+        "令二氧化碳必然歸零": "二氧化碳不會因此歸零。"
+      },
+      "memoryTips": [
+        "樹木減少，整體光合作用吸收二氧化碳的能力下降。"
+      ],
+      "commonMistakes": [
+        "樹木減少通常令光合作用總量下降。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l6-core-04",
+      "subject": "science",
+      "level": 6,
+      "type": "multiple-choice",
+      "question": "溫室氣體的作用是甚麼？",
+      "answer": "保留部分地球散出的熱能",
+      "options": [
+        "製造氧",
+        "令地球完全沒有熱量",
+        "保留部分地球散出的熱能",
+        "阻止所有陽光到達地球"
+      ],
+      "explanation": "溫室氣體吸收及保留部分熱能，使地球保持溫暖。",
+      "topic": "7.6 大自然中氧和二氧化碳的平衡",
+      "difficulty": "理解",
+      "knowledgeId": "science-l6-core-04",
+      "source": "IMG_4695.jpeg.pdf PDF p.73",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          73
+        ],
+        "section": "7.6"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "溫室氣體吸收及保留部分熱能，使地球保持溫暖。",
+        "因此正確答案是「保留部分地球散出的熱能」。"
+      ],
+      "optionExplanations": {
+        "保留部分地球散出的熱能": "溫室氣體吸收及保留部分熱能，使地球保持溫暖。",
+        "阻止所有陽光到達地球": "陽光仍可到達地表。",
+        "製造氧": "製造氧是光合作用的功能。",
+        "令地球完全沒有熱量": "溫室效應令地球較暖。"
+      },
+      "memoryTips": [
+        "溫室氣體吸收及保留部分熱能，使地球保持溫暖。"
+      ],
+      "commonMistakes": [
+        "陽光仍可到達地表。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l6-core-05",
+      "subject": "science",
+      "level": 6,
+      "type": "multiple-choice",
+      "question": "大氣二氧化碳水平上升可能造成甚麼？",
+      "answer": "溫室效應加強",
+      "options": [
+        "海水全部結冰",
+        "溫室效應加強",
+        "溫室效應完全消失",
+        "地球必然急速冷卻"
+      ],
+      "explanation": "二氧化碳增加可加強溫室效應，促進全球暖化。",
+      "topic": "7.6 大自然中氧和二氧化碳的平衡",
+      "difficulty": "理解",
+      "knowledgeId": "science-l6-core-05",
+      "source": "IMG_4695.jpeg.pdf PDF p.73",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          73
+        ],
+        "section": "7.6"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "二氧化碳增加可加強溫室效應，促進全球暖化。",
+        "因此正確答案是「溫室效應加強」。"
+      ],
+      "optionExplanations": {
+        "溫室效應加強": "二氧化碳增加可加強溫室效應，促進全球暖化。",
+        "溫室效應完全消失": "方向相反。",
+        "地球必然急速冷卻": "暖化並非全球急速冷卻。",
+        "海水全部結冰": "暖化可令冰融化。"
+      },
+      "memoryTips": [
+        "二氧化碳增加可加強溫室效應，促進全球暖化。"
+      ],
+      "commonMistakes": [
+        "方向相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l6-core-06",
+      "subject": "science",
+      "level": 6,
+      "type": "multiple-choice",
+      "question": "天然溫室效應對地球有何重要性？",
+      "answer": "維持適合生物生存的溫度",
+      "options": [
+        "維持適合生物生存的溫度",
+        "令所有生物死亡",
+        "完全阻止熱量散失",
+        "消除所有二氧化碳"
+      ],
+      "explanation": "天然溫室效應使地球保持適當溫度。",
+      "topic": "7.6 大自然中氧和二氧化碳的平衡",
+      "difficulty": "理解",
+      "knowledgeId": "science-l6-core-06",
+      "source": "IMG_4695.jpeg.pdf PDF p.74",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          74
+        ],
+        "section": "7.6"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "天然溫室效應使地球保持適當溫度。",
+        "因此正確答案是「維持適合生物生存的溫度」。"
+      ],
+      "optionExplanations": {
+        "維持適合生物生存的溫度": "天然溫室效應使地球保持適當溫度。",
+        "令所有生物死亡": "天然效應有維持生存的作用。",
+        "完全阻止熱量散失": "仍有熱量散失。",
+        "消除所有二氧化碳": "它不消除二氧化碳。"
+      },
+      "memoryTips": [
+        "天然溫室效應使地球保持適當溫度。"
+      ],
+      "commonMistakes": [
+        "天然效應有維持生存的作用。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l6-core-07",
+      "subject": "science",
+      "level": 6,
+      "type": "multiple-choice",
+      "question": "教材列出哪種其他溫室氣體？",
+      "answer": "甲烷",
+      "options": [
+        "氮",
+        "氧",
+        "氦",
+        "甲烷"
+      ],
+      "explanation": "甲烷是教材列出的另一種溫室氣體。",
+      "topic": "7.6 大自然中氧和二氧化碳的平衡",
+      "difficulty": "理解",
+      "knowledgeId": "science-l6-core-07",
+      "source": "IMG_4695.jpeg.pdf PDF p.74",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          74
+        ],
+        "section": "7.6"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "甲烷是教材列出的另一種溫室氣體。",
+        "因此正確答案是「甲烷」。"
+      ],
+      "optionExplanations": {
+        "甲烷": "甲烷是教材列出的另一種溫室氣體。",
+        "氮": "氮不是此處的例子。",
+        "氧": "氧不是此處的例子。",
+        "氦": "氦不是此處的例子。"
+      },
+      "memoryTips": [
+        "甲烷是教材列出的另一種溫室氣體。"
+      ],
+      "commonMistakes": [
+        "氮不是此處的例子。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l6-core-08",
+      "subject": "science",
+      "level": 6,
+      "type": "multiple-choice",
+      "question": "全球暖化造成極地冰川融化，可能有何後果？",
+      "answer": "海平面上升",
+      "options": [
+        "所有海水變淡",
+        "所有暴風雨停止",
+        "海平面上升",
+        "海平面必然下降"
+      ],
+      "explanation": "陸地冰融化流入海洋，可使海平面上升。",
+      "topic": "7.6 大自然中氧和二氧化碳的平衡",
+      "difficulty": "理解",
+      "knowledgeId": "science-l6-core-08",
+      "source": "IMG_4695.jpeg.pdf PDF p.75",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          75
+        ],
+        "section": "7.6"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "陸地冰融化流入海洋，可使海平面上升。",
+        "因此正確答案是「海平面上升」。"
+      ],
+      "optionExplanations": {
+        "海平面上升": "陸地冰融化流入海洋，可使海平面上升。",
+        "海平面必然下降": "方向相反。",
+        "所有海水變淡": "海水不會全部變淡。",
+        "所有暴風雨停止": "極端天氣風險可能增加。"
+      },
+      "memoryTips": [
+        "陸地冰融化流入海洋，可使海平面上升。"
+      ],
+      "commonMistakes": [
+        "方向相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l6-core-09",
+      "subject": "science",
+      "level": 6,
+      "type": "multiple-choice",
+      "question": "海水溫度升高可能令哪種生物受威脅？",
+      "answer": "珊瑚",
+      "options": [
+        "沒有任何生物",
+        "珊瑚",
+        "所有生物都必然繁殖更快",
+        "所有樹木必然生長更快"
+      ],
+      "explanation": "教材指出不能適應較暖氣候的生物可能死亡，例如珊瑚。",
+      "topic": "7.6 大自然中氧和二氧化碳的平衡",
+      "difficulty": "理解",
+      "knowledgeId": "science-l6-core-09",
+      "source": "IMG_4695.jpeg.pdf PDF p.75",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          75
+        ],
+        "section": "7.6"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "教材指出不能適應較暖氣候的生物可能死亡，例如珊瑚。",
+        "因此正確答案是「珊瑚」。"
+      ],
+      "optionExplanations": {
+        "珊瑚": "教材指出不能適應較暖氣候的生物可能死亡，例如珊瑚。",
+        "所有生物都必然繁殖更快": "不是所有生物都能適應。",
+        "所有樹木必然生長更快": "植物也可能受氣候變化影響。",
+        "沒有任何生物": "氣候變化會威脅生物。"
+      },
+      "memoryTips": [
+        "教材指出不能適應較暖氣候的生物可能死亡，例如珊瑚。"
+      ],
+      "commonMistakes": [
+        "不是所有生物都能適應。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l6-core-10",
+      "subject": "science",
+      "level": 6,
+      "type": "multiple-choice",
+      "question": "哪項措施有助減少化石燃料使用？",
+      "answer": "增加使用太陽能和風能",
+      "options": [
+        "增加使用太陽能和風能",
+        "增加燃煤發電",
+        "砍伐更多森林",
+        "增加不必要的耗電"
+      ],
+      "explanation": "可再生能源可減少對化石燃料的依賴。",
+      "topic": "7.6 大自然中氧和二氧化碳的平衡",
+      "difficulty": "理解",
+      "knowledgeId": "science-l6-core-10",
+      "source": "IMG_4695.jpeg.pdf PDF p.76",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          76
+        ],
+        "section": "7.6"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "可再生能源可減少對化石燃料的依賴。",
+        "因此正確答案是「增加使用太陽能和風能」。"
+      ],
+      "optionExplanations": {
+        "增加使用太陽能和風能": "可再生能源可減少對化石燃料的依賴。",
+        "增加燃煤發電": "燃煤增加化石燃料使用。",
+        "砍伐更多森林": "砍伐森林削弱吸收二氧化碳能力。",
+        "增加不必要的耗電": "浪費電力可能增加能源需求。"
+      },
+      "memoryTips": [
+        "可再生能源可減少對化石燃料的依賴。"
+      ],
+      "commonMistakes": [
+        "燃煤增加化石燃料使用。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l6-core-11",
+      "subject": "science",
+      "level": 6,
+      "type": "multiple-choice",
+      "question": "大規模植樹有助減緩全球暖化的原因是甚麼？",
+      "answer": "植物光合作用吸收二氧化碳",
+      "options": [
+        "樹木停止所有呼吸作用",
+        "樹木製造化石燃料",
+        "樹木令所有溫室氣體消失",
+        "植物光合作用吸收二氧化碳"
+      ],
+      "explanation": "植物光合作用吸收二氧化碳，有助減少大氣中二氧化碳的累積。",
+      "topic": "7.6 大自然中氧和二氧化碳的平衡",
+      "difficulty": "理解",
+      "knowledgeId": "science-l6-core-11",
+      "source": "IMG_4695.jpeg.pdf PDF p.76",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          76
+        ],
+        "section": "7.6"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "植物光合作用吸收二氧化碳，有助減少大氣中二氧化碳的累積。",
+        "因此正確答案是「植物光合作用吸收二氧化碳」。"
+      ],
+      "optionExplanations": {
+        "植物光合作用吸收二氧化碳": "植物光合作用吸收二氧化碳，有助減少大氣中二氧化碳的累積。",
+        "樹木停止所有呼吸作用": "植物仍會呼吸。",
+        "樹木製造化石燃料": "植樹不是製造化石燃料。",
+        "樹木令所有溫室氣體消失": "不能消除所有溫室氣體。"
+      },
+      "memoryTips": [
+        "植物光合作用吸收二氧化碳，有助減少大氣中二氧化碳的累積。"
+      ],
+      "commonMistakes": [
+        "植物仍會呼吸。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l8-core-01",
+      "subject": "science",
+      "level": 8,
+      "type": "multiple-choice",
+      "question": "使燈泡持續亮着需要哪兩個基本條件？",
+      "answer": "電源及閉合電路",
+      "options": [
+        "只有導線",
+        "只有開關",
+        "電源及閉合電路",
+        "電源及斷路"
+      ],
+      "explanation": "電源提供能量，閉合電路讓電荷持續流動。",
+      "topic": "8.1 簡單電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l8-core-01",
+      "source": "IMG_4695.jpeg.pdf PDF p.86",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          86
+        ],
+        "section": "8.1"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "電源提供能量，閉合電路讓電荷持續流動。",
+        "因此正確答案是「電源及閉合電路」。"
+      ],
+      "optionExplanations": {
+        "電源及閉合電路": "電源提供能量，閉合電路讓電荷持續流動。",
+        "電源及斷路": "斷路不能維持電流。",
+        "只有導線": "導線本身不能供應電能。",
+        "只有開關": "開關本身不是電源。"
+      },
+      "memoryTips": [
+        "電源提供能量，閉合電路讓電荷持續流動。"
+      ],
+      "commonMistakes": [
+        "斷路不能維持電流。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l8-core-02",
+      "subject": "science",
+      "level": 8,
+      "type": "multiple-choice",
+      "question": "開關打開使電路斷開時，燈泡會怎樣？",
+      "answer": "熄滅",
+      "options": [
+        "產生更多電能",
+        "熄滅",
+        "必然更亮",
+        "電流增大"
+      ],
+      "explanation": "電流不能沿斷開的路徑持續流動，燈泡熄滅。",
+      "topic": "8.1 簡單電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l8-core-02",
+      "source": "IMG_4695.jpeg.pdf PDF p.87",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          87
+        ],
+        "section": "8.1"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "電流不能沿斷開的路徑持續流動，燈泡熄滅。",
+        "因此正確答案是「熄滅」。"
+      ],
+      "optionExplanations": {
+        "熄滅": "電流不能沿斷開的路徑持續流動，燈泡熄滅。",
+        "必然更亮": "沒有持續電流不能更亮。",
+        "電流增大": "斷路不能維持電流。",
+        "產生更多電能": "開關不製造電能。"
+      },
+      "memoryTips": [
+        "電流不能沿斷開的路徑持續流動，燈泡熄滅。"
+      ],
+      "commonMistakes": [
+        "沒有持續電流不能更亮。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l8-core-03",
+      "subject": "science",
+      "level": 8,
+      "type": "multiple-choice",
+      "question": "哪項是電源的例子？",
+      "answer": "太陽能板",
+      "options": [
+        "太陽能板",
+        "普通開關",
+        "橡皮圈",
+        "木筷子"
+      ],
+      "explanation": "太陽能板可將光能轉化為電能，作為電源。",
+      "topic": "8.1 簡單電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l8-core-03",
+      "source": "IMG_4695.jpeg.pdf PDF p.86",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          86
+        ],
+        "section": "8.1"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "太陽能板可將光能轉化為電能，作為電源。",
+        "因此正確答案是「太陽能板」。"
+      ],
+      "optionExplanations": {
+        "太陽能板": "太陽能板可將光能轉化為電能，作為電源。",
+        "普通開關": "開關控制通斷。",
+        "橡皮圈": "橡皮圈不是電源。",
+        "木筷子": "木筷子不是電源。"
+      },
+      "memoryTips": [
+        "太陽能板可將光能轉化為電能，作為電源。"
+      ],
+      "commonMistakes": [
+        "開關控制通斷。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l8-core-04",
+      "subject": "science",
+      "level": 8,
+      "type": "multiple-choice",
+      "question": "哪種固體可導電？",
+      "answer": "鐵釘",
+      "options": [
+        "橡皮圈",
+        "木筷子",
+        "塑膠",
+        "鐵釘"
+      ],
+      "explanation": "鐵是金屬，能導電。",
+      "topic": "8.1 簡單電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l8-core-04",
+      "source": "IMG_4695.jpeg.pdf PDF p.90",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          90
+        ],
+        "section": "8.1"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "鐵是金屬，能導電。",
+        "因此正確答案是「鐵釘」。"
+      ],
+      "optionExplanations": {
+        "鐵釘": "鐵是金屬，能導電。",
+        "橡皮圈": "橡膠屬絕緣體。",
+        "木筷子": "乾木材通常屬絕緣體。",
+        "塑膠": "塑膠通常屬絕緣體。"
+      },
+      "memoryTips": [
+        "鐵是金屬，能導電。"
+      ],
+      "commonMistakes": [
+        "橡膠屬絕緣體。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l8-core-05",
+      "subject": "science",
+      "level": 8,
+      "type": "multiple-choice",
+      "question": "鉛筆芯能導電的原因是甚麼？",
+      "answer": "含石墨",
+      "options": [
+        "含乾木材",
+        "所有非金屬都導電",
+        "含石墨",
+        "含橡膠"
+      ],
+      "explanation": "石墨能導電，是教材中的非金屬導電體例子。",
+      "topic": "8.1 簡單電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l8-core-05",
+      "source": "IMG_4695.jpeg.pdf PDF p.92",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          92
+        ],
+        "section": "8.1"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "石墨能導電，是教材中的非金屬導電體例子。",
+        "因此正確答案是「含石墨」。"
+      ],
+      "optionExplanations": {
+        "含石墨": "石墨能導電，是教材中的非金屬導電體例子。",
+        "含橡膠": "橡膠通常不導電。",
+        "含乾木材": "乾木材通常不導電。",
+        "所有非金屬都導電": "並非所有非金屬都導電。"
+      },
+      "memoryTips": [
+        "石墨能導電，是教材中的非金屬導電體例子。"
+      ],
+      "commonMistakes": [
+        "橡膠通常不導電。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l8-core-06",
+      "subject": "science",
+      "level": 8,
+      "type": "multiple-choice",
+      "question": "以下哪種液體在教材的導電測試中預期不能有效導電？",
+      "answer": "蒸餾水",
+      "options": [
+        "檸檬汁",
+        "蒸餾水",
+        "鹽溶液",
+        "醋"
+      ],
+      "explanation": "蒸餾水缺乏足夠可移動離子，導電能力很低。",
+      "topic": "8.1 簡單電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l8-core-06",
+      "source": "IMG_4695.jpeg.pdf PDF p.91",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          91
+        ],
+        "section": "8.1"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "蒸餾水缺乏足夠可移動離子，導電能力很低。",
+        "因此正確答案是「蒸餾水」。"
+      ],
+      "optionExplanations": {
+        "蒸餾水": "蒸餾水缺乏足夠可移動離子，導電能力很低。",
+        "鹽溶液": "鹽溶液能導電。",
+        "醋": "醋含可導電的離子。",
+        "檸檬汁": "檸檬汁可導電。"
+      },
+      "memoryTips": [
+        "蒸餾水缺乏足夠可移動離子，導電能力很低。"
+      ],
+      "commonMistakes": [
+        "鹽溶液能導電。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l8-core-07",
+      "subject": "science",
+      "level": 8,
+      "type": "multiple-choice",
+      "question": "電線外層常用塑膠的原因是甚麼？",
+      "answer": "塑膠是絕緣體",
+      "options": [
+        "塑膠是絕緣體",
+        "塑膠是電源",
+        "塑膠能增加電壓",
+        "塑膠是良好導電體"
+      ],
+      "explanation": "塑膠可阻止電流輕易流到外面，提供絕緣。",
+      "topic": "8.1 簡單電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l8-core-07",
+      "source": "IMG_4695.jpeg.pdf PDF p.92",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          92
+        ],
+        "section": "8.1"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "塑膠可阻止電流輕易流到外面，提供絕緣。",
+        "因此正確答案是「塑膠是絕緣體」。"
+      ],
+      "optionExplanations": {
+        "塑膠是絕緣體": "塑膠可阻止電流輕易流到外面，提供絕緣。",
+        "塑膠是電源": "不能提供電能。",
+        "塑膠能增加電壓": "不會用來升壓。",
+        "塑膠是良好導電體": "與其絕緣性質相反。"
+      },
+      "memoryTips": [
+        "塑膠可阻止電流輕易流到外面，提供絕緣。"
+      ],
+      "commonMistakes": [
+        "不能提供電能。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l8-core-08",
+      "subject": "science",
+      "level": 8,
+      "type": "multiple-choice",
+      "question": "開關閉合時，開關的導電部分有何變化？",
+      "answer": "互相接觸",
+      "options": [
+        "必然熔化",
+        "完全分離",
+        "轉化為電源",
+        "互相接觸"
+      ],
+      "explanation": "導電部分接觸，形成完整電路。",
+      "topic": "8.1 簡單電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l8-core-08",
+      "source": "IMG_4695.jpeg.pdf PDF p.93",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          93
+        ],
+        "section": "8.1"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "導電部分接觸，形成完整電路。",
+        "因此正確答案是「互相接觸」。"
+      ],
+      "optionExplanations": {
+        "互相接觸": "導電部分接觸，形成完整電路。",
+        "必然熔化": "正常操作不需熔化。",
+        "完全分離": "分離會造成斷路。",
+        "轉化為電源": "開關不供電。"
+      },
+      "memoryTips": [
+        "導電部分接觸，形成完整電路。"
+      ],
+      "commonMistakes": [
+        "正常操作不需熔化。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l8-core-09",
+      "subject": "science",
+      "level": 8,
+      "type": "multiple-choice",
+      "question": "電池電路符號中的長線代表哪一極？",
+      "answer": "正極",
+      "options": [
+        "地線",
+        "開關",
+        "正極",
+        "負極"
+      ],
+      "explanation": "長線代表電池正極，短線代表負極。",
+      "topic": "8.1 簡單電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l8-core-09",
+      "source": "IMG_4695.jpeg.pdf PDF p.94",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          94
+        ],
+        "section": "8.1"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "長線代表電池正極，短線代表負極。",
+        "因此正確答案是「正極」。"
+      ],
+      "optionExplanations": {
+        "正極": "長線代表電池正極，短線代表負極。",
+        "負極": "負極用短線表示。",
+        "地線": "並非地線符號。",
+        "開關": "開關有另一符號。"
+      },
+      "memoryTips": [
+        "長線代表電池正極，短線代表負極。"
+      ],
+      "commonMistakes": [
+        "負極用短線表示。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l8-core-10",
+      "subject": "science",
+      "level": 8,
+      "type": "multiple-choice",
+      "question": "兩條導線交叉處有實心點，通常表示甚麼？",
+      "answer": "導線相連",
+      "options": [
+        "燈泡",
+        "導線相連",
+        "導線必定不相連",
+        "電池正極"
+      ],
+      "explanation": "教材以實心點表示導線接點。",
+      "topic": "8.1 簡單電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l8-core-10",
+      "source": "IMG_4695.jpeg.pdf PDF p.94",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          94
+        ],
+        "section": "8.1"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "教材以實心點表示導線接點。",
+        "因此正確答案是「導線相連」。"
+      ],
+      "optionExplanations": {
+        "導線相連": "教材以實心點表示導線接點。",
+        "導線必定不相連": "沒有接點才可能表示不相連。",
+        "電池正極": "正極是電池的一部分。",
+        "燈泡": "燈泡有獨立符號。"
+      },
+      "memoryTips": [
+        "教材以實心點表示導線接點。"
+      ],
+      "commonMistakes": [
+        "沒有接點才可能表示不相連。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l8-core-11",
+      "subject": "science",
+      "level": 8,
+      "type": "multiple-choice",
+      "question": "繪畫電路圖時應用甚麼表示導線？",
+      "answer": "直線",
+      "options": [
+        "直線",
+        "實物照片",
+        "陰影",
+        "文字代替所有符號"
+      ],
+      "explanation": "電路圖以標準符號及直線表示元件和連接。",
+      "topic": "8.1 簡單電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l8-core-11",
+      "source": "IMG_4695.jpeg.pdf PDF p.96",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          96
+        ],
+        "section": "8.1"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "電路圖以標準符號及直線表示元件和連接。",
+        "因此正確答案是「直線」。"
+      ],
+      "optionExplanations": {
+        "直線": "電路圖以標準符號及直線表示元件和連接。",
+        "實物照片": "電路圖不必使用照片。",
+        "陰影": "陰影不能表示接線。",
+        "文字代替所有符號": "標準符號可清楚表示元件。"
+      },
+      "memoryTips": [
+        "電路圖以標準符號及直線表示元件和連接。"
+      ],
+      "commonMistakes": [
+        "電路圖不必使用照片。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l8-core-12",
+      "subject": "science",
+      "level": 8,
+      "type": "multiple-choice",
+      "question": "電池令燈泡亮着，主要能量轉換是甚麼？",
+      "answer": "化學能→電能→光能和熱能",
+      "options": [
+        "光能→化學能→電能",
+        "熱能→化學能→光能",
+        "動能→光能而沒有電能",
+        "化學能→電能→光能和熱能"
+      ],
+      "explanation": "電池儲存化學能，轉成電能；燈泡再轉成光能及熱能。",
+      "topic": "8.1 簡單電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l8-core-12",
+      "source": "IMG_4695.jpeg.pdf PDF p.87",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          87
+        ],
+        "section": "8.1"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "電池儲存化學能，轉成電能；燈泡再轉成光能及熱能。",
+        "因此正確答案是「化學能→電能→光能和熱能」。"
+      ],
+      "optionExplanations": {
+        "化學能→電能→光能和熱能": "電池儲存化學能，轉成電能；燈泡再轉成光能及熱能。",
+        "光能→化學能→電能": "這不是電池供電的順序。",
+        "熱能→化學能→光能": "不符此電路能量來源。",
+        "動能→光能而沒有電能": "電路涉及電能。"
+      },
+      "memoryTips": [
+        "電池儲存化學能，轉成電能；燈泡再轉成光能及熱能。"
+      ],
+      "commonMistakes": [
+        "這不是電池供電的順序。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l9-core-01",
+      "subject": "science",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "甚麼是電流？",
+      "answer": "電荷的流動",
+      "options": [
+        "電池的體積",
+        "導線的長度",
+        "電荷的流動",
+        "電荷的質量"
+      ],
+      "explanation": "電流是電荷的流動。",
+      "topic": "8.2 電流",
+      "difficulty": "理解",
+      "knowledgeId": "science-l9-core-01",
+      "source": "IMG_4695.jpeg.pdf PDF p.100",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          100
+        ],
+        "section": "8.2"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "電流是電荷的流動。",
+        "因此正確答案是「電荷的流動」。"
+      ],
+      "optionExplanations": {
+        "電荷的流動": "電流是電荷的流動。",
+        "電荷的質量": "質量不是流動。",
+        "電池的體積": "體積不是電流。",
+        "導線的長度": "長度是導線的物理尺寸。"
+      },
+      "memoryTips": [
+        "電流是電荷的流動。"
+      ],
+      "commonMistakes": [
+        "質量不是流動。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l9-core-02",
+      "subject": "science",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "在外電路中，傳統電流方向由電池哪一極流向哪一極？",
+      "answer": "正極流向負極",
+      "options": [
+        "沒有固定方向",
+        "正極流向負極",
+        "負極流向正極",
+        "只流向開關"
+      ],
+      "explanation": "教材以正極流向負極表示傳統電流方向。",
+      "topic": "8.2 電流",
+      "difficulty": "理解",
+      "knowledgeId": "science-l9-core-02",
+      "source": "IMG_4695.jpeg.pdf PDF p.100",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          100
+        ],
+        "section": "8.2"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "教材以正極流向負極表示傳統電流方向。",
+        "因此正確答案是「正極流向負極」。"
+      ],
+      "optionExplanations": {
+        "正極流向負極": "教材以正極流向負極表示傳統電流方向。",
+        "負極流向正極": "不是教材所用的傳統方向。",
+        "只流向開關": "電流沿閉合路徑流動。",
+        "沒有固定方向": "此直流電路有指定方向。"
+      },
+      "memoryTips": [
+        "教材以正極流向負極表示傳統電流方向。"
+      ],
+      "commonMistakes": [
+        "不是教材所用的傳統方向。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l9-core-03",
+      "subject": "science",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "量度電流的儀器是甚麼？",
+      "answer": "安培計",
+      "options": [
+        "安培計",
+        "伏特計",
+        "溫度計",
+        "秒錶"
+      ],
+      "explanation": "安培計量度電流。",
+      "topic": "8.2 電流",
+      "difficulty": "理解",
+      "knowledgeId": "science-l9-core-03",
+      "source": "IMG_4695.jpeg.pdf PDF p.101",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          101
+        ],
+        "section": "8.2"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "安培計量度電流。",
+        "因此正確答案是「安培計」。"
+      ],
+      "optionExplanations": {
+        "安培計": "安培計量度電流。",
+        "伏特計": "伏特計量度電壓。",
+        "溫度計": "溫度計量度溫度。",
+        "秒錶": "秒錶量度時間。"
+      },
+      "memoryTips": [
+        "安培計量度電流。"
+      ],
+      "commonMistakes": [
+        "伏特計量度電壓。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l9-core-04",
+      "subject": "science",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "電流的單位是甚麼？",
+      "answer": "安培（A）",
+      "options": [
+        "伏特（V）",
+        "歐姆（Ω）",
+        "攝氏度（°C）",
+        "安培（A）"
+      ],
+      "explanation": "電流以安培表示。",
+      "topic": "8.2 電流",
+      "difficulty": "理解",
+      "knowledgeId": "science-l9-core-04",
+      "source": "IMG_4695.jpeg.pdf PDF p.101",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          101
+        ],
+        "section": "8.2"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "電流以安培表示。",
+        "因此正確答案是「安培（A）」。"
+      ],
+      "optionExplanations": {
+        "安培（A）": "電流以安培表示。",
+        "伏特（V）": "伏特量度電壓。",
+        "歐姆（Ω）": "歐姆量度電阻。",
+        "攝氏度（°C）": "攝氏度量度溫度。"
+      },
+      "memoryTips": [
+        "電流以安培表示。"
+      ],
+      "commonMistakes": [
+        "伏特量度電壓。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l9-core-05",
+      "subject": "science",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "500 mA 等於多少 A？",
+      "answer": "0.5 A",
+      "options": [
+        "50 A",
+        "500 A",
+        "0.5 A",
+        "5 A"
+      ],
+      "explanation": "1 A=1000 mA，所以500÷1000=0.5 A。",
+      "topic": "8.2 電流",
+      "difficulty": "理解",
+      "knowledgeId": "science-l9-core-05",
+      "source": "IMG_4695.jpeg.pdf PDF p.101",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          101
+        ],
+        "section": "8.2"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "1 A=1000 mA，所以500÷1000=0.5 A。",
+        "因此正確答案是「0.5 A」。"
+      ],
+      "optionExplanations": {
+        "0.5 A": "1 A=1000 mA，所以500÷1000=0.5 A。",
+        "5 A": "小數點移錯。",
+        "50 A": "換算倍數錯誤。",
+        "500 A": "未作單位換算。"
+      },
+      "memoryTips": [
+        "1 A=1000 mA，所以500÷1000=0.5 A。"
+      ],
+      "commonMistakes": [
+        "小數點移錯。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l9-core-06",
+      "subject": "science",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "安培計量度燈泡電流時應怎樣接駁？",
+      "answer": "與燈泡串聯",
+      "options": [
+        "不接入電路",
+        "與燈泡串聯",
+        "與燈泡並聯",
+        "直接跨接電池兩極"
+      ],
+      "explanation": "串聯使流過燈泡的電流亦流過安培計。",
+      "topic": "8.2 電流",
+      "difficulty": "理解",
+      "knowledgeId": "science-l9-core-06",
+      "source": "IMG_4695.jpeg.pdf PDF p.102",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          102
+        ],
+        "section": "8.2"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "串聯使流過燈泡的電流亦流過安培計。",
+        "因此正確答案是「與燈泡串聯」。"
+      ],
+      "optionExplanations": {
+        "與燈泡串聯": "串聯使流過燈泡的電流亦流過安培計。",
+        "與燈泡並聯": "並聯不是正確量度該電流的方法。",
+        "直接跨接電池兩極": "直接跨接可能損壞儀器。",
+        "不接入電路": "未接入不能量度。"
+      },
+      "memoryTips": [
+        "串聯使流過燈泡的電流亦流過安培計。"
+      ],
+      "commonMistakes": [
+        "並聯不是正確量度該電流的方法。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l9-core-07",
+      "subject": "science",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "安培計紅色端鈕應接向哪一極？",
+      "answer": "電池正極方向",
+      "options": [
+        "電池正極方向",
+        "電池負極方向",
+        "任何方向都完全相同",
+        "絕緣體"
+      ],
+      "explanation": "安培計紅色端鈕接向正極，黑色接向負極。",
+      "topic": "8.2 電流",
+      "difficulty": "理解",
+      "knowledgeId": "science-l9-core-07",
+      "source": "IMG_4695.jpeg.pdf PDF p.102",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          102
+        ],
+        "section": "8.2"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "安培計紅色端鈕接向正極，黑色接向負極。",
+        "因此正確答案是「電池正極方向」。"
+      ],
+      "optionExplanations": {
+        "電池正極方向": "安培計紅色端鈕接向正極，黑色接向負極。",
+        "電池負極方向": "極性倒轉。",
+        "任何方向都完全相同": "接駁方向會影響讀數。",
+        "絕緣體": "絕緣體不能形成正常電路。"
+      },
+      "memoryTips": [
+        "安培計紅色端鈕接向正極，黑色接向負極。"
+      ],
+      "commonMistakes": [
+        "極性倒轉。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l9-core-08",
+      "subject": "science",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "在同一簡單電路中增加同向電池數目，通常有何結果？",
+      "answer": "電流增大，燈泡較亮",
+      "options": [
+        "電流減小，燈泡較暗",
+        "電流必然為零",
+        "燈泡必然沒有變化",
+        "電流增大，燈泡較亮"
+      ],
+      "explanation": "同向電池增加電壓，教材實驗觀察到電流增加及燈泡變亮。",
+      "topic": "8.2 電流",
+      "difficulty": "理解",
+      "knowledgeId": "science-l9-core-08",
+      "source": "IMG_4695.jpeg.pdf PDF p.104",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          104
+        ],
+        "section": "8.2"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "同向電池增加電壓，教材實驗觀察到電流增加及燈泡變亮。",
+        "因此正確答案是「電流增大，燈泡較亮」。"
+      ],
+      "optionExplanations": {
+        "電流增大，燈泡較亮": "同向電池增加電壓，教材實驗觀察到電流增加及燈泡變亮。",
+        "電流減小，燈泡較暗": "與實驗趨勢相反。",
+        "電流必然為零": "閉合電路仍有電流。",
+        "燈泡必然沒有變化": "實驗顯示亮度可改變。"
+      },
+      "memoryTips": [
+        "同向電池增加電壓，教材實驗觀察到電流增加及燈泡變亮。"
+      ],
+      "commonMistakes": [
+        "與實驗趨勢相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l9-core-09",
+      "subject": "science",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "電熨斗主要利用電流的哪種效應？",
+      "answer": "熱效應",
+      "options": [
+        "氣體交換",
+        "光合作用",
+        "熱效應",
+        "磁效應"
+      ],
+      "explanation": "電流通過發熱元件產生熱能。",
+      "topic": "8.2 電流",
+      "difficulty": "理解",
+      "knowledgeId": "science-l9-core-09",
+      "source": "IMG_4695.jpeg.pdf PDF p.108",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          108
+        ],
+        "section": "8.2"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "電流通過發熱元件產生熱能。",
+        "因此正確答案是「熱效應」。"
+      ],
+      "optionExplanations": {
+        "熱效應": "電流通過發熱元件產生熱能。",
+        "磁效應": "電磁鐵利用磁效應。",
+        "氣體交換": "氣體交換是生物過程。",
+        "光合作用": "光合作用是植物過程。"
+      },
+      "memoryTips": [
+        "電流通過發熱元件產生熱能。"
+      ],
+      "commonMistakes": [
+        "電磁鐵利用磁效應。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l9-core-10",
+      "subject": "science",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "電流通過繞着鐵釘的線圈，鐵釘變成甚麼？",
+      "answer": "電磁鐵",
+      "options": [
+        "溫度計",
+        "電磁鐵",
+        "絕緣體",
+        "電池"
+      ],
+      "explanation": "通電線圈產生磁效應，使鐵釘成為電磁鐵。",
+      "topic": "8.2 電流",
+      "difficulty": "理解",
+      "knowledgeId": "science-l9-core-10",
+      "source": "IMG_4695.jpeg.pdf PDF p.110",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          110
+        ],
+        "section": "8.2"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "通電線圈產生磁效應，使鐵釘成為電磁鐵。",
+        "因此正確答案是「電磁鐵」。"
+      ],
+      "optionExplanations": {
+        "電磁鐵": "通電線圈產生磁效應，使鐵釘成為電磁鐵。",
+        "絕緣體": "鐵仍能導電。",
+        "電池": "沒有變成電源。",
+        "溫度計": "並非量度溫度儀器。"
+      },
+      "memoryTips": [
+        "通電線圈產生磁效應，使鐵釘成為電磁鐵。"
+      ],
+      "commonMistakes": [
+        "鐵仍能導電。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l9-core-11",
+      "subject": "science",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "電磁鐵斷電後，吸引萬字夾的能力通常如何改變？",
+      "answer": "減弱或消失",
+      "options": [
+        "減弱或消失",
+        "必然增強",
+        "必然完全不變",
+        "變成電源"
+      ],
+      "explanation": "電流停止，線圈的磁效應消失或顯著減弱。",
+      "topic": "8.2 電流",
+      "difficulty": "理解",
+      "knowledgeId": "science-l9-core-11",
+      "source": "IMG_4695.jpeg.pdf PDF p.110",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          110
+        ],
+        "section": "8.2"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "電流停止，線圈的磁效應消失或顯著減弱。",
+        "因此正確答案是「減弱或消失」。"
+      ],
+      "optionExplanations": {
+        "減弱或消失": "電流停止，線圈的磁效應消失或顯著減弱。",
+        "必然增強": "沒有通電不會因此增強磁效應。",
+        "必然完全不變": "磁效應依賴電流。",
+        "變成電源": "電磁鐵不是電源。"
+      },
+      "memoryTips": [
+        "電流停止，線圈的磁效應消失或顯著減弱。"
+      ],
+      "commonMistakes": [
+        "沒有通電不會因此增強磁效應。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l9-core-12",
+      "subject": "science",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "電磁起重機的優點是甚麼？",
+      "answer": "可控制通斷電流以吸起和放下磁性物料",
+      "options": [
+        "可吸起所有塑膠",
+        "不需要任何電能",
+        "只能永遠吸住物料",
+        "可控制通斷電流以吸起和放下磁性物料"
+      ],
+      "explanation": "通電產生磁力，斷電可放下磁性物料。",
+      "topic": "8.2 電流",
+      "difficulty": "理解",
+      "knowledgeId": "science-l9-core-12",
+      "source": "IMG_4695.jpeg.pdf PDF p.111",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          111
+        ],
+        "section": "8.2"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "通電產生磁力，斷電可放下磁性物料。",
+        "因此正確答案是「可控制通斷電流以吸起和放下磁性物料」。"
+      ],
+      "optionExplanations": {
+        "可控制通斷電流以吸起和放下磁性物料": "通電產生磁力，斷電可放下磁性物料。",
+        "可吸起所有塑膠": "塑膠不是一般磁性物料。",
+        "不需要任何電能": "電磁鐵需要電流。",
+        "只能永遠吸住物料": "磁力可透過開關控制。"
+      },
+      "memoryTips": [
+        "通電產生磁力，斷電可放下磁性物料。"
+      ],
+      "commonMistakes": [
+        "塑膠不是一般磁性物料。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l10-core-01",
+      "subject": "science",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "電池的電壓表示甚麼？",
+      "answer": "電池可向電路中電荷提供多少能量的程度",
+      "options": [
+        "導線的長度",
+        "燈泡的數量",
+        "電池可向電路中電荷提供多少能量的程度",
+        "電池的重量"
+      ],
+      "explanation": "教材以電壓表示電源向電荷提供能量的程度。",
+      "topic": "8.3 電壓",
+      "difficulty": "理解",
+      "knowledgeId": "science-l10-core-01",
+      "source": "IMG_4695.jpeg.pdf PDF p.114",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          114
+        ],
+        "section": "8.3"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "教材以電壓表示電源向電荷提供能量的程度。",
+        "因此正確答案是「電池可向電路中電荷提供多少能量的程度」。"
+      ],
+      "optionExplanations": {
+        "電池可向電路中電荷提供多少能量的程度": "教材以電壓表示電源向電荷提供能量的程度。",
+        "電池的重量": "重量不是電壓。",
+        "導線的長度": "長度不是電壓。",
+        "燈泡的數量": "數量不等於電壓。"
+      },
+      "memoryTips": [
+        "教材以電壓表示電源向電荷提供能量的程度。"
+      ],
+      "commonMistakes": [
+        "重量不是電壓。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l10-core-02",
+      "subject": "science",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "量度電壓應使用哪種儀器？",
+      "answer": "伏特計",
+      "options": [
+        "溫度計",
+        "伏特計",
+        "安培計",
+        "秒錶"
+      ],
+      "explanation": "伏特計量度電壓，單位是伏特。",
+      "topic": "8.3 電壓",
+      "difficulty": "理解",
+      "knowledgeId": "science-l10-core-02",
+      "source": "IMG_4695.jpeg.pdf PDF p.115",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          115
+        ],
+        "section": "8.3"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "伏特計量度電壓，單位是伏特。",
+        "因此正確答案是「伏特計」。"
+      ],
+      "optionExplanations": {
+        "伏特計": "伏特計量度電壓，單位是伏特。",
+        "安培計": "安培計量度電流。",
+        "秒錶": "秒錶量度時間。",
+        "溫度計": "溫度計量度溫度。"
+      },
+      "memoryTips": [
+        "伏特計量度電壓，單位是伏特。"
+      ],
+      "commonMistakes": [
+        "安培計量度電流。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l10-core-03",
+      "subject": "science",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "電壓的單位是甚麼？",
+      "answer": "伏特（V）",
+      "options": [
+        "伏特（V）",
+        "安培（A）",
+        "歐姆（Ω）",
+        "米（m）"
+      ],
+      "explanation": "電壓以伏特表示。",
+      "topic": "8.3 電壓",
+      "difficulty": "理解",
+      "knowledgeId": "science-l10-core-03",
+      "source": "IMG_4695.jpeg.pdf PDF p.115",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          115
+        ],
+        "section": "8.3"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "電壓以伏特表示。",
+        "因此正確答案是「伏特（V）」。"
+      ],
+      "optionExplanations": {
+        "伏特（V）": "電壓以伏特表示。",
+        "安培（A）": "A是電流單位。",
+        "歐姆（Ω）": "Ω是電阻單位。",
+        "米（m）": "m是長度單位。"
+      },
+      "memoryTips": [
+        "電壓以伏特表示。"
+      ],
+      "commonMistakes": [
+        "A是電流單位。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l10-core-04",
+      "subject": "science",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "量度燈泡兩端的電壓，伏特計應如何接駁？",
+      "answer": "並聯於燈泡兩端",
+      "options": [
+        "串聯於燈泡",
+        "完全不接線",
+        "只接一端",
+        "並聯於燈泡兩端"
+      ],
+      "explanation": "伏特計比較元件兩端的電壓，因此並聯接駁。",
+      "topic": "8.3 電壓",
+      "difficulty": "理解",
+      "knowledgeId": "science-l10-core-04",
+      "source": "IMG_4695.jpeg.pdf PDF p.116",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          116
+        ],
+        "section": "8.3"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "伏特計比較元件兩端的電壓，因此並聯接駁。",
+        "因此正確答案是「並聯於燈泡兩端」。"
+      ],
+      "optionExplanations": {
+        "並聯於燈泡兩端": "伏特計比較元件兩端的電壓，因此並聯接駁。",
+        "串聯於燈泡": "串聯是安培計的接法。",
+        "完全不接線": "未接線不能量度。",
+        "只接一端": "需要接駁兩端。"
+      },
+      "memoryTips": [
+        "伏特計比較元件兩端的電壓，因此並聯接駁。"
+      ],
+      "commonMistakes": [
+        "串聯是安培計的接法。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l10-core-05",
+      "subject": "science",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "三枚1.5 V電池同向串接，總電壓是多少？",
+      "answer": "4.5 V",
+      "options": [
+        "3 V",
+        "0 V",
+        "4.5 V",
+        "1.5 V"
+      ],
+      "explanation": "同向電池電壓相加：1.5+1.5+1.5=4.5 V。",
+      "topic": "8.3 電壓",
+      "difficulty": "理解",
+      "knowledgeId": "science-l10-core-05",
+      "source": "IMG_4695.jpeg.pdf PDF p.119",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          119
+        ],
+        "section": "8.3"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "同向電池電壓相加：1.5+1.5+1.5=4.5 V。",
+        "因此正確答案是「4.5 V」。"
+      ],
+      "optionExplanations": {
+        "4.5 V": "同向電池電壓相加：1.5+1.5+1.5=4.5 V。",
+        "1.5 V": "只計一枚。",
+        "3 V": "只計兩枚。",
+        "0 V": "同向電壓不會互相抵消。"
+      },
+      "memoryTips": [
+        "同向電池電壓相加：1.5+1.5+1.5=4.5 V。"
+      ],
+      "commonMistakes": [
+        "只計一枚。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l10-core-06",
+      "subject": "science",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "三枚1.5 V電池串接，其中一枚方向相反，總電壓大小是多少？",
+      "answer": "1.5 V",
+      "options": [
+        "0 V",
+        "1.5 V",
+        "4.5 V",
+        "3 V"
+      ],
+      "explanation": "反向電池的電壓相減：1.5+1.5−1.5=1.5 V。",
+      "topic": "8.3 電壓",
+      "difficulty": "理解",
+      "knowledgeId": "science-l10-core-06",
+      "source": "IMG_4695.jpeg.pdf PDF p.122",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          122
+        ],
+        "section": "8.3"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "反向電池的電壓相減：1.5+1.5−1.5=1.5 V。",
+        "因此正確答案是「1.5 V」。"
+      ],
+      "optionExplanations": {
+        "1.5 V": "反向電池的電壓相減：1.5+1.5−1.5=1.5 V。",
+        "4.5 V": "忽略反向電池。",
+        "3 V": "未正確計算三枚電池。",
+        "0 V": "仍有一枚的淨電壓。"
+      },
+      "memoryTips": [
+        "反向電池的電壓相減：1.5+1.5−1.5=1.5 V。"
+      ],
+      "commonMistakes": [
+        "忽略反向電池。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l10-core-07",
+      "subject": "science",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "兩枚相同1.5 V電池反向串接，理想總電壓是多少？",
+      "answer": "0 V",
+      "options": [
+        "0 V",
+        "3 V",
+        "1.5 V",
+        "4.5 V"
+      ],
+      "explanation": "兩枚相等反向電壓互相抵消：1.5−1.5=0 V。",
+      "topic": "8.3 電壓",
+      "difficulty": "理解",
+      "knowledgeId": "science-l10-core-07",
+      "source": "IMG_4695.jpeg.pdf PDF p.119",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          119
+        ],
+        "section": "8.3"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "兩枚相等反向電壓互相抵消：1.5−1.5=0 V。",
+        "因此正確答案是「0 V」。"
+      ],
+      "optionExplanations": {
+        "0 V": "兩枚相等反向電壓互相抵消：1.5−1.5=0 V。",
+        "3 V": "3 V是同向相加。",
+        "1.5 V": "未計另一枚。",
+        "4.5 V": "4.5 V是三枚同向。"
+      },
+      "memoryTips": [
+        "兩枚相等反向電壓互相抵消：1.5−1.5=0 V。"
+      ],
+      "commonMistakes": [
+        "3 V是同向相加。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l10-core-08",
+      "subject": "science",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "同一電路其他條件相同，電壓增加時電流通常怎樣？",
+      "answer": "增大",
+      "options": [
+        "減小",
+        "必然歸零",
+        "變成電阻",
+        "增大"
+      ],
+      "explanation": "教材實驗8.8顯示電壓增加時電流增大。",
+      "topic": "8.3 電壓",
+      "difficulty": "理解",
+      "knowledgeId": "science-l10-core-08",
+      "source": "IMG_4695.jpeg.pdf PDF p.121",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          121
+        ],
+        "section": "8.3"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "教材實驗8.8顯示電壓增加時電流增大。",
+        "因此正確答案是「增大」。"
+      ],
+      "optionExplanations": {
+        "增大": "教材實驗8.8顯示電壓增加時電流增大。",
+        "減小": "與實驗趨勢相反。",
+        "必然歸零": "電路未斷開。",
+        "變成電阻": "電流與電阻是不同物理量。"
+      },
+      "memoryTips": [
+        "教材實驗8.8顯示電壓增加時電流增大。"
+      ],
+      "commonMistakes": [
+        "與實驗趨勢相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l10-core-09",
+      "subject": "science",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "伏特計的紅色端鈕應接向甚麼方向？",
+      "answer": "較高電勢的正極方向",
+      "options": [
+        "絕緣體",
+        "任何接法都不影響讀數",
+        "較高電勢的正極方向",
+        "負極方向"
+      ],
+      "explanation": "教材要求紅端接向正極，黑端接向負極。",
+      "topic": "8.3 電壓",
+      "difficulty": "理解",
+      "knowledgeId": "science-l10-core-09",
+      "source": "IMG_4695.jpeg.pdf PDF p.115",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          115
+        ],
+        "section": "8.3"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "教材要求紅端接向正極，黑端接向負極。",
+        "因此正確答案是「較高電勢的正極方向」。"
+      ],
+      "optionExplanations": {
+        "較高電勢的正極方向": "教材要求紅端接向正極，黑端接向負極。",
+        "負極方向": "極性倒轉。",
+        "絕緣體": "不能正常量度。",
+        "任何接法都不影響讀數": "極性會影響讀數。"
+      },
+      "memoryTips": [
+        "教材要求紅端接向正極，黑端接向負極。"
+      ],
+      "commonMistakes": [
+        "極性倒轉。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l11-core-01",
+      "subject": "science",
+      "level": 11,
+      "type": "multiple-choice",
+      "question": "電阻表示甚麼？",
+      "answer": "材料對電流的阻礙程度",
+      "options": [
+        "電流的流動方向",
+        "材料對電流的阻礙程度",
+        "電荷的顏色",
+        "電池的重量"
+      ],
+      "explanation": "電阻越大，對電流的阻礙越大。",
+      "topic": "8.4 電阻",
+      "difficulty": "理解",
+      "knowledgeId": "science-l11-core-01",
+      "source": "IMG_4695.jpeg.pdf PDF p.124",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          124
+        ],
+        "section": "8.4"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "電阻越大，對電流的阻礙越大。",
+        "因此正確答案是「材料對電流的阻礙程度」。"
+      ],
+      "optionExplanations": {
+        "材料對電流的阻礙程度": "電阻越大，對電流的阻礙越大。",
+        "電荷的顏色": "電阻不是顏色。",
+        "電池的重量": "重量不是電阻。",
+        "電流的流動方向": "方向不是阻礙程度。"
+      },
+      "memoryTips": [
+        "電阻越大，對電流的阻礙越大。"
+      ],
+      "commonMistakes": [
+        "電阻不是顏色。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l11-core-02",
+      "subject": "science",
+      "level": 11,
+      "type": "multiple-choice",
+      "question": "電阻的單位是甚麼？",
+      "answer": "歐姆（Ω）",
+      "options": [
+        "歐姆（Ω）",
+        "安培（A）",
+        "伏特（V）",
+        "秒（s）"
+      ],
+      "explanation": "電阻用歐姆表示。",
+      "topic": "8.4 電阻",
+      "difficulty": "理解",
+      "knowledgeId": "science-l11-core-02",
+      "source": "IMG_4695.jpeg.pdf PDF p.124",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          124
+        ],
+        "section": "8.4"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "電阻用歐姆表示。",
+        "因此正確答案是「歐姆（Ω）」。"
+      ],
+      "optionExplanations": {
+        "歐姆（Ω）": "電阻用歐姆表示。",
+        "安培（A）": "A是電流單位。",
+        "伏特（V）": "V是電壓單位。",
+        "秒（s）": "s是時間單位。"
+      },
+      "memoryTips": [
+        "電阻用歐姆表示。"
+      ],
+      "commonMistakes": [
+        "A是電流單位。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l11-core-03",
+      "subject": "science",
+      "level": 11,
+      "type": "multiple-choice",
+      "question": "電阻器在電路中有何作用？",
+      "answer": "提供指定電阻",
+      "options": [
+        "提供電能",
+        "量度溫度",
+        "必然增加電壓",
+        "提供指定電阻"
+      ],
+      "explanation": "電阻器是具有指定電阻值的元件。",
+      "topic": "8.4 電阻",
+      "difficulty": "理解",
+      "knowledgeId": "science-l11-core-03",
+      "source": "IMG_4695.jpeg.pdf PDF p.125",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          125
+        ],
+        "section": "8.4"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "電阻器是具有指定電阻值的元件。",
+        "因此正確答案是「提供指定電阻」。"
+      ],
+      "optionExplanations": {
+        "提供指定電阻": "電阻器是具有指定電阻值的元件。",
+        "提供電能": "電源才提供電能。",
+        "量度溫度": "溫度計量度溫度。",
+        "必然增加電壓": "電阻器不是升壓器。"
+      },
+      "memoryTips": [
+        "電阻器是具有指定電阻值的元件。"
+      ],
+      "commonMistakes": [
+        "電源才提供電能。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l11-core-04",
+      "subject": "science",
+      "level": 11,
+      "type": "multiple-choice",
+      "question": "電壓相同時，電阻增加會令電流怎樣改變？",
+      "answer": "減小",
+      "options": [
+        "必然不變",
+        "變成電壓",
+        "減小",
+        "增大"
+      ],
+      "explanation": "較大電阻阻礙電流，電流減小。",
+      "topic": "8.4 電阻",
+      "difficulty": "理解",
+      "knowledgeId": "science-l11-core-04",
+      "source": "IMG_4695.jpeg.pdf PDF p.127",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          127
+        ],
+        "section": "8.4"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "較大電阻阻礙電流，電流減小。",
+        "因此正確答案是「減小」。"
+      ],
+      "optionExplanations": {
+        "減小": "較大電阻阻礙電流，電流減小。",
+        "增大": "方向相反。",
+        "必然不變": "電阻改變會影響電流。",
+        "變成電壓": "兩者是不同物理量。"
+      },
+      "memoryTips": [
+        "較大電阻阻礙電流，電流減小。"
+      ],
+      "commonMistakes": [
+        "方向相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l11-core-05",
+      "subject": "science",
+      "level": 11,
+      "type": "multiple-choice",
+      "question": "比較不同金屬材料的電阻時，金屬線的長度及粗幼應如何處理？",
+      "answer": "保持相同",
+      "options": [
+        "不需考慮",
+        "保持相同",
+        "全部改變",
+        "只改變粗幼"
+      ],
+      "explanation": "公平測試只改變材料，長度及粗幼保持相同。",
+      "topic": "8.4 電阻",
+      "difficulty": "理解",
+      "knowledgeId": "science-l11-core-05",
+      "source": "IMG_4695.jpeg.pdf PDF p.128",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          128
+        ],
+        "section": "8.4"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "公平測試只改變材料，長度及粗幼保持相同。",
+        "因此正確答案是「保持相同」。"
+      ],
+      "optionExplanations": {
+        "保持相同": "公平測試只改變材料，長度及粗幼保持相同。",
+        "全部改變": "多個變量改變不能判斷原因。",
+        "只改變粗幼": "粗幼也影響電阻。",
+        "不需考慮": "須控制其他變量。"
+      },
+      "memoryTips": [
+        "公平測試只改變材料，長度及粗幼保持相同。"
+      ],
+      "commonMistakes": [
+        "多個變量改變不能判斷原因。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l11-core-06",
+      "subject": "science",
+      "level": 11,
+      "type": "multiple-choice",
+      "question": "教材指出銅常用於製造導線，主要與甚麼性質有關？",
+      "answer": "電阻較低",
+      "options": [
+        "電阻較低",
+        "電阻極高",
+        "完全不導電",
+        "可吸收二氧化碳"
+      ],
+      "explanation": "銅電阻較低，有利電流通過。",
+      "topic": "8.4 電阻",
+      "difficulty": "理解",
+      "knowledgeId": "science-l11-core-06",
+      "source": "IMG_4695.jpeg.pdf PDF p.130",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          130
+        ],
+        "section": "8.4"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "銅電阻較低，有利電流通過。",
+        "因此正確答案是「電阻較低」。"
+      ],
+      "optionExplanations": {
+        "電阻較低": "銅電阻較低，有利電流通過。",
+        "電阻極高": "高電阻不利導電。",
+        "完全不導電": "銅是導電體。",
+        "可吸收二氧化碳": "吸收氣體與此用途無關。"
+      },
+      "memoryTips": [
+        "銅電阻較低，有利電流通過。"
+      ],
+      "commonMistakes": [
+        "高電阻不利導電。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l11-core-07",
+      "subject": "science",
+      "level": 11,
+      "type": "multiple-choice",
+      "question": "比較粗幼不同的金屬線時，自變量是甚麼？",
+      "answer": "金屬線粗幼",
+      "options": [
+        "電流讀數",
+        "金屬線材料",
+        "電池數目",
+        "金屬線粗幼"
+      ],
+      "explanation": "自變量是刻意改變的粗幼。",
+      "topic": "8.4 電阻",
+      "difficulty": "理解",
+      "knowledgeId": "science-l11-core-07",
+      "source": "IMG_4695.jpeg.pdf PDF p.131",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          131
+        ],
+        "section": "8.4"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "自變量是刻意改變的粗幼。",
+        "因此正確答案是「金屬線粗幼」。"
+      ],
+      "optionExplanations": {
+        "金屬線粗幼": "自變量是刻意改變的粗幼。",
+        "電流讀數": "電流是量度結果。",
+        "金屬線材料": "材料應保持相同。",
+        "電池數目": "電池數目應保持相同。"
+      },
+      "memoryTips": [
+        "自變量是刻意改變的粗幼。"
+      ],
+      "commonMistakes": [
+        "電流是量度結果。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l11-core-08",
+      "subject": "science",
+      "level": 11,
+      "type": "multiple-choice",
+      "question": "在材料及長度相同時，較幼的金屬線有甚麼特點？",
+      "answer": "電阻較高",
+      "options": [
+        "必然零電阻",
+        "不能有任何電流",
+        "電阻較高",
+        "電阻較低"
+      ],
+      "explanation": "教材實驗指出較幼金屬線電阻較高。",
+      "topic": "8.4 電阻",
+      "difficulty": "理解",
+      "knowledgeId": "science-l11-core-08",
+      "source": "IMG_4695.jpeg.pdf PDF p.132",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          132
+        ],
+        "section": "8.4"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "教材實驗指出較幼金屬線電阻較高。",
+        "因此正確答案是「電阻較高」。"
+      ],
+      "optionExplanations": {
+        "電阻較高": "教材實驗指出較幼金屬線電阻較高。",
+        "電阻較低": "方向相反。",
+        "必然零電阻": "金屬線仍有電阻。",
+        "不能有任何電流": "電阻較高不代表完全不導電。"
+      },
+      "memoryTips": [
+        "教材實驗指出較幼金屬線電阻較高。"
+      ],
+      "commonMistakes": [
+        "方向相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l11-core-09",
+      "subject": "science",
+      "level": 11,
+      "type": "multiple-choice",
+      "question": "在材料及粗幼相同時，較長金屬線的電阻如何？",
+      "answer": "較高",
+      "options": [
+        "必然為零",
+        "較高",
+        "較低",
+        "必然相同"
+      ],
+      "explanation": "較長金屬線對電流的阻礙較大。",
+      "topic": "8.4 電阻",
+      "difficulty": "理解",
+      "knowledgeId": "science-l11-core-09",
+      "source": "IMG_4695.jpeg.pdf PDF p.141",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          141
+        ],
+        "section": "8.4"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "較長金屬線對電流的阻礙較大。",
+        "因此正確答案是「較高」。"
+      ],
+      "optionExplanations": {
+        "較高": "較長金屬線對電流的阻礙較大。",
+        "較低": "方向相反。",
+        "必然相同": "長度會影響電阻。",
+        "必然為零": "金屬線不是零電阻。"
+      },
+      "memoryTips": [
+        "較長金屬線對電流的阻礙較大。"
+      ],
+      "commonMistakes": [
+        "方向相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l11-core-10",
+      "subject": "science",
+      "level": 11,
+      "type": "multiple-choice",
+      "question": "變阻器的用途是甚麼？",
+      "answer": "調節電路中的電流大小",
+      "options": [
+        "調節電路中的電流大小",
+        "製造電能",
+        "量度空氣濕度",
+        "使所有電阻消失"
+      ],
+      "explanation": "變阻器可改變電阻，從而調節電流。",
+      "topic": "8.4 電阻",
+      "difficulty": "理解",
+      "knowledgeId": "science-l11-core-10",
+      "source": "IMG_4695.jpeg.pdf PDF p.139",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          139
+        ],
+        "section": "8.4"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "變阻器可改變電阻，從而調節電流。",
+        "因此正確答案是「調節電路中的電流大小」。"
+      ],
+      "optionExplanations": {
+        "調節電路中的電流大小": "變阻器可改變電阻，從而調節電流。",
+        "製造電能": "電源提供電能。",
+        "量度空氣濕度": "不量度濕度。",
+        "使所有電阻消失": "只是改變電阻而非消除電阻。"
+      },
+      "memoryTips": [
+        "變阻器可改變電阻，從而調節電流。"
+      ],
+      "commonMistakes": [
+        "電源提供電能。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l11-core-11",
+      "subject": "science",
+      "level": 11,
+      "type": "multiple-choice",
+      "question": "滑動變阻器令接入電路的電阻線變長時，電流通常怎樣？",
+      "answer": "減小",
+      "options": [
+        "增大",
+        "必然不變",
+        "變成電壓",
+        "減小"
+      ],
+      "explanation": "接入電阻線變長，電阻增大，其他條件相同時電流減小。",
+      "topic": "8.4 電阻",
+      "difficulty": "理解",
+      "knowledgeId": "science-l11-core-11",
+      "source": "IMG_4695.jpeg.pdf PDF p.139",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          139
+        ],
+        "section": "8.4"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "接入電阻線變長，電阻增大，其他條件相同時電流減小。",
+        "因此正確答案是「減小」。"
+      ],
+      "optionExplanations": {
+        "減小": "接入電阻線變長，電阻增大，其他條件相同時電流減小。",
+        "增大": "方向相反。",
+        "必然不變": "有效電阻已改變。",
+        "變成電壓": "電流不是電壓。"
+      },
+      "memoryTips": [
+        "接入電阻線變長，電阻增大，其他條件相同時電流減小。"
+      ],
+      "commonMistakes": [
+        "方向相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l11-core-12",
+      "subject": "science",
+      "level": 11,
+      "type": "multiple-choice",
+      "question": "教材列出變阻器的哪個應用？",
+      "answer": "調節音響音量",
+      "options": [
+        "檢測氧",
+        "吸收二氧化碳",
+        "調節音響音量",
+        "檢測澱粉"
+      ],
+      "explanation": "音響音量控制可利用變阻器調節電路。",
+      "topic": "8.4 電阻",
+      "difficulty": "理解",
+      "knowledgeId": "science-l11-core-12",
+      "source": "IMG_4695.jpeg.pdf PDF p.139",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          139
+        ],
+        "section": "8.4"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "音響音量控制可利用變阻器調節電路。",
+        "因此正確答案是「調節音響音量」。"
+      ],
+      "optionExplanations": {
+        "調節音響音量": "音響音量控制可利用變阻器調節電路。",
+        "檢測澱粉": "澱粉用碘液檢測。",
+        "檢測氧": "氧可用有餘燼木棒檢測。",
+        "吸收二氧化碳": "鹼石灰吸收二氧化碳。"
+      },
+      "memoryTips": [
+        "音響音量控制可利用變阻器調節電路。"
+      ],
+      "commonMistakes": [
+        "澱粉用碘液檢測。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l12-core-01",
+      "subject": "science",
+      "level": 12,
+      "type": "multiple-choice",
+      "question": "串聯電路中電流有多少條主要流動路徑？",
+      "answer": "一條",
+      "options": [
+        "沒有路徑",
+        "一條",
+        "兩條獨立分支",
+        "三條獨立分支"
+      ],
+      "explanation": "串聯元件依次連接，電流沿一條閉合路徑流動。",
+      "topic": "8.5 電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l12-core-01",
+      "source": "IMG_4695.jpeg.pdf PDF p.143",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          143
+        ],
+        "section": "8.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "串聯元件依次連接，電流沿一條閉合路徑流動。",
+        "因此正確答案是「一條」。"
+      ],
+      "optionExplanations": {
+        "一條": "串聯元件依次連接，電流沿一條閉合路徑流動。",
+        "兩條獨立分支": "兩條獨立分支是並聯的特徵。",
+        "三條獨立分支": "多條獨立分支不是串聯。",
+        "沒有路徑": "閉合串聯電路有路徑。"
+      },
+      "memoryTips": [
+        "串聯元件依次連接，電流沿一條閉合路徑流動。"
+      ],
+      "commonMistakes": [
+        "兩條獨立分支是並聯的特徵。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l12-core-02",
+      "subject": "science",
+      "level": 12,
+      "type": "multiple-choice",
+      "question": "串聯電路中第一個燈泡的電流為0.3 A，第二個燈泡的電流是多少？",
+      "answer": "0.3 A",
+      "options": [
+        "0.3 A",
+        "0.6 A",
+        "0.15 A",
+        "0 A"
+      ],
+      "explanation": "串聯電路各處電流相等，所以第二個亦是0.3 A。",
+      "topic": "8.5 電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l12-core-02",
+      "source": "IMG_4695.jpeg.pdf PDF p.147",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          147
+        ],
+        "section": "8.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "串聯電路各處電流相等，所以第二個亦是0.3 A。",
+        "因此正確答案是「0.3 A」。"
+      ],
+      "optionExplanations": {
+        "0.3 A": "串聯電路各處電流相等，所以第二個亦是0.3 A。",
+        "0.6 A": "不應將相同電流相加。",
+        "0.15 A": "電流不會平均分成兩條路徑。",
+        "0 A": "閉合電路仍有電流。"
+      },
+      "memoryTips": [
+        "串聯電路各處電流相等，所以第二個亦是0.3 A。"
+      ],
+      "commonMistakes": [
+        "不應將相同電流相加。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l12-core-03",
+      "subject": "science",
+      "level": 12,
+      "type": "multiple-choice",
+      "question": "兩個串聯燈泡兩端電壓分別為2 V和4 V，電源電壓是多少？",
+      "answer": "6 V",
+      "options": [
+        "2 V",
+        "4 V",
+        "8 V",
+        "6 V"
+      ],
+      "explanation": "串聯各元件電壓之和等於電源電壓：2+4=6 V。",
+      "topic": "8.5 電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l12-core-03",
+      "source": "IMG_4695.jpeg.pdf PDF p.147",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          147
+        ],
+        "section": "8.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "串聯各元件電壓之和等於電源電壓：2+4=6 V。",
+        "因此正確答案是「6 V」。"
+      ],
+      "optionExplanations": {
+        "6 V": "串聯各元件電壓之和等於電源電壓：2+4=6 V。",
+        "2 V": "只計第一個燈泡。",
+        "4 V": "只計第二個燈泡。",
+        "8 V": "不應相乘。"
+      },
+      "memoryTips": [
+        "串聯各元件電壓之和等於電源電壓：2+4=6 V。"
+      ],
+      "commonMistakes": [
+        "只計第一個燈泡。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l12-core-04",
+      "subject": "science",
+      "level": 12,
+      "type": "multiple-choice",
+      "question": "6 V電源連接兩個串聯元件，第一個電壓為2 V，第二個為多少？",
+      "answer": "4 V",
+      "options": [
+        "3 V",
+        "6 V",
+        "4 V",
+        "8 V"
+      ],
+      "explanation": "電壓總和為6 V，所以6−2=4 V。",
+      "topic": "8.5 電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l12-core-04",
+      "source": "IMG_4695.jpeg.pdf PDF p.147",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          147
+        ],
+        "section": "8.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "電壓總和為6 V，所以6−2=4 V。",
+        "因此正確答案是「4 V」。"
+      ],
+      "optionExplanations": {
+        "4 V": "電壓總和為6 V，所以6−2=4 V。",
+        "8 V": "不應將已知電壓加到總電壓。",
+        "3 V": "未有條件說明平均分配。",
+        "6 V": "忽略第一個元件的電壓。"
+      },
+      "memoryTips": [
+        "電壓總和為6 V，所以6−2=4 V。"
+      ],
+      "commonMistakes": [
+        "不應將已知電壓加到總電壓。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l12-core-05",
+      "subject": "science",
+      "level": 12,
+      "type": "multiple-choice",
+      "question": "兩個燈泡串聯，其中一個斷路，另一個怎樣？",
+      "answer": "熄滅",
+      "options": [
+        "電壓必然倍增",
+        "熄滅",
+        "保持原有亮度",
+        "必然更亮"
+      ],
+      "explanation": "串聯只有一條路徑，一處斷開便不能維持電流。",
+      "topic": "8.5 電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l12-core-05",
+      "source": "IMG_4695.jpeg.pdf PDF p.147",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          147
+        ],
+        "section": "8.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "串聯只有一條路徑，一處斷開便不能維持電流。",
+        "因此正確答案是「熄滅」。"
+      ],
+      "optionExplanations": {
+        "熄滅": "串聯只有一條路徑，一處斷開便不能維持電流。",
+        "保持原有亮度": "沒有另一條路徑。",
+        "必然更亮": "沒有電流不能更亮。",
+        "電壓必然倍增": "斷路不代表電源電壓倍增。"
+      },
+      "memoryTips": [
+        "串聯只有一條路徑，一處斷開便不能維持電流。"
+      ],
+      "commonMistakes": [
+        "沒有另一條路徑。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l12-core-06",
+      "subject": "science",
+      "level": 12,
+      "type": "multiple-choice",
+      "question": "並聯電路的特徵是甚麼？",
+      "answer": "有多於一條電流路徑",
+      "options": [
+        "有多於一條電流路徑",
+        "只有一條路徑",
+        "沒有電源",
+        "所有元件必須依次連接"
+      ],
+      "explanation": "並聯分支提供不同的電流路徑。",
+      "topic": "8.5 電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l12-core-06",
+      "source": "IMG_4695.jpeg.pdf PDF p.147",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          147
+        ],
+        "section": "8.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "並聯分支提供不同的電流路徑。",
+        "因此正確答案是「有多於一條電流路徑」。"
+      ],
+      "optionExplanations": {
+        "有多於一條電流路徑": "並聯分支提供不同的電流路徑。",
+        "只有一條路徑": "一條路徑是串聯。",
+        "沒有電源": "並聯也需要電源。",
+        "所有元件必須依次連接": "依次連接是串聯的特徵。"
+      },
+      "memoryTips": [
+        "並聯分支提供不同的電流路徑。"
+      ],
+      "commonMistakes": [
+        "一條路徑是串聯。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l12-core-07",
+      "subject": "science",
+      "level": 12,
+      "type": "multiple-choice",
+      "question": "兩個並聯分支的電流分別為0.2 A及0.4 A，主電路電流是多少？",
+      "answer": "0.6 A",
+      "options": [
+        "0.2 A",
+        "0.4 A",
+        "0.8 A",
+        "0.6 A"
+      ],
+      "explanation": "主電路電流是各分支電流總和：0.2+0.4=0.6 A。",
+      "topic": "8.5 電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l12-core-07",
+      "source": "IMG_4695.jpeg.pdf PDF p.150",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          150
+        ],
+        "section": "8.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "主電路電流是各分支電流總和：0.2+0.4=0.6 A。",
+        "因此正確答案是「0.6 A」。"
+      ],
+      "optionExplanations": {
+        "0.6 A": "主電路電流是各分支電流總和：0.2+0.4=0.6 A。",
+        "0.2 A": "只計一個分支。",
+        "0.4 A": "只計另一分支。",
+        "0.8 A": "相加結果錯誤。"
+      },
+      "memoryTips": [
+        "主電路電流是各分支電流總和：0.2+0.4=0.6 A。"
+      ],
+      "commonMistakes": [
+        "只計一個分支。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l12-core-08",
+      "subject": "science",
+      "level": 12,
+      "type": "multiple-choice",
+      "question": "主電路電流為0.9 A，一個並聯分支為0.4 A，另一分支為多少？",
+      "answer": "0.5 A",
+      "options": [
+        "0.9 A",
+        "0.45 A",
+        "0.5 A",
+        "1.3 A"
+      ],
+      "explanation": "主電流等於分支總和，因此0.9−0.4=0.5 A。",
+      "topic": "8.5 電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l12-core-08",
+      "source": "IMG_4695.jpeg.pdf PDF p.150",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          150
+        ],
+        "section": "8.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "主電流等於分支總和，因此0.9−0.4=0.5 A。",
+        "因此正確答案是「0.5 A」。"
+      ],
+      "optionExplanations": {
+        "0.5 A": "主電流等於分支總和，因此0.9−0.4=0.5 A。",
+        "1.3 A": "不應將分支加到主電流。",
+        "0.9 A": "忽略另一分支已知電流。",
+        "0.45 A": "沒有條件說明兩分支電流相等。"
+      },
+      "memoryTips": [
+        "主電流等於分支總和，因此0.9−0.4=0.5 A。"
+      ],
+      "commonMistakes": [
+        "不應將分支加到主電流。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l12-core-09",
+      "subject": "science",
+      "level": 12,
+      "type": "multiple-choice",
+      "question": "兩個燈泡並聯於3 V電源，每個燈泡兩端電壓是多少？",
+      "answer": "3 V",
+      "options": [
+        "0 V",
+        "3 V",
+        "1.5 V",
+        "6 V"
+      ],
+      "explanation": "並聯各分支電壓相等，等於電源電壓。",
+      "topic": "8.5 電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l12-core-09",
+      "source": "IMG_4695.jpeg.pdf PDF p.150",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          150
+        ],
+        "section": "8.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "並聯各分支電壓相等，等於電源電壓。",
+        "因此正確答案是「3 V」。"
+      ],
+      "optionExplanations": {
+        "3 V": "並聯各分支電壓相等，等於電源電壓。",
+        "1.5 V": "並聯電壓不是平分。",
+        "6 V": "不應把兩個分支的電壓相加作單個電壓。",
+        "0 V": "閉合分支仍有電壓。"
+      },
+      "memoryTips": [
+        "並聯各分支電壓相等，等於電源電壓。"
+      ],
+      "commonMistakes": [
+        "並聯電壓不是平分。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l12-core-10",
+      "subject": "science",
+      "level": 12,
+      "type": "multiple-choice",
+      "question": "並聯其中一個燈泡斷路，另一個正常分支會怎樣？",
+      "answer": "仍可有電流通過",
+      "options": [
+        "仍可有電流通過",
+        "必然熄滅",
+        "必然短路",
+        "電源電壓必然歸零"
+      ],
+      "explanation": "並聯有其他獨立路徑，一分支斷開不會截斷所有分支。",
+      "topic": "8.5 電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l12-core-10",
+      "source": "IMG_4695.jpeg.pdf PDF p.150",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          150
+        ],
+        "section": "8.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "並聯有其他獨立路徑，一分支斷開不會截斷所有分支。",
+        "因此正確答案是「仍可有電流通過」。"
+      ],
+      "optionExplanations": {
+        "仍可有電流通過": "並聯有其他獨立路徑，一分支斷開不會截斷所有分支。",
+        "必然熄滅": "串聯才會因一處斷路而全部停止。",
+        "必然短路": "斷路不是短路。",
+        "電源電壓必然歸零": "電源電壓不會因此必然歸零。"
+      },
+      "memoryTips": [
+        "並聯有其他獨立路徑，一分支斷開不會截斷所有分支。"
+      ],
+      "commonMistakes": [
+        "串聯才會因一處斷路而全部停止。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l12-core-11",
+      "subject": "science",
+      "level": 12,
+      "type": "multiple-choice",
+      "question": "探究串聯各處電流是否相同，應比較甚麼？",
+      "answer": "不同位置安培計的讀數",
+      "options": [
+        "不同位置溫度計的讀數",
+        "燈泡外殼顏色",
+        "電池重量",
+        "不同位置安培計的讀數"
+      ],
+      "explanation": "安培計量度各位置的電流，直接比較讀數。",
+      "topic": "8.5 電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l12-core-11",
+      "source": "IMG_4695.jpeg.pdf PDF p.144",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          144
+        ],
+        "section": "8.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "安培計量度各位置的電流，直接比較讀數。",
+        "因此正確答案是「不同位置安培計的讀數」。"
+      ],
+      "optionExplanations": {
+        "不同位置安培計的讀數": "安培計量度各位置的電流，直接比較讀數。",
+        "不同位置溫度計的讀數": "溫度不是電流。",
+        "燈泡外殼顏色": "顏色不能量度電流。",
+        "電池重量": "重量不代表電流。"
+      },
+      "memoryTips": [
+        "安培計量度各位置的電流，直接比較讀數。"
+      ],
+      "commonMistakes": [
+        "溫度不是電流。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "science-l12-core-12",
+      "subject": "science",
+      "level": 12,
+      "type": "multiple-choice",
+      "question": "探究並聯分支的電壓關係，應使用甚麼儀器？",
+      "answer": "伏特計",
+      "options": [
+        "秒錶",
+        "量筒",
+        "伏特計",
+        "安培計"
+      ],
+      "explanation": "伏特計跨接於各分支兩端以比較電壓。",
+      "topic": "8.5 電路",
+      "difficulty": "理解",
+      "knowledgeId": "science-l12-core-12",
+      "source": "IMG_4695.jpeg.pdf PDF p.149",
+      "sourceReference": {
+        "file": "IMG_4695.jpeg.pdf",
+        "pdfPages": [
+          149
+        ],
+        "section": "8.5"
+      },
+      "verificationStatus": "source-reviewed concept; full handwritten audit pending",
+      "stepByStepExplanation": [
+        "伏特計跨接於各分支兩端以比較電壓。",
+        "因此正確答案是「伏特計」。"
+      ],
+      "optionExplanations": {
+        "伏特計": "伏特計跨接於各分支兩端以比較電壓。",
+        "安培計": "安培計量度電流。",
+        "秒錶": "秒錶量度時間。",
+        "量筒": "量筒量度體積。"
+      },
+      "memoryTips": [
+        "伏特計跨接於各分支兩端以比較電壓。"
+      ],
+      "commonMistakes": [
+        "安培計量度電流。"
+      ],
+      "relatedPracticeIds": []
+    }
+  ]
+}
