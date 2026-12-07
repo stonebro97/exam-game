@@ -3,7 +3,8 @@ const lockName = 'exam-quest:cloud-storage';
 // Keep local writes independent of network latency, even across tabs.
 const uploadLock = 'exam-quest:cloud-upload';
 const batchSize = 50;
-export const cloudSubjects = Object.freeze(['chinese-history', 'english', 'ces', 'korean']);
+const legacySubjects = ['chinese-history', 'english', 'ces', 'korean'];
+export const cloudSubjects = Object.freeze([...legacySubjects, 'science']);
 
 export const blank = () => ({ xp: 0, attempts: 0, correct: 0, last: {}, stars: {}, boss: null });
 
@@ -16,16 +17,28 @@ export function applyAnswer(progress, op) {
   if (op.boss !== undefined) progress.boss = Math.max(progress.boss ?? 0, op.boss);
 }
 
+function mergeScience(progress, incoming) {
+  for (const field of ['xp', 'attempts', 'correct']) progress[field] += incoming[field];
+  for (const [id, correct] of Object.entries(incoming.last)) {
+    progress.last[id] = Object.hasOwn(progress.last, id) ? progress.last[id] && correct : correct;
+  }
+  for (const [level, stars] of Object.entries(incoming.stars)) {
+    progress.stars[level] = Math.max(progress.stars[level] ?? 0, stars);
+  }
+}
+
 function project(state) {
-  const result = Object.fromEntries(cloudSubjects.map(subject => [
+  const result = Object.fromEntries(cloudSubjects.filter(subject => subject !== 'science' || state.confirmed.science).map(subject => [
     subject, structuredClone(state.confirmed[subject] ?? { generation: 0, progress: blank() }),
   ]));
   for (const op of state.pending) {
     const record = result[op.subject];
-    if (record.generation !== op.generation) continue;
+    if (!record || record.generation !== op.generation) continue;
     if (op.kind === 'reset') {
       record.generation++;
       record.progress = blank();
+    } else if (op.kind === 'import-science') {
+      mergeScience(record.progress, op.progress);
     } else {
       applyAnswer(record.progress, op);
     }
@@ -59,7 +72,7 @@ async function loadConfig() {
   return null;
 }
 
-export function initCloud({ getProgress, onProgress }) {
+export function initCloud({ getProgress, getLocalScience, onProgress }) {
   const config = loadConfig();
   let state = read();
   let status = '';
@@ -102,8 +115,20 @@ export function initCloud({ getProgress, onProgress }) {
     });
     if (!response.ok) throw new Error('request');
     const data = await response.json();
-    if (data && cloudSubjects.some(subject => !data[subject])) throw new Error('upgrade');
+    if (data && legacySubjects.some(subject => !data[subject])) throw new Error('upgrade');
     return data;
+  }
+
+  function withScienceImport(next) {
+    if (!next.confirmed.science || next.scienceImported) return next;
+    const local = getLocalScience();
+    const needsImport = next.confirmed.science.generation === 0 && local.attempts > 0;
+    return {
+      ...next, scienceImported: true,
+      pending: needsImport ? [...next.pending, {
+        id: crypto.randomUUID(), kind: 'import-science', subject: 'science', generation: 0, progress: local,
+      }] : next.pending,
+    };
   }
 
   function schedule(delay = 650) {
@@ -127,7 +152,8 @@ export function initCloud({ getProgress, onProgress }) {
         await navigator.locks.request(lockName, () => {
           const latest = read();
           if (!latest || latest.code !== saved.code) return;
-          persist({ ...latest, confirmed, pending: latest.pending.filter(op => !sent.has(op.id)) });
+          // A four-subject server can still sync the original subjects during rollout.
+          persist(withScienceImport({ ...latest, confirmed, pending: latest.pending.filter(op => !sent.has(op.id)) }));
         });
         statusLine(state.pending.length ? '同步中…' : '已同步');
         if (state.pending.length) delay = 0;
@@ -161,14 +187,17 @@ export function initCloud({ getProgress, onProgress }) {
           statusLine('此瀏覽器已連接雲端存檔。');
           return;
         }
-        const confirmed = await request(code, create ? getProgress() : null);
+        const initial = create ? getProgress() : null;
+        // Import Science as a separate idempotent operation after capability detection.
+        if (initial) delete initial.science;
+        const confirmed = await request(code, initial);
         if (!confirmed) {
           statusLine('搵唔到呢個存檔。請核對存檔碼。');
           return;
         }
-        persist({ code, confirmed, pending: [] });
+        persist(withScienceImport({ code, confirmed, pending: [] }));
         showControls();
-        statusLine('已同步');
+        statusLine(state.pending.length ? '等待同步…' : '已同步');
       });
     } catch (error) {
       const messages = {
@@ -183,14 +212,20 @@ export function initCloud({ getProgress, onProgress }) {
     }
   }
 
-  async function recordMany(operations) {
+  async function recordMany(operations, sessionKey) {
     if (!state) return;
-    const queued = operations.map(operation => ({ ...operation, id: crypto.randomUUID() }));
+    const queued = operations.map(operation => ({ ...operation, id: operation.id ?? crypto.randomUUID() }));
     try {
       await navigator.locks.request(lockName, () => {
         const saved = read();
         if (!saved) throw new Error('missing local save');
-        persist({ ...saved, pending: [...saved.pending, ...queued] });
+        const receipts = saved.practiceReceipts?.[sessionKey] ?? [];
+        const pending = queued.filter(op => !receipts.includes(op.id) && !saved.pending.some(item => item.id === op.id));
+        if (!pending.length) return;
+        const practiceReceipts = sessionKey
+          ? { ...saved.practiceReceipts, [sessionKey]: [...receipts, ...pending.map(op => op.id)].slice(-300) }
+          : saved.practiceReceipts;
+        persist({ ...saved, practiceReceipts, pending: [...saved.pending, ...pending] });
       });
       statusLine('等待同步…');
       schedule();
@@ -216,7 +251,7 @@ export function initCloud({ getProgress, onProgress }) {
       statusLine('請輸入完整存檔碼。');
       return;
     }
-    if (cloudSubjects.some(subject => getProgress()[subject].attempts) &&
+    if (legacySubjects.some(subject => getProgress()[subject].attempts) &&
         !window.confirm('載入雲端存檔會取代此裝置現有嘅本機進度。繼續？')) return;
     connect(code, false);
   };
@@ -246,7 +281,7 @@ export function initCloud({ getProgress, onProgress }) {
   schedule(0);
 
   return {
-    get connected() { return Boolean(state); },
+    supports(subject) { return Boolean(state?.confirmed?.[subject]); },
     generation(subject) { return state ? project(state)[subject].generation : 0; },
     record: operation => recordMany([operation]),
     recordMany,

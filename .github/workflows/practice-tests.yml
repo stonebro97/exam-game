@@ -1,0 +1,42 @@
+name: Practice session acceptance tests
+
+on:
+  pull_request:
+    paths:
+      - "site/**"
+      - "tests/**"
+      - "supabase/migrations/**"
+      - ".github/workflows/practice-tests.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install browser test tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/exam-tests" playwright@1.62.1 @electric-sql/pglite@0.6.1
+          "$RUNNER_TEMP/exam-tests/node_modules/.bin/playwright" install --with-deps "${{ matrix.browser }}"
+          echo "NODE_PATH=$RUNNER_TEMP/exam-tests/node_modules" >> "$GITHUB_ENV"
+      - name: Test mobile practice sessions and Science migration
+        env:
+          BROWSER: ${{ matrix.browser }}
+        run: |
+          python3 -m http.server 3042 --bind 127.0.0.1 --directory site &
+          trap 'kill $!' EXIT
+          for attempt in {1..10}; do
+            if curl --silent --fail http://localhost:3042/ >/dev/null; then break; fi
+            sleep 1
+          done
+          node tests/practice-resume.cjs
+          if [[ "$BROWSER" == chromium ]]; then
+            node tests/science-migration.cjs
+            node tests/science-cloud-browser.cjs
+          fi

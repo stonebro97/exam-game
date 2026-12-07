@@ -2,10 +2,10 @@ import { artworkFiles } from './artwork.js';
 
 const scope = self.registration.scope;
 const cachePrefix = `exam-quest:${scope}:`;
-const cacheName = cachePrefix + 'automatic-bank-v3';
+const cacheName = cachePrefix + 'practice-resume-v1';
 const bankUrl = new URL('./data/questions.json', scope).href;
 const resources = new Set([
-  './', './index.html', './style.css', './game.js', './cloud-save.js', './cloud-config.json',
+  './', './index.html', './style.css', './game.js', './practice-session.js', './cloud-save.js', './cloud-config.json',
   './data/questions.json', './data/korean-subunits.json', './question-types.js',
   './artwork.js', ...artworkFiles,
 ].map(path => new URL(path, scope).href));
