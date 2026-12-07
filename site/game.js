@@ -1,3 +1,4 @@
+import { sessionKey, persistSession, restoreSession, removeSession } from './practice-session.js';
 import { illustration } from './artwork.js';
 import { escape, answerControls, answerDetails, bindControls, bindKoreanAudio, stopKoreanAudio, gradeAnswer, questionMaterial } from './question-types.js';
 import { applyAnswer, blank, cloudSubjects, initCloud } from './cloud-save.js';
@@ -130,7 +131,7 @@ function levelReady(subject, level) {
 }
 
 function cloudConnected(subject) {
-  return cloudSubjects.includes(subject) && cloud.connected;
+  return cloud?.supports(subject) ?? false;
 }
 
 function taskStatus(subject) {
@@ -259,7 +260,7 @@ function subjectMap(subject, focus) {
         <p class="island-intro">選擇島上的關卡，開始探索。</p>
         <p class="chips"><span>${saved.xp} XP</span><span>${banks[subject].length} 題</span><span>${tasks.count} / ${tasks.total} ${world.partial ? '開放章節已完成' : '任務完成'}</span></p>
         ${world.partial ? '<p class="notice science-scope">部分考試範圍 · 目前只有標示開放的章節可練習。解說及來源為初步整理，手寫答案尚未全部核對。</p>' : ''}
-        ${!cloudSubjects.includes(subject) ? '<p class="science-storage">科學進度只儲存在此裝置。</p>' : ''}
+        ${subject === 'science' && !cloudConnected(subject) ? '<p class="science-storage">科學進度只儲存在此裝置。</p>' : ''}
       </div>
       <div class="subject-art">
         ${illustration(world.art, { alt: world.alt, sizes: heroSizes, priority: true })}
@@ -318,8 +319,44 @@ function sampleSubject(bank) {
   ])].slice(0, 20);
 }
 
-function start(subject, mode, level, questions = null) {
+function checkpoint(current) {
+  if (!persistSession(current.key, current)) persistent = false;
+}
+
+function transactionId() {
+  if (crypto.randomUUID) return crypto.randomUUID();
+  // Local practice also works on origins without the secure-context UUID API.
+  return [...crypto.getRandomValues(new Uint8Array(16))].map(byte => byte.toString(16).padStart(2, '0')).join('');
+}
+
+function start(subject, mode, level, questions = null, fresh = false) {
   const bank = banks[subject];
+  const id = sessionKey(subject, mode, level, mode === 'related' ? questions?.[0]?.id : '');
+  const saved = fresh ? null : restoreSession(id, bank);
+  if (saved && saved.phase !== 'complete') {
+    if (!saved.corrupt) migrateScienceSession(saved);
+    const sameSave = !saved.corrupt && sameGeneration(saved);
+    const changed = !saved.corrupt && (saved.questions.some(q => q.unavailable) || saved.retry?.unavailable);
+    const answered = saved.corrupt ? 0 : Math.min(saved.questions.length,
+      saved.index + Number(['feedback', 'exam-answer'].includes(saved.phase) && !saved.retry));
+    render(`<a class="back" href="#${subject}">← ${worlds[subject].title}</a>
+      <section class="card resume-card"><h1>${saved.corrupt ? '無法讀取練習存檔' : '繼續上次練習'}</h1>
+      <h2>${escape(roundTitle({subject, mode, level}))}</h2>
+      ${saved.corrupt ? '<p>本輪存檔有問題，其他學習進度仍可使用。</p>' :
+        `<p>${answered} / ${saved.questions.length} 題 · 答對 ${saved.score} · 答錯 ${saved.wrongCount}</p>`}
+      ${changed ? '<p class="notice">題庫已更新。已移除或更改的題目會略過，已儲存的成績會保留。</p>' : ''}
+      ${!saved.corrupt && !sameSave ? '<p class="notice">進度已重設或切換存檔。請重新開始本輪。</p>' : ''}
+      <div class="actions">${sameSave ? '<button id="continue-practice" class="primary">繼續</button>' : ''}
+        <button id="restart-practice">重新開始</button></div></section>`);
+    const resume = app.querySelector('#continue-practice');
+    if (resume) resume.onclick = () => { round = saved; resumeRound(saved); };
+    app.querySelector('#restart-practice').onclick = () => {
+      if (!window.confirm('重新開始本輪練習？已儲存的 XP、星星和錯題會保留。')) return;
+      removeSession(id);
+      start(subject, mode, level, questions, true);
+    };
+    return;
+  }
   const pool = questions ?? {
     level: () => bank.filter(q => q.level === level),
     boss: () => sampleSubject(bank),
@@ -333,11 +370,27 @@ function start(subject, mode, level, questions = null) {
   }
   const practice = mode === 'level' || mode === 'unit';
   round = {
-    subject, mode, level, pool, questions: practice ? shortPool(subject,pool) : mode === 'chapterboss' ? shortPool(subject,pool,20) : shuffle(pool), index: 0, score: 0, streak: 0, wrong: [],
-    skipped: 0, retries: [], retry: null, responses: [],
-    generation: cloudConnected(subject) ? cloud.generation(subject) : 0, connected: cloudConnected(subject),
+    key: id, subject, mode, level, pool,
+    questions: practice ? shortPool(subject, pool) : mode === 'chapterboss' ? shortPool(subject, pool, 20) : shuffle(pool),
+    index: 0, score: 0, wrongCount: 0, streak: 0, wrong: [], skipped: 0,
+    retries: [], retry: null, responses: [], attempts: [], orders: {}, phase: 'question', token: transactionId(),
+    createdAt: Date.now(), generation: progressGeneration(subject), connected: cloudConnected(subject),
   };
   play();
+}
+
+function resumeRound(current) {
+  if (current.phase === 'exam-submit' || current.phase === 'exam-grade') return examSubmission(current);
+  if (current.index >= current.questions.length) return finish(current);
+  const q = current.retry ?? current.questions[current.index];
+  if (!q.unavailable) return play();
+  if (current.phase === 'feedback' && current.feedback.operation && !current.feedback.awarded) {
+    return storeAnswers(current, [current.feedback.operation]).then(() => {
+      if (current === round) nextQuestion(current);
+    }).catch(() => window.alert('未能儲存答案，請再試。'));
+  }
+  if (!current.retry && !['feedback', 'exam-answer'].includes(current.phase)) current.skipped++;
+  nextQuestion(current);
 }
 
 function roundTitle({ subject, mode, level }) {
@@ -351,14 +404,35 @@ function chapterArt(subject, level) {
   return (subject === 'chinese-history' ? historyArt[level - 1] : null) ?? worlds[subject].art;
 }
 
+function progressGeneration(subject) {
+  return cloudConnected(subject) ? cloud.generation(subject) : progress[subject].generation ?? 0;
+}
+
+function migrateScienceSession(current) {
+  if (current.subject !== 'science' || current.connected || !cloudConnected('science') ||
+      cloud.generation('science') !== 0) return;
+  let local;
+  try { local = JSON.parse(localStorage.getItem(key('science'))); } catch { return; }
+  if ((local?.generation ?? 0) !== current.generation) return;
+
+  const receipts = local?.practiceReceipts?.[current.key] ?? [];
+  if (current.feedback?.operation) {
+    current.feedback.awarded = receipts.includes(current.feedback.operation.id);
+    current.feedback.operation.generation = 0;
+  }
+  current.connected = true;
+  current.generation = 0;
+  checkpoint(current);
+}
+
 function sameGeneration(current) {
   const connected = cloudConnected(current.subject);
-  return current.connected === connected && (!connected || current.generation === cloud.generation(current.subject));
+  return current.connected === connected && current.generation === progressGeneration(current.subject);
 }
 
 function operationFor(current, q, correct, streak) {
   return {
-    kind: 'answer', subject: current.subject, generation: current.generation, question: q.id, correct,
+    id: current.token, kind: 'answer', subject: current.subject, generation: current.generation, question: q.id, correct,
     xp: correct ? (streak >= 3 ? 15 : 10) : 0,
   };
 }
@@ -366,10 +440,24 @@ function operationFor(current, q, correct, streak) {
 async function storeAnswers(current, operations) {
   if (!operations.length) return;
   if (cloudConnected(current.subject)) {
-    await cloud.recordMany(operations);
+    await cloud.recordMany(operations, current.key);
   } else {
-    for (const operation of operations) applyAnswer(progress[current.subject], operation);
-    save(current.subject);
+    const commit = () => {
+      let currentProgress = progress[current.subject];
+      try {
+        currentProgress = JSON.parse(localStorage.getItem(key(current.subject))) ?? currentProgress;
+      } catch { /* Keep the in-memory progress if browser storage is unavailable. */ }
+      if ((currentProgress.generation ?? 0) !== current.generation) return;
+      const receipts = currentProgress.practiceReceipts?.[current.key] ?? [];
+      const fresh = operations.filter(op => !receipts.includes(op.id));
+      const next = structuredClone(currentProgress);
+      for (const operation of fresh) applyAnswer(next, operation);
+      next.practiceReceipts = { ...next.practiceReceipts, [current.key]: [...receipts, ...fresh.map(op => op.id)].slice(-300) };
+      try { localStorage.setItem(key(current.subject), JSON.stringify(next)); } catch { persistent = false; }
+      progress[current.subject] = next;
+    };
+    if (navigator.locks && persistent) await navigator.locks.request('exam-quest:local:' + current.subject, commit);
+    else commit();
   }
 }
 
@@ -387,13 +475,17 @@ function focusFeedback(element) {
 function nextQuestion(current) {
   if (!current.retry) current.index++;
   current.retry = null;
+  current.phase = 'question';
+  current.token = transactionId();
+  delete current.feedback;
+  delete current.selected;
   if (current.index === current.questions.length) {
-    if (current.mode === 'exam') examSubmission(current);
+    if (current.mode === 'exam') { current.phase = 'exam-submit'; examSubmission(current); }
     else finish(current);
     return;
   }
   if (current.retries[0]?.due <= current.index) current.retry = current.retries.shift().question;
-  play();
+  resumeRound(current);
 }
 
 function play() {
@@ -401,8 +493,11 @@ function play() {
   const { subject, questions, index, mode, level, retry } = current;
   const world = worlds[subject];
   const source = retry ?? questions[index];
-  const q = source.type === 'ordering' ? { ...source, shuffledOrder: shuffle(source.answer) } : source;
-  const options = q.options ? shuffle(q.options) : null;
+  const order = current.orders[source.id] ??= source.options ? shuffle(source.options) :
+    source.type === 'ordering' ? shuffle(source.answer) : null;
+  const q = source.type === 'ordering' ? { ...source, shuffledOrder: order } : source;
+  const options = q.options ? order : null;
+  checkpoint(current);
   const exam = mode === 'exam';
   const finalQuestion = !retry && index + 1 === questions.length;
   render(`
@@ -429,35 +524,24 @@ function play() {
   async function submit(answer, selfGrade) {
     if (answering || current !== round || (reviewShown && selfGrade === undefined)) return;
     if (!sameGeneration(current)) {
-      start(subject, mode, level, mode === 'related' ? current.pool : null);
+      route();
       return;
     }
 
     if (!exam && answer !== null && q.type === 'short-answer' && selfGrade === undefined) {
-      reviewShown = true;
-      stopKoreanAudio();
-      feedback.innerHTML = `<div class="feedback" tabindex="-1">
-        <strong>對照答案及評分提示</strong>
-        ${questionDetails(q)}
-        <p>你的答案 · ${escape(answer)}</p>
-        <div class="actions"><button type="button" id="self-correct">符合要點</button>
-          <button type="button" id="self-incorrect">需要重練</button></div>
-      </div>`;
-      app.querySelector('#written-answer').hidden = true;
-      focusFeedback(feedback.firstElementChild);
-      feedback.querySelector('#self-correct').onclick = () => submit(answer, true);
-      feedback.querySelector('#self-incorrect').onclick = () => submit(answer, false);
+      current.selected = answer;
+      current.phase = 'self-grade';
+      checkpoint(current);
+      showRubric(answer);
       return;
     }
-
     answering = true;
     stopKoreanAudio();
     if (exam) {
       current.responses.push({ q, answer });
-      for (const control of app.querySelectorAll('.quiz button, .quiz textarea')) control.disabled = true;
-      feedback.innerHTML = `<button type="button" class="primary next">${finalQuestion ? '前往交卷' : '下一題'} →</button>`;
-      feedback.firstElementChild.focus();
-      feedback.firstElementChild.onclick = () => nextQuestion(current);
+      current.phase = 'exam-answer';
+      checkpoint(current);
+      showExamNext();
       return;
     }
 
@@ -474,25 +558,59 @@ function play() {
     }
     const earnedBefore = badges(subject);
 
-    try {
-      // If the final item is skipped, the round is deliberately left incomplete.
-      if (!skipped) await storeAnswers(current, [operation]);
-    } catch {
-      answering = false;
-      if (current === round) feedback.insertAdjacentHTML('afterbegin', '<p role="alert">未能儲存答案，請再試。</p>');
-      return;
-    }
-    if (current !== round) return;
     current.score = score;
     current.streak = streak;
     current.skipped = skippedCount;
+    if (!correct && !skipped && !retry) current.wrongCount++;
     if (!correct && !skipped && !current.wrong.some(item => item.id === q.id)) current.wrong.push(source);
-    if (!correct && answer !== null && !retry && !['boss','chapterboss','level','unit'].includes(mode) && index + 4 < questions.length) {
+    if (!correct && !skipped && !retry && !['boss','chapterboss','level','unit'].includes(mode) && index + 4 < questions.length) {
       const variants = q.variant ? banks[subject].filter(item => item.variant === q.variant && item.id !== q.id) : [];
       current.retries.push({ due: index + 4, question: shuffle(variants)[0] ?? source });
     }
+    current.attempts.push({ questionId: q.id, answer, correct, skipped, xpTransactionId: skipped ? null : operation.id });
+    current.phase = 'feedback';
+    current.feedback = { answer, skipped, correct, rating, operation: skipped ? null : operation, earnedBefore };
+    checkpoint(current);
+    await showFeedback();
+  }
 
+  function showRubric(answer) {
+    reviewShown = true;
+      feedback.innerHTML = `<div class="feedback" tabindex="-1">
+        <strong>對照答案及評分提示</strong>
+        ${questionDetails(q)}
+        <p>你的答案 · ${escape(answer)}</p>
+        <div class="actions"><button type="button" id="self-correct">符合要點</button>
+          <button type="button" id="self-incorrect">需要重練</button></div>
+      </div>`;
+      app.querySelector('#written-answer').hidden = true;
+      focusFeedback(feedback.firstElementChild);
+      feedback.querySelector('#self-correct').onclick = () => submit(answer, true);
+      feedback.querySelector('#self-incorrect').onclick = () => submit(answer, false);
+  }
+
+  function showExamNext() {
     for (const control of app.querySelectorAll('.quiz button, .quiz textarea')) control.disabled = true;
+    feedback.innerHTML = `<button type="button" class="primary next">${finalQuestion ? '前往交卷' : '下一題'} →</button>`;
+    feedback.firstElementChild.focus();
+    feedback.firstElementChild.onclick = () => nextQuestion(current);
+  }
+
+  async function showFeedback() {
+    const {answer, skipped, correct, rating, operation, earnedBefore, awarded} = current.feedback;
+    for (const control of app.querySelectorAll('.quiz button, .quiz textarea')) control.disabled = true;
+    if (operation && !awarded) {
+      try {
+        await storeAnswers(current, [operation]);
+      } catch {
+        if (current !== round) return;
+        feedback.innerHTML = '<p role="alert">未能儲存答案。</p><button type="button">重試儲存</button>';
+        feedback.querySelector('button').onclick = showFeedback;
+        return;
+      }
+    }
+    if (current !== round) return;
+    const {score, streak, skipped: skippedCount} = current;
     app.querySelectorAll('.answer').forEach((button, i) => {
       if (options[i] === q.answer) button.classList.add('correct');
       else if (options[i] === answer) button.classList.add('incorrect');
@@ -515,16 +633,26 @@ function play() {
     feedback.querySelector('.next').onclick = () => nextQuestion(current);
   }
 
+  if (current.phase === 'feedback') return showFeedback();
+  if (current.phase === 'exam-answer') return showExamNext();
+  if (current.phase === 'self-grade') return showRubric(current.selected);
   bindControls(app, q, options, submit);
   bindKoreanAudio(app, q, () => submit(null));
 }
 
 function examSubmission(current) {
-  const { subject, responses } = current;
+  const { subject } = current;
+  const responses = current.responses.filter(item => !item.q.unavailable);
+  checkpoint(current);
+  if (current.phase === 'exam-grade') return showGrading();
   render(`<a class="back" href="#${subject}">← 返回科目</a>
     <section class="card"><h1>交卷</h1><p>交卷後顯示答案和解說。簡答題須按評分提示自行核對。</p>
     <button type="button" class="primary" id="submit-exam">交卷並對答案</button></section>`);
-  app.querySelector('#submit-exam').onclick = () => {
+  app.querySelector('#submit-exam').onclick = showGrading;
+
+  function showGrading() {
+    current.phase = 'exam-grade';
+    checkpoint(current);
     render(`<a class="back" href="#${subject}">← 返回科目</a><h1>試卷答案</h1>
       <form id="exam-grading">${responses.map(({ q, answer }, i) => {
         const self = q.type === 'short-answer' && answer !== null;
@@ -551,14 +679,16 @@ function examSubmission(current) {
       }
       button.disabled = true;
       const grades = new FormData(form);
-      const operations = [];
+      const operations = current.examOperations ?? [];
       let streak = 0;
-      for (const [i, { q, answer }] of responses.entries()) {
+      if (!current.examOperations) for (const [i, { q, answer }] of responses.entries()) {
         if (answer === null) continue;
         const correct = q.type === 'short-answer' ? grades.get(`q${i}`) === 'yes' : gradeAnswer(q, answer);
         streak = correct ? streak + 1 : 0;
-        operations.push(operationFor(current, q, correct, streak));
+        operations.push({ ...operationFor(current, q, correct, streak), id: transactionId() });
       }
+      current.examOperations = operations;
+      checkpoint(current);
       try {
         await storeAnswers(current, operations);
       } catch {
@@ -567,8 +697,8 @@ function examSubmission(current) {
         return;
       }
       current.score = operations.filter(op => op.correct).length;
-      current.skipped = responses.length - operations.length;
-      current.wrong = operations.filter(op => !op.correct).map(op => banks[subject].find(q => q.id === op.question));
+      current.skipped = current.questions.length - operations.length;
+      current.wrong = operations.filter(op => !op.correct).map(op => banks[subject].find(q => q.id === op.question)).filter(Boolean);
       if (current === round) finish(current);
     };
   };
@@ -596,6 +726,9 @@ function resultSummary(rating, score, total) {
 }
 
 function finish(current) {
+  current.phase = 'complete';
+  current.completedAt = Date.now();
+  checkpoint(current);
   const { subject, mode, level, pool, score, questions, wrong, skipped } = current;
   const rating = roundRating(current);
   const world = worlds[subject];
@@ -618,7 +751,7 @@ function finish(current) {
     ${wrong.length ? `<section class="review-list"><h2>本輪錯題</h2>${wrong.map(q => `
       <article class="card"><h3 lang="${world.lang}">${escape(q.question)}</h3>
       ${questionDetails(q)}</article>`).join('')}</section>` : ''}`);
-  app.querySelector('#again').onclick = () => start(subject, mode, level, mode === 'boss' || mode === 'exam' ? null : pool);
+  app.querySelector('#again').onclick = () => start(subject, mode, level, mode === 'boss' || mode === 'exam' ? null : pool.filter(q => !q.unavailable), true);
   const retry = app.querySelector('#retry');
   if (retry) retry.onclick = () => start(subject, 'review', null, wrong);
 }
@@ -637,7 +770,7 @@ function progressCard(subject) {
         <div><dt>累積正確率</dt><dd>${accuracy}</dd></div>
         <div><dt>待重溫</dt><dd>${missed(subject).length}</dd></div>
         <div><dt>經驗值</dt><dd>${saved.xp} XP</dd></div>
-        ${world.partial ? '<div><dt>存檔</dt><dd>此裝置</dd></div>' :
+        ${world.partial ? `<div><dt>存檔</dt><dd>${cloudConnected(subject) ? '雲端同步' : '此裝置'}</dd></div>` :
           `<div><dt>Boss 最佳</dt><dd>${saved.boss === null ? '—' : `${saved.boss}%`}</dd></div>`}
       </dl>
       <h3>徽章</h3>
@@ -668,7 +801,7 @@ function report(subject, focus) {
           return;
         }
       } else {
-        progress[id] = blank();
+        progress[id] = { ...blank(), generation: progressGeneration(id) + 1 };
         save(id);
       }
       if (button.isConnected) report(subject, true);
@@ -724,7 +857,16 @@ try {
     return [subject, counts];
   }));
   cloud = initCloud({
-    getProgress: () => Object.fromEntries(cloudSubjects.map(subject => [subject, progress[subject]])),
+    getProgress: () => Object.fromEntries(cloudSubjects.map(subject => {
+      const { xp, attempts, correct, last, stars, boss } = progress[subject];
+      return [subject, { xp, attempts, correct, last, stars, boss }];
+    })),
+    getLocalScience: () => {
+      let science = progress.science;
+      try { science = JSON.parse(localStorage.getItem(key('science'))) ?? science; } catch { /* Use memory. */ }
+      const { xp, attempts, correct, last, stars, boss } = science;
+      return { xp, attempts, correct, last, stars, boss };
+    },
     onProgress: snapshot => {
       let changed = false;
       for (const [subject, record] of Object.entries(snapshot)) {
