@@ -8,9 +8,9 @@ EXAM QUEST is a static revision game for Chinese History, English, Citizenship, 
 | English | 83 | Units 1, 2, 4 and 19, including contextual grammar, correction and rewriting |
 | CES | 128 | Units 2.1 and 2.2, with preventive scenarios and constitutional and legal questions |
 | Korean | 249 | Lessons 1–2, including vocabulary, grammar, reading, listening and short responses |
-| Science | 38 | Sections 7.1–7.4 and 8.6 |
+| Science | 129 | Sections 7.1–7.6 and 8.1–8.6 |
 
-The current bank contains 608 questions. Science is a partial release. The larger counts in the scope file are planning targets. CES governance questions identify the legal basis or dated change where relevant. For reference, see the [Basic Law](https://www.basiclaw.gov.hk/en/basiclaw/index.html) and [Hong Kong e-Legislation](https://www.elegislation.gov.hk/).
+The current bank contains 699 questions at this update. Subject totals and chapter counts in the game always come from the published bank. Science is a partial release. The larger counts in the scope file are planning targets. CES governance questions identify the legal basis or dated change where relevant. For reference, see the [Basic Law](https://www.basiclaw.gov.hk/en/basiclaw/index.html) and [Hong Kong e-Legislation](https://www.elegislation.gov.hk/).
 
 ## Play locally
 
@@ -31,11 +31,11 @@ All Korean listening exercises use four choices, including items that ask learne
 
 For GitHub Pages, edit the official bank in `data/questions.json` and merge or push it to `main`. The workflow validates existing question IDs, copies the official bank into the site artifact, and checks that the public bank matches the source after publishing. There is no separate Pages copy to update manually. For local or Netlify deploys that serve `site/` directly, refresh the copy with `python3 scripts/stage_pages_bank.py data/questions.json site/data/questions.json`.
 
-Keep existing IDs, subjects, and level assignments stable so saved progress still matches. A chapter opens as soon as its configured level appears in the published bank. Reload the game online to fetch a published update. The most recently fetched bank is available offline.
+Keep existing IDs, subjects, and level assignments stable so saved progress still matches. A chapter opens as soon as its configured level appears in the published bank. Reload the game online to fetch the published bank without using the browser HTTP cache. The service worker saves the latest successful response for offline play.
 
 ## Science Island
 
-The 13 chapter numbers listed in [SCIENCE_CODEX_UPDATE.md](SCIENCE_CODEX_UPDATE.md) are stable. Adding a question with `subject: "science"` and one of those level numbers enables that chapter when the updated bank is deployed. For now, 7.1–7.4 and 8.6 are open, and Science Boss and mock exams remain unavailable. The existing four-subject treasure criteria still apply.
+The 13 chapter numbers listed in [SCIENCE_CODEX_UPDATE.md](SCIENCE_CODEX_UPDATE.md) are stable. Adding a question with `subject: "science"` and one of those level numbers enables that chapter when the updated bank is deployed. Sections 7.1–7.6 and 8.1–8.6 are open. Section 7.7, Science Boss and mock exams remain unavailable. The existing four-subject treasure criteria still apply.
 
 Science progress is saved on the current browser, including when the player has a cloud save for the other four subjects. This release requires no Supabase schema change.
 
