@@ -85,6 +85,18 @@ const progress = Object.fromEntries(Object.keys(worlds).map(subject => {
   }
 }));
 let banks;
+let koreanUnits = [];
+const covered = (subject, pool) => pool.filter(q => Object.hasOwn(progress[subject].last, q.id)).length;
+const unitPool = unit => banks.korean.filter(q => unit.questionIds.includes(q.id));
+const unitStars = unit => { const pool = unitPool(unit); const n = pool.filter(q => progress.korean.last[q.id] === true).length; return pool.length ? Math.floor(3*n/pool.length) : 0; };
+function shortPool(subject, pool, size = 10) {
+  const last = progress[subject].last;
+  const rank = q => !Object.hasOwn(last,q.id) ? 0 : last[q.id] === false ? 1 : 2;
+  const pending = shuffle(pool).sort((a,b)=>rank(a)-rank(b));
+  const out = []; const variant = q => q.variant || q.id.replace(/-(mc|listening|listen|dictation|reading)$/,'');
+  while(pending.length && out.length<size) { const i = pending.findIndex(q=>!out.length || variant(q)!==variant(out.at(-1))); if(i<0) break; out.push(pending.splice(i,1)[0]); }
+  return out;
+}
 let levelCounts;
 let round;
 let cloud;
@@ -266,7 +278,7 @@ function subjectMap(subject, focus) {
             <span class="level-stop" aria-hidden="true">${tasks.chapters[i] ? '✓' : i + 1}</span>
             ${illustration(chapterArt(subject, i + 1), { sizes: '(max-width: 420px) 72px, 112px', lazy: i >= 4 })}
             <div class="level-title"><h3 lang="${world.lang}">${escape(title)}</h3>
-              ${ready ? `<small class="chapter-question-count">${levelCounts[subject].get(i + 1)} 題</small> <span class="stars" aria-label="${saved.stars[i + 1] || 0} 顆星（共 3 顆）">${stars(saved.stars[i + 1])}</span>` : ''}</div>
+              ${ready ? `<small class="chapter-question-count">${covered(subject, banks[subject].filter(q => q.level === i + 1))}/${levelCounts[subject].get(i + 1)} 題已作答</small> <span class="stars" aria-label="${saved.stars[i + 1] || 0} 顆星（共 3 顆）">${stars(saved.stars[i + 1])}</span>` : ''}</div>
             ${tasks.chapters[i] ? '<span class="level-complete"><span aria-hidden="true">✓</span> 完成</span>' : ''}`;
           return ready
             ? `<a class="level ${color}" href="#${subject}/level/${i + 1}">${row}</a>`
@@ -275,6 +287,7 @@ function subjectMap(subject, focus) {
       </div>
     </section>
     </div>
+    ${subject === 'korean' ? koreanUnits.map(unit => `<section class="card"><h3>${escape(unit.id + ' · ' + unit.title)}</h3><p>${covered(subject,unitPool(unit))}/${unitPool(unit).length} 題已作答 · ${stars(unitStars(unit))}</p><a class="button" href="#korean/unit/${unit.id}">開始／繼續練習</a></section>`).join('') + [1,2].map(level=>`<a class="button" href="#korean/chapterboss/${level}">第 ${level} 課 Boss（20題）</a>`).join('') : ''}
     ${world.partial ? '<p class="notice">終極 Boss 及模擬試卷會在考試範圍準備完成後開放。</p>' : `<section class="challenge" aria-labelledby="challenge-title">
       ${illustration(isHistory ? 'yuan-island' : world.art, { sizes: '96px', lazy: true })}
       <div><h2 id="challenge-title">終極 Boss</h2>${tasks.boss ? '<span class="task-done">✓ 已完成</span>' : ''}<p>從本科所有關卡抽出 20 題。${saved.boss === null ? '' : ` 最佳成績 ${saved.boss}%。`}</p></div>
@@ -318,8 +331,9 @@ function start(subject, mode, level, questions = null) {
       <div class="card"><h1>暫時沒有錯題</h1><p>曾答錯而仍未答對的題目會在這裏出現。</p></div>`);
     return;
   }
+  const practice = mode === 'level' || mode === 'unit';
   round = {
-    subject, mode, level, pool, questions: shuffle(pool), index: 0, score: 0, streak: 0, wrong: [],
+    subject, mode, level, pool, questions: practice ? shortPool(subject,pool) : mode === 'chapterboss' ? shortPool(subject,pool,20) : shuffle(pool), index: 0, score: 0, streak: 0, wrong: [],
     skipped: 0, retries: [], retry: null, responses: [],
     generation: cloudConnected(subject) ? cloud.generation(subject) : 0, connected: cloudConnected(subject),
   };
@@ -327,6 +341,8 @@ function start(subject, mode, level, questions = null) {
 }
 
 function roundTitle({ subject, mode, level }) {
+  if (mode === 'unit') return koreanUnits.find(u=>u.id===level)?.title || '韓文練習';
+  if (mode === 'chapterboss') return `第 ${level} 課 Boss`;
   if (mode === 'level') return worlds[subject].levels[level - 1];
   return { boss: '終極 Boss', review: '錯題重練', exam: '模擬試卷', related: '相關練習' }[mode];
 }
@@ -453,7 +469,7 @@ function play() {
     const operation = operationFor(current, q, correct, streak);
     const rating = finalQuestion ? roundRating({ score, questions, skipped: skippedCount }) : null;
     if (rating && !skippedCount) {
-      if (mode === 'level') Object.assign(operation, { chapter: level, rating: rating.stars });
+      if (mode === 'level' && current.pool.every(item => item.id === q.id || Object.hasOwn(progress[subject].last,item.id))) Object.assign(operation, { chapter: level, rating: rating.stars });
       if (mode === 'boss') operation.boss = rating.percent;
     }
     const earnedBefore = badges(subject);
@@ -471,7 +487,7 @@ function play() {
     current.streak = streak;
     current.skipped = skippedCount;
     if (!correct && !skipped && !current.wrong.some(item => item.id === q.id)) current.wrong.push(source);
-    if (!correct && answer !== null && !retry && mode !== 'boss' && index + 4 < questions.length) {
+    if (!correct && answer !== null && !retry && !['boss','chapterboss','level','unit'].includes(mode) && index + 4 < questions.length) {
       const variants = q.variant ? banks[subject].filter(item => item.variant === q.variant && item.id !== q.id) : [];
       current.retries.push({ due: index + 4, question: shuffle(variants)[0] ?? source });
     }
@@ -560,7 +576,7 @@ function examSubmission(current) {
 
 function completionTitle({ mode, skipped }) {
   if (skipped && mode !== 'exam') return '練習結束（有題目略過）';
-  if (mode === 'level') return '關卡完成';
+  if (mode === 'level' || mode === 'unit') return '本輪練習完成';
   if (mode === 'exam') return '試卷完成';
   if (mode === 'related') return '練習完成';
   return '任務完成';
@@ -682,7 +698,9 @@ function route(focus = true) {
     const question = banks[subject].find(q => encodeURIComponent(q.id) === rawLevel);
     return question ? start(subject, mode, question.level, [question]) : subjectMap(subject, focus);
   }
+  if (subject === 'korean' && mode === 'unit') { const unit = koreanUnits.find(u=>u.id===rawLevel); return unit ? start(subject,mode,unit.id,unitPool(unit)) : subjectMap(subject,focus); }
   const level = Number(rawLevel);
+  if (subject === 'korean' && mode === 'chapterboss' && banks.korean.filter(q=>q.level===level).length>=20) return start(subject,mode,level,banks.korean.filter(q=>q.level===level));
   if (mode === 'review' || (!worlds[subject].partial && (mode === 'boss' || mode === 'exam')) ||
       (mode === 'level' && Number.isInteger(level) && level >= 1 && level <= worlds[subject].levels.length &&
         levelReady(subject, level))) {
@@ -695,6 +713,10 @@ try {
   const response = await fetch('./data/questions.json', { cache: 'no-store' });
   if (!response.ok) throw new Error(`Question bank HTTP ${response.status}`);
   const bank = await response.json();
+  const unitsResponse = await fetch('./data/korean-subunits.json', {cache:'no-store'});
+  if (unitsResponse.ok) koreanUnits = (await unitsResponse.json()).units;
+  const mapped = new Set(koreanUnits.flatMap(u=>u.questionIds));
+  console.warn('Unmapped Korean questions', bank.filter(q=>q.subject==='korean'&&!mapped.has(q.id)).map(q=>q.id));
   banks = Object.fromEntries(Object.keys(worlds).map(subject => [subject, bank.filter(q => q.subject === subject)]));
   levelCounts = Object.fromEntries(Object.entries(banks).map(([subject, questions]) => {
     const counts = new Map();
