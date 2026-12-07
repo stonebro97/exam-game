@@ -1,0 +1,2283 @@
+{
+  "status": "partial page review; not a 90% coverage certificate",
+  "sourcePagesReviewed": {
+    "TÜ ÚT KN(1).pdf": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "Scanned Documents.pdf": [
+      1,
+      2,
+      3,
+      4,
+      9,
+      10,
+      11,
+      12
+    ],
+    "CR HEE(2).pdf": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "95  1.60 E 1.7.pdf": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "2 AES0.pdf": [
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "questions": [
+    {
+      "id": "hist-audit-l1-01",
+      "subject": "chinese-history",
+      "level": 1,
+      "type": "multiple-choice",
+      "question": "蒙古三次西征大致發生於哪段時期？",
+      "answer": "1219至1260年",
+      "options": [
+        "1219至1260年",
+        "618至626年",
+        "907至960年",
+        "1271至1279年"
+      ],
+      "explanation": "教材將三次西征列於1219至1260年。",
+      "topic": "蒙古的崛起",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l1-01",
+      "source": "TÜ ÚT KN(1).pdf PDF p.1",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材將三次西征列於1219至1260年。",
+        "因此正確答案是「1219至1260年」。"
+      ],
+      "optionExplanations": {
+        "1219至1260年": "教材將三次西征列於1219至1260年。",
+        "618至626年": "這是唐初時期。",
+        "907至960年": "這是五代至北宋建立的時期。",
+        "1271至1279年": "這是元朝建立至南宋覆亡的時期。"
+      },
+      "memoryTips": [
+        "教材將三次西征列於1219至1260年。"
+      ],
+      "commonMistakes": [
+        "這是唐初時期。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l1-02",
+      "subject": "chinese-history",
+      "level": 1,
+      "type": "multiple-choice",
+      "question": "四大汗國的形成主要與哪件事有關？",
+      "answer": "蒙古三次西征",
+      "options": [
+        "安史之亂",
+        "陳橋兵變",
+        "王安石變法",
+        "蒙古三次西征"
+      ],
+      "explanation": "蒙古西征擴展至中亞、西亞及東歐，形成四大汗國。",
+      "topic": "蒙古的崛起",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l1-02",
+      "source": "TÜ ÚT KN(1).pdf PDF p.1",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "蒙古西征擴展至中亞、西亞及東歐，形成四大汗國。",
+        "因此正確答案是「蒙古三次西征」。"
+      ],
+      "optionExplanations": {
+        "蒙古三次西征": "蒙古西征擴展至中亞、西亞及東歐，形成四大汗國。",
+        "安史之亂": "安史之亂是唐朝事件。",
+        "陳橋兵變": "陳橋兵變與北宋建立有關。",
+        "王安石變法": "王安石變法是北宋改革。"
+      },
+      "memoryTips": [
+        "蒙古西征擴展至中亞、西亞及東歐，形成四大汗國。"
+      ],
+      "commonMistakes": [
+        "安史之亂是唐朝事件。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l2-01",
+      "subject": "chinese-history",
+      "level": 2,
+      "type": "multiple-choice",
+      "question": "蒙古於哪一年聯合南宋滅金？",
+      "answer": "1234年",
+      "options": [
+        "1271年",
+        "1279年",
+        "1234年",
+        "1227年"
+      ],
+      "explanation": "1227年降服西夏後，蒙古於1234年聯合南宋滅金。",
+      "topic": "元朝的建立",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l2-01",
+      "source": "TÜ ÚT KN(1).pdf PDF p.2",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          2
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "1227年降服西夏後，蒙古於1234年聯合南宋滅金。",
+        "因此正確答案是「1234年」。"
+      ],
+      "optionExplanations": {
+        "1234年": "1227年降服西夏後，蒙古於1234年聯合南宋滅金。",
+        "1227年": "1227年是降服西夏。",
+        "1271年": "1271年改國號大元。",
+        "1279年": "1279年南宋覆亡。"
+      },
+      "memoryTips": [
+        "1227年降服西夏後，蒙古於1234年聯合南宋滅金。"
+      ],
+      "commonMistakes": [
+        "1227年是降服西夏。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l2-02",
+      "subject": "chinese-history",
+      "level": 2,
+      "type": "multiple-choice",
+      "question": "忽必烈建立元朝後定都何處？",
+      "answer": "大都（今北京）",
+      "options": [
+        "汴京",
+        "大都（今北京）",
+        "臨安",
+        "長安"
+      ],
+      "explanation": "忽必烈遷都燕京，改稱大都。",
+      "topic": "元朝的建立",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l2-02",
+      "source": "TÜ ÚT KN(1).pdf PDF p.2",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          2
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "忽必烈遷都燕京，改稱大都。",
+        "因此正確答案是「大都（今北京）」。"
+      ],
+      "optionExplanations": {
+        "大都（今北京）": "忽必烈遷都燕京，改稱大都。",
+        "臨安": "臨安是南宋都城。",
+        "長安": "長安是唐朝都城。",
+        "汴京": "汴京是北宋都城。"
+      },
+      "memoryTips": [
+        "忽必烈遷都燕京，改稱大都。"
+      ],
+      "commonMistakes": [
+        "臨安是南宋都城。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l2-03",
+      "subject": "chinese-history",
+      "level": 2,
+      "type": "multiple-choice",
+      "question": "按教材地圖，哪個汗國位於蒙古帝國西部、東歐一帶？",
+      "answer": "欽察汗國",
+      "options": [
+        "欽察汗國",
+        "窩闊台汗國",
+        "察合台汗國",
+        "伊兒汗國"
+      ],
+      "explanation": "教材地圖把欽察汗國標在東歐及其鄰近地區。",
+      "topic": "元朝的建立",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l2-03",
+      "source": "TÜ ÚT KN(1).pdf PDF p.2",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          2
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材地圖把欽察汗國標在東歐及其鄰近地區。",
+        "因此正確答案是「欽察汗國」。"
+      ],
+      "optionExplanations": {
+        "欽察汗國": "教材地圖把欽察汗國標在東歐及其鄰近地區。",
+        "窩闊台汗國": "窩闊台汗國位於中亞較東部。",
+        "察合台汗國": "察合台汗國位於中亞。",
+        "伊兒汗國": "伊兒汗國位於西亞。"
+      },
+      "memoryTips": [
+        "教材地圖把欽察汗國標在東歐及其鄰近地區。"
+      ],
+      "commonMistakes": [
+        "窩闊台汗國位於中亞較東部。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l3-01",
+      "subject": "chinese-history",
+      "level": 3,
+      "type": "multiple-choice",
+      "question": "元朝在全國設立多少個行中書省？",
+      "answer": "十個",
+      "options": [
+        "三個",
+        "六個",
+        "四個",
+        "十個"
+      ],
+      "explanation": "教材指出元朝在全國設立十個行中書省，簡稱行省。",
+      "topic": "統治政策",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l3-01",
+      "source": "TÜ ÚT KN(1).pdf PDF p.5",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          5
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出元朝在全國設立十個行中書省，簡稱行省。",
+        "因此正確答案是「十個」。"
+      ],
+      "optionExplanations": {
+        "十個": "教材指出元朝在全國設立十個行中書省，簡稱行省。",
+        "三個": "三不是行省數目。",
+        "六個": "六是中央六部數目。",
+        "四個": "四是四等人制的等級數。"
+      },
+      "memoryTips": [
+        "教材指出元朝在全國設立十個行中書省，簡稱行省。"
+      ],
+      "commonMistakes": [
+        "三不是行省數目。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l3-02",
+      "subject": "chinese-history",
+      "level": 3,
+      "type": "multiple-choice",
+      "question": "元朝哪個機構負責加強對西北地區的管轄？",
+      "answer": "北庭都元帥府",
+      "options": [
+        "御史台",
+        "國子學",
+        "北庭都元帥府",
+        "澎湖巡檢司"
+      ],
+      "explanation": "教材列出北庭都元帥府作為西北管轄措施。",
+      "topic": "統治政策",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l3-02",
+      "source": "TÜ ÚT KN(1).pdf PDF p.5",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          5
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材列出北庭都元帥府作為西北管轄措施。",
+        "因此正確答案是「北庭都元帥府」。"
+      ],
+      "optionExplanations": {
+        "北庭都元帥府": "教材列出北庭都元帥府作為西北管轄措施。",
+        "澎湖巡檢司": "澎湖巡檢司與台灣地區有關。",
+        "御史台": "御史台負責監察。",
+        "國子學": "國子學屬教育機構。"
+      },
+      "memoryTips": [
+        "教材列出北庭都元帥府作為西北管轄措施。"
+      ],
+      "commonMistakes": [
+        "澎湖巡檢司與台灣地區有關。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l3-03",
+      "subject": "chinese-history",
+      "level": 3,
+      "type": "multiple-choice",
+      "question": "元朝四等人制下，南人主要指甚麼？",
+      "answer": "原南宋統治下的漢人及其他民族",
+      "options": [
+        "元朝皇族",
+        "原南宋統治下的漢人及其他民族",
+        "原金朝統治下的所有蒙古人",
+        "西域各族人"
+      ],
+      "explanation": "南人主要是原南宋統治下的人口。",
+      "topic": "統治政策",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l3-03",
+      "source": "TÜ ÚT KN(1).pdf PDF p.6",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          6
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "南人主要是原南宋統治下的人口。",
+        "因此正確答案是「原南宋統治下的漢人及其他民族」。"
+      ],
+      "optionExplanations": {
+        "原南宋統治下的漢人及其他民族": "南人主要是原南宋統治下的人口。",
+        "原金朝統治下的所有蒙古人": "原金朝統治下的人口主要歸入漢人等級。",
+        "西域各族人": "西域各族多屬色目人。",
+        "元朝皇族": "皇族不能代表南人。"
+      },
+      "memoryTips": [
+        "南人主要是原南宋統治下的人口。"
+      ],
+      "commonMistakes": [
+        "原金朝統治下的人口主要歸入漢人等級。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l3-04",
+      "subject": "chinese-history",
+      "level": 3,
+      "type": "multiple-choice",
+      "question": "元朝科舉的左榜主要由哪些人應考？",
+      "answer": "漢人及南人",
+      "options": [
+        "漢人及南人",
+        "蒙古人及色目人",
+        "只限蒙古皇族",
+        "所有人均不分榜"
+      ],
+      "explanation": "蒙古人及色目人應考右榜，漢人及南人應考左榜。",
+      "topic": "統治政策",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l3-04",
+      "source": "TÜ ÚT KN(1).pdf PDF p.6",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          6
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "蒙古人及色目人應考右榜，漢人及南人應考左榜。",
+        "因此正確答案是「漢人及南人」。"
+      ],
+      "optionExplanations": {
+        "漢人及南人": "蒙古人及色目人應考右榜，漢人及南人應考左榜。",
+        "蒙古人及色目人": "這是右榜。",
+        "只限蒙古皇族": "左榜不只限皇族。",
+        "所有人均不分榜": "教材明確列出分榜制度。"
+      },
+      "memoryTips": [
+        "蒙古人及色目人應考右榜，漢人及南人應考左榜。"
+      ],
+      "commonMistakes": [
+        "這是右榜。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l3-05",
+      "subject": "chinese-history",
+      "level": 3,
+      "type": "multiple-choice",
+      "question": "元朝對藏傳佛教以外的宗教主要採取甚麼態度？",
+      "answer": "寬容，容許自由信奉",
+      "options": [
+        "全面禁止",
+        "只准信奉佛教",
+        "禁止所有宗教活動",
+        "寬容，容許自由信奉"
+      ],
+      "explanation": "教材指出元朝尊崇藏傳佛教，同時寬容其他宗教。",
+      "topic": "統治政策",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l3-05",
+      "source": "TÜ ÚT KN(1).pdf PDF p.6",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          6
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出元朝尊崇藏傳佛教，同時寬容其他宗教。",
+        "因此正確答案是「寬容，容許自由信奉」。"
+      ],
+      "optionExplanations": {
+        "寬容，容許自由信奉": "教材指出元朝尊崇藏傳佛教，同時寬容其他宗教。",
+        "全面禁止": "與寬容政策相反。",
+        "只准信奉佛教": "教材列出多種宗教。",
+        "禁止所有宗教活動": "並非禁止所有活動。"
+      },
+      "memoryTips": [
+        "教材指出元朝尊崇藏傳佛教，同時寬容其他宗教。"
+      ],
+      "commonMistakes": [
+        "與寬容政策相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l4-01",
+      "subject": "chinese-history",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "元朝為何在地方推行行省及統一行政區劃？",
+      "answer": "加強中央與邊疆及各民族的聯繫",
+      "options": [
+        "取消中央政府",
+        "阻止所有民族交流",
+        "加強中央與邊疆及各民族的聯繫",
+        "使各地完全獨立"
+      ],
+      "explanation": "統一行政管理使不同地區與中央聯繫加強。",
+      "topic": "民族關係",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l4-01",
+      "source": "TÜ ÚT KN(1).pdf PDF p.7",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          7
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "統一行政管理使不同地區與中央聯繫加強。",
+        "因此正確答案是「加強中央與邊疆及各民族的聯繫」。"
+      ],
+      "optionExplanations": {
+        "加強中央與邊疆及各民族的聯繫": "統一行政管理使不同地區與中央聯繫加強。",
+        "使各地完全獨立": "行省由中央派官管理。",
+        "取消中央政府": "中央仍存在。",
+        "阻止所有民族交流": "統一管理有利聯繫。"
+      },
+      "memoryTips": [
+        "統一行政管理使不同地區與中央聯繫加強。"
+      ],
+      "commonMistakes": [
+        "行省由中央派官管理。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l4-02",
+      "subject": "chinese-history",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "元朝文化認同加強的例子是甚麼？",
+      "answer": "蒙古人及色目人接受漢族文化薰陶",
+      "options": [
+        "取消一切學校",
+        "蒙古人及色目人接受漢族文化薰陶",
+        "全面廢除儒學",
+        "禁止漢人學習文化"
+      ],
+      "explanation": "教材指出元朝提倡儒學、辦學，部分蒙古人及色目人受漢文化影響。",
+      "topic": "民族關係",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l4-02",
+      "source": "TÜ ÚT KN(1).pdf PDF p.7",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          7
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出元朝提倡儒學、辦學，部分蒙古人及色目人受漢文化影響。",
+        "因此正確答案是「蒙古人及色目人接受漢族文化薰陶」。"
+      ],
+      "optionExplanations": {
+        "蒙古人及色目人接受漢族文化薰陶": "教材指出元朝提倡儒學、辦學，部分蒙古人及色目人受漢文化影響。",
+        "全面廢除儒學": "元朝提倡儒學。",
+        "禁止漢人學習文化": "教材指出文化互相影響。",
+        "取消一切學校": "中央與地方均有辦學。"
+      },
+      "memoryTips": [
+        "教材指出元朝提倡儒學、辦學，部分蒙古人及色目人受漢文化影響。"
+      ],
+      "commonMistakes": [
+        "元朝提倡儒學。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l4-03",
+      "subject": "chinese-history",
+      "level": 4,
+      "type": "multiple-choice",
+      "question": "回回人到中國定居後，除經商外，教材還提及甚麼活動？",
+      "answer": "興建清真寺及與當地人通婚",
+      "options": [
+        "興建清真寺及與當地人通婚",
+        "一律禁止通婚",
+        "只居住在宮廷",
+        "全面改信藏傳佛教"
+      ],
+      "explanation": "教材指出回回人興建清真寺、與當地民族交往通婚，逐漸形成回族。",
+      "topic": "民族關係",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l4-03",
+      "source": "TÜ ÚT KN(1).pdf PDF p.8",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          8
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出回回人興建清真寺、與當地民族交往通婚，逐漸形成回族。",
+        "因此正確答案是「興建清真寺及與當地人通婚」。"
+      ],
+      "optionExplanations": {
+        "興建清真寺及與當地人通婚": "教材指出回回人興建清真寺、與當地民族交往通婚，逐漸形成回族。",
+        "一律禁止通婚": "教材明述通婚。",
+        "只居住在宮廷": "定居不限宮廷。",
+        "全面改信藏傳佛教": "回回人主要信奉伊斯蘭教。"
+      },
+      "memoryTips": [
+        "教材指出回回人興建清真寺、與當地民族交往通婚，逐漸形成回族。"
+      ],
+      "commonMistakes": [
+        "教材明述通婚。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l5-01",
+      "subject": "chinese-history",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "指南針在航海上的主要用途是甚麼？",
+      "answer": "辨別方向",
+      "options": [
+        "印刷書籍",
+        "製造火炮",
+        "丈量田地",
+        "辨別方向"
+      ],
+      "explanation": "指南針利用磁力指示方向，提升航海能力。",
+      "topic": "重要發明西傳",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l5-01",
+      "source": "TÜ ÚT KN(1).pdf PDF p.3",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          3
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "指南針利用磁力指示方向，提升航海能力。",
+        "因此正確答案是「辨別方向」。"
+      ],
+      "optionExplanations": {
+        "辨別方向": "指南針利用磁力指示方向，提升航海能力。",
+        "印刷書籍": "印刷術用於製書。",
+        "製造火炮": "火藥與火器有關。",
+        "丈量田地": "丈量土地不是指南針的主要航海用途。"
+      },
+      "memoryTips": [
+        "指南針利用磁力指示方向，提升航海能力。"
+      ],
+      "commonMistakes": [
+        "印刷術用於製書。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l5-02",
+      "subject": "chinese-history",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "教材指出中國三項重要發明主要透過哪種歷史背景加快西傳？",
+      "answer": "蒙古西征及東西交通交流",
+      "options": [
+        "宋初強幹弱枝",
+        "安史之亂",
+        "蒙古西征及東西交通交流",
+        "陳橋兵變"
+      ],
+      "explanation": "蒙古帝國擴張打通東西交通，促進技術交流。",
+      "topic": "重要發明西傳",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l5-02",
+      "source": "TÜ ÚT KN(1).pdf PDF p.3",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          3
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "蒙古帝國擴張打通東西交通，促進技術交流。",
+        "因此正確答案是「蒙古西征及東西交通交流」。"
+      ],
+      "optionExplanations": {
+        "蒙古西征及東西交通交流": "蒙古帝國擴張打通東西交通，促進技術交流。",
+        "陳橋兵變": "陳橋兵變是北宋建立事件。",
+        "宋初強幹弱枝": "強幹弱枝是北宋集權措施。",
+        "安史之亂": "安史之亂是唐代內亂。"
+      },
+      "memoryTips": [
+        "蒙古帝國擴張打通東西交通，促進技術交流。"
+      ],
+      "commonMistakes": [
+        "陳橋兵變是北宋建立事件。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l5-03",
+      "subject": "chinese-history",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "火藥西傳後對歐洲戰爭有何影響？",
+      "answer": "火器發展改變傳統作戰方式",
+      "options": [
+        "使科舉分榜",
+        "火器發展改變傳統作戰方式",
+        "使印刷成本下降",
+        "使船隻能辨別方向"
+      ],
+      "explanation": "火藥及火器技術促進歐洲火炮發展，改變軍事方式。",
+      "topic": "重要發明西傳",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l5-03",
+      "source": "TÜ ÚT KN(1).pdf PDF p.4",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          4
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "火藥及火器技術促進歐洲火炮發展，改變軍事方式。",
+        "因此正確答案是「火器發展改變傳統作戰方式」。"
+      ],
+      "optionExplanations": {
+        "火器發展改變傳統作戰方式": "火藥及火器技術促進歐洲火炮發展，改變軍事方式。",
+        "使印刷成本下降": "這與印刷術有關。",
+        "使船隻能辨別方向": "這與指南針有關。",
+        "使科舉分榜": "科舉分榜屬元代制度。"
+      },
+      "memoryTips": [
+        "火藥及火器技術促進歐洲火炮發展，改變軍事方式。"
+      ],
+      "commonMistakes": [
+        "這與印刷術有關。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l5-04",
+      "subject": "chinese-history",
+      "level": 5,
+      "type": "multiple-choice",
+      "question": "古騰堡在歐洲印刷史上的貢獻是甚麼？",
+      "answer": "發展金屬活字印刷",
+      "options": [
+        "發展金屬活字印刷",
+        "發明司南",
+        "創立四等人制",
+        "發明轉輪貯字盤"
+      ],
+      "explanation": "教材指出古騰堡發展金屬活字印刷，使書籍可大量印製。",
+      "topic": "重要發明西傳",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l5-04",
+      "source": "TÜ ÚT KN(1).pdf PDF p.4",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          4
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出古騰堡發展金屬活字印刷，使書籍可大量印製。",
+        "因此正確答案是「發展金屬活字印刷」。"
+      ],
+      "optionExplanations": {
+        "發展金屬活字印刷": "教材指出古騰堡發展金屬活字印刷，使書籍可大量印製。",
+        "發明司南": "司南屬中國古代指南器具。",
+        "創立四等人制": "四等人制是元朝民族政策。",
+        "發明轉輪貯字盤": "轉輪貯字盤由王禎改良發展。"
+      },
+      "memoryTips": [
+        "教材指出古騰堡發展金屬活字印刷，使書籍可大量印製。"
+      ],
+      "commonMistakes": [
+        "司南屬中國古代指南器具。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l6-01",
+      "subject": "chinese-history",
+      "level": 6,
+      "type": "multiple-choice",
+      "question": "春獵秋獮反映蒙古人哪種傳統？",
+      "answer": "狩獵活動",
+      "options": [
+        "活字印刷",
+        "製鹽",
+        "科舉考試",
+        "狩獵活動"
+      ],
+      "explanation": "春獵秋獮是蒙古人春秋季節的狩獵活動。",
+      "topic": "元代娛樂與文化",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l6-01",
+      "source": "TÜ ÚT KN(1).pdf PDF p.9",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          9
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "春獵秋獮是蒙古人春秋季節的狩獵活動。",
+        "因此正確答案是「狩獵活動」。"
+      ],
+      "optionExplanations": {
+        "狩獵活動": "春獵秋獮是蒙古人春秋季節的狩獵活動。",
+        "活字印刷": "印刷屬技術。",
+        "製鹽": "製鹽是經濟活動。",
+        "科舉考試": "科舉是選官方式。"
+      },
+      "memoryTips": [
+        "春獵秋獮是蒙古人春秋季節的狩獵活動。"
+      ],
+      "commonMistakes": [
+        "印刷屬技術。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l6-02",
+      "subject": "chinese-history",
+      "level": 6,
+      "type": "multiple-choice",
+      "question": "貴由赤放走比賽主要考驗甚麼？",
+      "answer": "長跑耐力",
+      "options": [
+        "書法技巧",
+        "游泳速度",
+        "長跑耐力",
+        "射箭準確度"
+      ],
+      "explanation": "教材描述放走是長跑比賽，參賽者須跑很長距離。",
+      "topic": "元代娛樂與文化",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l6-02",
+      "source": "TÜ ÚT KN(1).pdf PDF p.10",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          10
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材描述放走是長跑比賽，參賽者須跑很長距離。",
+        "因此正確答案是「長跑耐力」。"
+      ],
+      "optionExplanations": {
+        "長跑耐力": "教材描述放走是長跑比賽，參賽者須跑很長距離。",
+        "射箭準確度": "射箭並非這項比賽的內容。",
+        "書法技巧": "書法不是跑步比賽。",
+        "游泳速度": "比賽在陸地進行。"
+      },
+      "memoryTips": [
+        "教材描述放走是長跑比賽，參賽者須跑很長距離。"
+      ],
+      "commonMistakes": [
+        "射箭並非這項比賽的內容。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l6-03",
+      "subject": "chinese-history",
+      "level": 6,
+      "type": "multiple-choice",
+      "question": "元代捶丸以甚麼判定勝負？",
+      "answer": "擊球入洞",
+      "options": [
+        "射中箭靶",
+        "擊球入洞",
+        "摔倒對手",
+        "跑到終點最快"
+      ],
+      "explanation": "捶丸以球杖擊球入洞，與現代高爾夫球相似。",
+      "topic": "元代娛樂與文化",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l6-03",
+      "source": "TÜ ÚT KN(1).pdf PDF p.10",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          10
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "捶丸以球杖擊球入洞，與現代高爾夫球相似。",
+        "因此正確答案是「擊球入洞」。"
+      ],
+      "optionExplanations": {
+        "擊球入洞": "捶丸以球杖擊球入洞，與現代高爾夫球相似。",
+        "摔倒對手": "摔倒對手屬角觝。",
+        "跑到終點最快": "跑到終點屬放走。",
+        "射中箭靶": "射箭是另一項活動。"
+      },
+      "memoryTips": [
+        "捶丸以球杖擊球入洞，與現代高爾夫球相似。"
+      ],
+      "commonMistakes": [
+        "摔倒對手屬角觝。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l6-04",
+      "subject": "chinese-history",
+      "level": 6,
+      "type": "multiple-choice",
+      "question": "《趙氏孤兒》在文化交流上的意義是甚麼？",
+      "answer": "較早被介紹到西方的中國戲劇",
+      "options": [
+        "較早被介紹到西方的中國戲劇",
+        "歐洲第一本活字聖經",
+        "元朝第一部法律",
+        "蒙古四大汗國的地圖"
+      ],
+      "explanation": "教材指出《趙氏孤兒》在十八世紀譯成法文，是早期介紹到西方的中國戲劇。",
+      "topic": "元代娛樂與文化",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l6-04",
+      "source": "TÜ ÚT KN(1).pdf PDF p.10",
+      "sourceReference": {
+        "file": "TÜ ÚT KN(1).pdf",
+        "pdfPages": [
+          10
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出《趙氏孤兒》在十八世紀譯成法文，是早期介紹到西方的中國戲劇。",
+        "因此正確答案是「較早被介紹到西方的中國戲劇」。"
+      ],
+      "optionExplanations": {
+        "較早被介紹到西方的中國戲劇": "教材指出《趙氏孤兒》在十八世紀譯成法文，是早期介紹到西方的中國戲劇。",
+        "歐洲第一本活字聖經": "活字聖經與古騰堡有關。",
+        "元朝第一部法律": "它是戲曲作品。",
+        "蒙古四大汗國的地圖": "它不是地圖。"
+      },
+      "memoryTips": [
+        "教材指出《趙氏孤兒》在十八世紀譯成法文，是早期介紹到西方的中國戲劇。"
+      ],
+      "commonMistakes": [
+        "活字聖經與古騰堡有關。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l7-01",
+      "subject": "chinese-history",
+      "level": 7,
+      "type": "multiple-choice",
+      "question": "李淵於617年從何地起兵反隋？",
+      "answer": "太原",
+      "options": [
+        "臨安",
+        "汴京",
+        "范陽",
+        "太原"
+      ],
+      "explanation": "教材指出李淵在太原起兵，攻佔大興，翌年建唐。",
+      "topic": "唐朝建國與盛世",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l7-01",
+      "source": "Scanned Documents.pdf PDF p.1",
+      "sourceReference": {
+        "file": "Scanned Documents.pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出李淵在太原起兵，攻佔大興，翌年建唐。",
+        "因此正確答案是「太原」。"
+      ],
+      "optionExplanations": {
+        "太原": "教材指出李淵在太原起兵，攻佔大興，翌年建唐。",
+        "臨安": "臨安是南宋都城。",
+        "汴京": "汴京是北宋都城。",
+        "范陽": "范陽與安史之亂有關。"
+      },
+      "memoryTips": [
+        "教材指出李淵在太原起兵，攻佔大興，翌年建唐。"
+      ],
+      "commonMistakes": [
+        "臨安是南宋都城。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l7-02",
+      "subject": "chinese-history",
+      "level": 7,
+      "type": "multiple-choice",
+      "question": "李淵入主長安後，哪項措施有助取得百姓支持？",
+      "answer": "廢除隋朝苛法",
+      "options": [
+        "割讓燕雲十六州",
+        "推行青苗法",
+        "廢除隋朝苛法",
+        "推行四等人制"
+      ],
+      "explanation": "教材指出李淵廢除隋朝苛法，深得百姓擁護。",
+      "topic": "唐朝建國與盛世",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l7-02",
+      "source": "Scanned Documents.pdf PDF p.1",
+      "sourceReference": {
+        "file": "Scanned Documents.pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出李淵廢除隋朝苛法，深得百姓擁護。",
+        "因此正確答案是「廢除隋朝苛法」。"
+      ],
+      "optionExplanations": {
+        "廢除隋朝苛法": "教材指出李淵廢除隋朝苛法，深得百姓擁護。",
+        "推行四等人制": "四等人制屬元朝。",
+        "割讓燕雲十六州": "割讓燕雲之地與石敬瑭有關。",
+        "推行青苗法": "青苗法屬北宋王安石變法。"
+      },
+      "memoryTips": [
+        "教材指出李淵廢除隋朝苛法，深得百姓擁護。"
+      ],
+      "commonMistakes": [
+        "四等人制屬元朝。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l7-03",
+      "subject": "chinese-history",
+      "level": 7,
+      "type": "multiple-choice",
+      "question": "李世民於626年發動甚麼事件？",
+      "answer": "玄武門之變",
+      "options": [
+        "安史之亂",
+        "玄武門之變",
+        "陳橋兵變",
+        "靖康之變"
+      ],
+      "explanation": "玄武門之變後李世民被立為太子，後繼位為唐太宗。",
+      "topic": "唐朝建國與盛世",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l7-03",
+      "source": "Scanned Documents.pdf PDF p.2",
+      "sourceReference": {
+        "file": "Scanned Documents.pdf",
+        "pdfPages": [
+          2
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "玄武門之變後李世民被立為太子，後繼位為唐太宗。",
+        "因此正確答案是「玄武門之變」。"
+      ],
+      "optionExplanations": {
+        "玄武門之變": "玄武門之變後李世民被立為太子，後繼位為唐太宗。",
+        "陳橋兵變": "陳橋兵變屬北宋建國。",
+        "靖康之變": "靖康之變導致北宋滅亡。",
+        "安史之亂": "安史之亂始於755年。"
+      },
+      "memoryTips": [
+        "玄武門之變後李世民被立為太子，後繼位為唐太宗。"
+      ],
+      "commonMistakes": [
+        "陳橋兵變屬北宋建國。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l7-04",
+      "subject": "chinese-history",
+      "level": 7,
+      "type": "multiple-choice",
+      "question": "唐朝三省六部制中，六部隸屬哪一省？",
+      "answer": "尚書省",
+      "options": [
+        "尚書省",
+        "中書省",
+        "門下省",
+        "樞密院"
+      ],
+      "explanation": "尚書省負責執行政令，下設六部分掌行政。",
+      "topic": "唐朝建國與盛世",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l7-04",
+      "source": "Scanned Documents.pdf PDF p.3",
+      "sourceReference": {
+        "file": "Scanned Documents.pdf",
+        "pdfPages": [
+          3
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "尚書省負責執行政令，下設六部分掌行政。",
+        "因此正確答案是「尚書省」。"
+      ],
+      "optionExplanations": {
+        "尚書省": "尚書省負責執行政令，下設六部分掌行政。",
+        "中書省": "中書省負責草擬。",
+        "門下省": "門下省負責審議。",
+        "樞密院": "樞密院不是唐三省之一。"
+      },
+      "memoryTips": [
+        "尚書省負責執行政令，下設六部分掌行政。"
+      ],
+      "commonMistakes": [
+        "中書省負責草擬。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l7-05",
+      "subject": "chinese-history",
+      "level": 7,
+      "type": "multiple-choice",
+      "question": "三省分工有甚麼好處？",
+      "answer": "互相制衡，集思廣益",
+      "options": [
+        "讓地方節度使獨立",
+        "取消所有行政部門",
+        "使科舉停止",
+        "互相制衡，集思廣益"
+      ],
+      "explanation": "教材指出三省相互制衡，分工有利政令處理。",
+      "topic": "唐朝建國與盛世",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l7-05",
+      "source": "Scanned Documents.pdf PDF p.3",
+      "sourceReference": {
+        "file": "Scanned Documents.pdf",
+        "pdfPages": [
+          3
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出三省相互制衡，分工有利政令處理。",
+        "因此正確答案是「互相制衡，集思廣益」。"
+      ],
+      "optionExplanations": {
+        "互相制衡，集思廣益": "教材指出三省相互制衡，分工有利政令處理。",
+        "讓地方節度使獨立": "三省屬中央制度。",
+        "取消所有行政部門": "三省六部仍分掌政務。",
+        "使科舉停止": "科舉另有選才功能。"
+      },
+      "memoryTips": [
+        "教材指出三省相互制衡，分工有利政令處理。"
+      ],
+      "commonMistakes": [
+        "三省屬中央制度。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l7-06",
+      "subject": "chinese-history",
+      "level": 7,
+      "type": "multiple-choice",
+      "question": "唐太宗接受魏徵勸諫，取消徵召未成年男子入伍的計劃，反映哪種施政態度？",
+      "answer": "善於納諫，從善如流",
+      "options": [
+        "推行民族差別待遇",
+        "依靠宦官專權",
+        "善於納諫，從善如流",
+        "拒絕聽取臣下意見"
+      ],
+      "explanation": "教材事例顯示唐太宗接受魏徵指出政策不妥並修正。",
+      "topic": "唐朝建國與盛世",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l7-06",
+      "source": "Scanned Documents.pdf PDF p.4",
+      "sourceReference": {
+        "file": "Scanned Documents.pdf",
+        "pdfPages": [
+          4
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材事例顯示唐太宗接受魏徵指出政策不妥並修正。",
+        "因此正確答案是「善於納諫，從善如流」。"
+      ],
+      "optionExplanations": {
+        "善於納諫，從善如流": "教材事例顯示唐太宗接受魏徵指出政策不妥並修正。",
+        "拒絕聽取臣下意見": "與事例相反。",
+        "推行民族差別待遇": "事例不涉及民族等級。",
+        "依靠宦官專權": "事例不涉及宦官掌權。"
+      },
+      "memoryTips": [
+        "教材事例顯示唐太宗接受魏徵指出政策不妥並修正。"
+      ],
+      "commonMistakes": [
+        "與事例相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l7-07",
+      "subject": "chinese-history",
+      "level": 7,
+      "type": "multiple-choice",
+      "question": "唐玄宗開元年間整頓財政的一項措施是甚麼？",
+      "answer": "清查全國戶口及整理戶籍",
+      "options": [
+        "割讓燕雲十六州",
+        "清查全國戶口及整理戶籍",
+        "推行四等人制",
+        "設澎湖巡檢司"
+      ],
+      "explanation": "教材指出清查戶口、整理戶籍有助增加稅收。",
+      "topic": "唐朝建國與盛世",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l7-07",
+      "source": "Scanned Documents.pdf PDF p.9",
+      "sourceReference": {
+        "file": "Scanned Documents.pdf",
+        "pdfPages": [
+          9
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出清查戶口、整理戶籍有助增加稅收。",
+        "因此正確答案是「清查全國戶口及整理戶籍」。"
+      ],
+      "optionExplanations": {
+        "清查全國戶口及整理戶籍": "教材指出清查戶口、整理戶籍有助增加稅收。",
+        "推行四等人制": "四等人制屬元朝。",
+        "設澎湖巡檢司": "澎湖巡檢司屬元朝。",
+        "割讓燕雲十六州": "割讓燕雲與五代有關。"
+      },
+      "memoryTips": [
+        "教材指出清查戶口、整理戶籍有助增加稅收。"
+      ],
+      "commonMistakes": [
+        "四等人制屬元朝。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l7-08",
+      "subject": "chinese-history",
+      "level": 7,
+      "type": "multiple-choice",
+      "question": "開元之治時期，唐玄宗如何改善吏治？",
+      "answer": "選用賢能官員並考核地方官",
+      "options": [
+        "選用賢能官員並考核地方官",
+        "取消地方行政",
+        "任由節度使世襲",
+        "停止選拔人才"
+      ],
+      "explanation": "教材指出玄宗用人重才德、派官考核地方政績。",
+      "topic": "唐朝建國與盛世",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l7-08",
+      "source": "Scanned Documents.pdf PDF p.9",
+      "sourceReference": {
+        "file": "Scanned Documents.pdf",
+        "pdfPages": [
+          9
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出玄宗用人重才德、派官考核地方政績。",
+        "因此正確答案是「選用賢能官員並考核地方官」。"
+      ],
+      "optionExplanations": {
+        "選用賢能官員並考核地方官": "教材指出玄宗用人重才德、派官考核地方政績。",
+        "取消地方行政": "地方行政仍存在。",
+        "任由節度使世襲": "與改善吏治目的相反。",
+        "停止選拔人才": "玄宗重視人才。"
+      },
+      "memoryTips": [
+        "教材指出玄宗用人重才德、派官考核地方政績。"
+      ],
+      "commonMistakes": [
+        "地方行政仍存在。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l7-09",
+      "subject": "chinese-history",
+      "level": 7,
+      "type": "multiple-choice",
+      "question": "開元之治時期的戶口統計圖可支持甚麼結論？",
+      "answer": "人口戶數整體增加",
+      "options": [
+        "人口戶數一直下降",
+        "唐朝沒有農業",
+        "唐朝已於開元初年滅亡",
+        "人口戶數整體增加"
+      ],
+      "explanation": "圖表顯示唐代全國戶口總體上升，配合經濟繁榮的敘述。",
+      "topic": "唐朝建國與盛世",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l7-09",
+      "source": "Scanned Documents.pdf PDF p.9",
+      "sourceReference": {
+        "file": "Scanned Documents.pdf",
+        "pdfPages": [
+          9
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "圖表顯示唐代全國戶口總體上升，配合經濟繁榮的敘述。",
+        "因此正確答案是「人口戶數整體增加」。"
+      ],
+      "optionExplanations": {
+        "人口戶數整體增加": "圖表顯示唐代全國戶口總體上升，配合經濟繁榮的敘述。",
+        "人口戶數一直下降": "與圖表趨勢相反。",
+        "唐朝沒有農業": "戶口圖不能支持沒有農業。",
+        "唐朝已於開元初年滅亡": "開元年間唐朝仍存在。"
+      },
+      "memoryTips": [
+        "圖表顯示唐代全國戶口總體上升，配合經濟繁榮的敘述。"
+      ],
+      "commonMistakes": [
+        "與圖表趨勢相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l8-01",
+      "subject": "chinese-history",
+      "level": 8,
+      "type": "multiple-choice",
+      "question": "唐玄宗晚年先後任用哪兩名宰相，教材指其排斥異己？",
+      "answer": "李林甫、楊國忠",
+      "options": [
+        "姚崇、宋璟",
+        "王安石、司馬光",
+        "李林甫、楊國忠",
+        "房玄齡、杜如晦"
+      ],
+      "explanation": "教材將李林甫、楊國忠專權列為政治敗壞因素。",
+      "topic": "安史之亂與唐亡",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l8-01",
+      "source": "Scanned Documents.pdf PDF p.11",
+      "sourceReference": {
+        "file": "Scanned Documents.pdf",
+        "pdfPages": [
+          11
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材將李林甫、楊國忠專權列為政治敗壞因素。",
+        "因此正確答案是「李林甫、楊國忠」。"
+      ],
+      "optionExplanations": {
+        "李林甫、楊國忠": "教材將李林甫、楊國忠專權列為政治敗壞因素。",
+        "房玄齡、杜如晦": "房玄齡、杜如晦是唐太宗時名臣。",
+        "姚崇、宋璟": "姚崇、宋璟與開元之治有關。",
+        "王安石、司馬光": "王安石、司馬光是北宋人物。"
+      },
+      "memoryTips": [
+        "教材將李林甫、楊國忠專權列為政治敗壞因素。"
+      ],
+      "commonMistakes": [
+        "房玄齡、杜如晦是唐太宗時名臣。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l8-02",
+      "subject": "chinese-history",
+      "level": 8,
+      "type": "multiple-choice",
+      "question": "安祿山同時兼任范陽、平盧、河東三鎮節度使，反映哪個問題？",
+      "answer": "邊鎮勢力坐大",
+      "options": [
+        "地方軍隊已全部解散",
+        "邊鎮勢力坐大",
+        "中央已完全收回地方兵權",
+        "重文輕武已成功實行"
+      ],
+      "explanation": "節度使兼掌多鎮行政、軍事及財政權力，形成強大地方勢力。",
+      "topic": "安史之亂與唐亡",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l8-02",
+      "source": "Scanned Documents.pdf PDF p.12",
+      "sourceReference": {
+        "file": "Scanned Documents.pdf",
+        "pdfPages": [
+          12
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "節度使兼掌多鎮行政、軍事及財政權力，形成強大地方勢力。",
+        "因此正確答案是「邊鎮勢力坐大」。"
+      ],
+      "optionExplanations": {
+        "邊鎮勢力坐大": "節度使兼掌多鎮行政、軍事及財政權力，形成強大地方勢力。",
+        "中央已完全收回地方兵權": "事例顯示兵權集中地方。",
+        "重文輕武已成功實行": "重文輕武是宋初國策。",
+        "地方軍隊已全部解散": "安祿山手握重兵。"
+      },
+      "memoryTips": [
+        "節度使兼掌多鎮行政、軍事及財政權力，形成強大地方勢力。"
+      ],
+      "commonMistakes": [
+        "事例顯示兵權集中地方。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l8-03",
+      "subject": "chinese-history",
+      "level": 8,
+      "type": "multiple-choice",
+      "question": "安祿山起兵時以討伐誰為名？",
+      "answer": "楊國忠",
+      "options": [
+        "楊國忠",
+        "魏徵",
+        "趙匡胤",
+        "忽必烈"
+      ],
+      "explanation": "教材指出安祿山以討伐楊國忠為名在范陽起兵。",
+      "topic": "安史之亂與唐亡",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l8-03",
+      "source": "Scanned Documents.pdf PDF p.12",
+      "sourceReference": {
+        "file": "Scanned Documents.pdf",
+        "pdfPages": [
+          12
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出安祿山以討伐楊國忠為名在范陽起兵。",
+        "因此正確答案是「楊國忠」。"
+      ],
+      "optionExplanations": {
+        "楊國忠": "教材指出安祿山以討伐楊國忠為名在范陽起兵。",
+        "魏徵": "魏徵是唐初名臣。",
+        "趙匡胤": "趙匡胤是宋太祖。",
+        "忽必烈": "忽必烈是元世祖。"
+      },
+      "memoryTips": [
+        "教材指出安祿山以討伐楊國忠為名在范陽起兵。"
+      ],
+      "commonMistakes": [
+        "魏徵是唐初名臣。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l9-01",
+      "subject": "chinese-history",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "五代按先後次序排列，哪項正確？",
+      "answer": "後梁、後唐、後晉、後漢、後周",
+      "options": [
+        "後唐、後梁、後周、後晉、後漢",
+        "後周、後漢、後晉、後唐、後梁",
+        "後梁、後晉、後唐、後周、後漢",
+        "後梁、後唐、後晉、後漢、後周"
+      ],
+      "explanation": "教材列出五代的正確政權次序。",
+      "topic": "五代十國與北宋建立",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l9-01",
+      "source": "CR HEE(2).pdf PDF p.1",
+      "sourceReference": {
+        "file": "CR HEE(2).pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材列出五代的正確政權次序。",
+        "因此正確答案是「後梁、後唐、後晉、後漢、後周」。"
+      ],
+      "optionExplanations": {
+        "後梁、後唐、後晉、後漢、後周": "教材列出五代的正確政權次序。",
+        "後唐、後梁、後周、後晉、後漢": "後梁才是第一代。",
+        "後周、後漢、後晉、後唐、後梁": "此為逆序。",
+        "後梁、後晉、後唐、後周、後漢": "後唐在後晉之前，後漢在後周之前。"
+      },
+      "memoryTips": [
+        "教材列出五代的正確政權次序。"
+      ],
+      "commonMistakes": [
+        "後梁才是第一代。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l9-02",
+      "subject": "chinese-history",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "十國之中，哪個政權位於北方？",
+      "answer": "北漢",
+      "options": [
+        "吳越",
+        "南漢",
+        "北漢",
+        "南唐"
+      ],
+      "explanation": "教材地圖顯示北漢位於北方，其餘所列政權在南方。",
+      "topic": "五代十國與北宋建立",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l9-02",
+      "source": "CR HEE(2).pdf PDF p.1",
+      "sourceReference": {
+        "file": "CR HEE(2).pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材地圖顯示北漢位於北方，其餘所列政權在南方。",
+        "因此正確答案是「北漢」。"
+      ],
+      "optionExplanations": {
+        "北漢": "教材地圖顯示北漢位於北方，其餘所列政權在南方。",
+        "南唐": "南唐在南方。",
+        "吳越": "吳越在東南。",
+        "南漢": "南漢在南方。"
+      },
+      "memoryTips": [
+        "教材地圖顯示北漢位於北方，其餘所列政權在南方。"
+      ],
+      "commonMistakes": [
+        "南唐在南方。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l9-03",
+      "subject": "chinese-history",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "五代中哪三個政權的開國君主為沙陀人？",
+      "answer": "後唐、後晉、後漢",
+      "options": [
+        "南漢、吳越、北漢",
+        "後唐、後晉、後漢",
+        "後梁、後周、南唐",
+        "後梁、後唐、後周"
+      ],
+      "explanation": "教材將後唐、後晉、後漢列為沙陀人建立。",
+      "topic": "五代十國與北宋建立",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l9-03",
+      "source": "CR HEE(2).pdf PDF p.2",
+      "sourceReference": {
+        "file": "CR HEE(2).pdf",
+        "pdfPages": [
+          2
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材將後唐、後晉、後漢列為沙陀人建立。",
+        "因此正確答案是「後唐、後晉、後漢」。"
+      ],
+      "optionExplanations": {
+        "後唐、後晉、後漢": "教材將後唐、後晉、後漢列為沙陀人建立。",
+        "後梁、後周、南唐": "這些不是教材列出的三個沙陀政權。",
+        "後梁、後唐、後周": "後梁及後周不在該組。",
+        "南漢、吳越、北漢": "這不是五代中該三個政權。"
+      },
+      "memoryTips": [
+        "教材將後唐、後晉、後漢列為沙陀人建立。"
+      ],
+      "commonMistakes": [
+        "這些不是教材列出的三個沙陀政權。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l9-04",
+      "subject": "chinese-history",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "石敬瑭自稱兒皇帝反映甚麼？",
+      "answer": "依賴契丹援助取得帝位",
+      "options": [
+        "依賴契丹援助取得帝位",
+        "成功收回燕雲十六州",
+        "建立元朝",
+        "推行宋初重文輕武"
+      ],
+      "explanation": "教材故事指出石敬瑭向契丹求援，割地並稱兒皇帝。",
+      "topic": "五代十國與北宋建立",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l9-04",
+      "source": "CR HEE(2).pdf PDF p.2",
+      "sourceReference": {
+        "file": "CR HEE(2).pdf",
+        "pdfPages": [
+          2
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材故事指出石敬瑭向契丹求援，割地並稱兒皇帝。",
+        "因此正確答案是「依賴契丹援助取得帝位」。"
+      ],
+      "optionExplanations": {
+        "依賴契丹援助取得帝位": "教材故事指出石敬瑭向契丹求援，割地並稱兒皇帝。",
+        "成功收回燕雲十六州": "他割讓而非收回土地。",
+        "建立元朝": "元朝由忽必烈建立。",
+        "推行宋初重文輕武": "宋初國策在其後。"
+      },
+      "memoryTips": [
+        "教材故事指出石敬瑭向契丹求援，割地並稱兒皇帝。"
+      ],
+      "commonMistakes": [
+        "他割讓而非收回土地。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l9-05",
+      "subject": "chinese-history",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "五代十國時期南方經濟發展的原因之一是甚麼？",
+      "answer": "北方人士南遷帶來勞動力及技術",
+      "options": [
+        "南方完全禁止農業",
+        "南方戰亂比北方更頻密",
+        "南方取消水利工程",
+        "北方人士南遷帶來勞動力及技術"
+      ],
+      "explanation": "教材指出南方較穩定，吸引北方人士南遷，並重視農業及水利。",
+      "topic": "五代十國與北宋建立",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l9-05",
+      "source": "CR HEE(2).pdf PDF p.3",
+      "sourceReference": {
+        "file": "CR HEE(2).pdf",
+        "pdfPages": [
+          3
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出南方較穩定，吸引北方人士南遷，並重視農業及水利。",
+        "因此正確答案是「北方人士南遷帶來勞動力及技術」。"
+      ],
+      "optionExplanations": {
+        "北方人士南遷帶來勞動力及技術": "教材指出南方較穩定，吸引北方人士南遷，並重視農業及水利。",
+        "南方完全禁止農業": "與農業發展相反。",
+        "南方戰亂比北方更頻密": "教材指出南方相對穩定。",
+        "南方取消水利工程": "教材指出興修水利。"
+      },
+      "memoryTips": [
+        "教材指出南方較穩定，吸引北方人士南遷，並重視農業及水利。"
+      ],
+      "commonMistakes": [
+        "與農業發展相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l9-06",
+      "subject": "chinese-history",
+      "level": 9,
+      "type": "multiple-choice",
+      "question": "十國文教漸興的例子是甚麼？",
+      "answer": "重視文教及優待士人",
+      "options": [
+        "停止文化活動",
+        "只重武力而不重文教",
+        "重視文教及優待士人",
+        "全面禁止印刷"
+      ],
+      "explanation": "教材指出十國君主重視文教、優待士人，南方文化發展。",
+      "topic": "五代十國與北宋建立",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l9-06",
+      "source": "CR HEE(2).pdf PDF p.3",
+      "sourceReference": {
+        "file": "CR HEE(2).pdf",
+        "pdfPages": [
+          3
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出十國君主重視文教、優待士人，南方文化發展。",
+        "因此正確答案是「重視文教及優待士人」。"
+      ],
+      "optionExplanations": {
+        "重視文教及優待士人": "教材指出十國君主重視文教、優待士人，南方文化發展。",
+        "全面禁止印刷": "教材提到書籍印刷。",
+        "停止文化活動": "與文教漸興相反。",
+        "只重武力而不重文教": "較符合五代武人專權的特點。"
+      },
+      "memoryTips": [
+        "教材指出十國君主重視文教、優待士人，南方文化發展。"
+      ],
+      "commonMistakes": [
+        "教材提到書籍印刷。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l10-01",
+      "subject": "chinese-history",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "北宋中央主管財政的機構是甚麼？",
+      "answer": "三司",
+      "options": [
+        "御史台",
+        "三司",
+        "樞密院",
+        "中書門下"
+      ],
+      "explanation": "教材制度圖列出三司負責財政。",
+      "topic": "宋初集權與王安石變法",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l10-01",
+      "source": "95  1.60 E 1.7.pdf PDF p.1",
+      "sourceReference": {
+        "file": "95  1.60 E 1.7.pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材制度圖列出三司負責財政。",
+        "因此正確答案是「三司」。"
+      ],
+      "optionExplanations": {
+        "三司": "教材制度圖列出三司負責財政。",
+        "樞密院": "樞密院主管軍事。",
+        "中書門下": "中書門下主管行政。",
+        "御史台": "御史台負責監察。"
+      },
+      "memoryTips": [
+        "教材制度圖列出三司負責財政。"
+      ],
+      "commonMistakes": [
+        "樞密院主管軍事。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l10-02",
+      "subject": "chinese-history",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "宋初在地方設通判，主要目的為何？",
+      "answer": "與知州互相監察，防止地方專權",
+      "options": [
+        "與知州互相監察，防止地方專權",
+        "讓知州世襲",
+        "取消中央監察",
+        "讓節度使掌握所有財政"
+      ],
+      "explanation": "通判與知州互相制衡，有助加強中央控制。",
+      "topic": "宋初集權與王安石變法",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l10-02",
+      "source": "95  1.60 E 1.7.pdf PDF p.1",
+      "sourceReference": {
+        "file": "95  1.60 E 1.7.pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "通判與知州互相制衡，有助加強中央控制。",
+        "因此正確答案是「與知州互相監察，防止地方專權」。"
+      ],
+      "optionExplanations": {
+        "與知州互相監察，防止地方專權": "通判與知州互相制衡，有助加強中央控制。",
+        "讓知州世襲": "中央任命地方官。",
+        "取消中央監察": "設通判有監察作用。",
+        "讓節度使掌握所有財政": "宋初政策旨在削弱地方權力。"
+      },
+      "memoryTips": [
+        "通判與知州互相制衡，有助加強中央控制。"
+      ],
+      "commonMistakes": [
+        "中央任命地方官。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l10-03",
+      "subject": "chinese-history",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "宋初如何加強對地方財政的控制？",
+      "answer": "地方只留必要開支，其餘上繳中央",
+      "options": [
+        "所有稅收由節度使私有",
+        "取消中央財政機構",
+        "禁止中央管理地方財政",
+        "地方只留必要開支，其餘上繳中央"
+      ],
+      "explanation": "教材指出地方稅收除必要開支外上繳中央，並設轉運使管理。",
+      "topic": "宋初集權與王安石變法",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l10-03",
+      "source": "95  1.60 E 1.7.pdf PDF p.1",
+      "sourceReference": {
+        "file": "95  1.60 E 1.7.pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出地方稅收除必要開支外上繳中央，並設轉運使管理。",
+        "因此正確答案是「地方只留必要開支，其餘上繳中央」。"
+      ],
+      "optionExplanations": {
+        "地方只留必要開支，其餘上繳中央": "教材指出地方稅收除必要開支外上繳中央，並設轉運使管理。",
+        "所有稅收由節度使私有": "與財政集權相反。",
+        "取消中央財政機構": "中央設財政機構。",
+        "禁止中央管理地方財政": "中央加強而非放棄管理。"
+      },
+      "memoryTips": [
+        "教材指出地方稅收除必要開支外上繳中央，並設轉運使管理。"
+      ],
+      "commonMistakes": [
+        "與財政集權相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l10-04",
+      "subject": "chinese-history",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "宋初司法集權的一項措施是甚麼？",
+      "answer": "地方死刑及重大案件須上報中央",
+      "options": [
+        "廢除所有法律",
+        "由節度使獨立掌管司法",
+        "地方死刑及重大案件須上報中央",
+        "地方官可任意處死犯人"
+      ],
+      "explanation": "教材指出重大案件由中央覆審，以限制地方濫用司法權。",
+      "topic": "宋初集權與王安石變法",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l10-04",
+      "source": "95  1.60 E 1.7.pdf PDF p.1",
+      "sourceReference": {
+        "file": "95  1.60 E 1.7.pdf",
+        "pdfPages": [
+          1
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出重大案件由中央覆審，以限制地方濫用司法權。",
+        "因此正確答案是「地方死刑及重大案件須上報中央」。"
+      ],
+      "optionExplanations": {
+        "地方死刑及重大案件須上報中央": "教材指出重大案件由中央覆審，以限制地方濫用司法權。",
+        "地方官可任意處死犯人": "與限制濫權相反。",
+        "廢除所有法律": "並非廢法。",
+        "由節度使獨立掌管司法": "政策旨在收回地方權力。"
+      },
+      "memoryTips": [
+        "教材指出重大案件由中央覆審，以限制地方濫用司法權。"
+      ],
+      "commonMistakes": [
+        "與限制濫權相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l10-05",
+      "subject": "chinese-history",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "宋初增加科舉取士名額，主要配合哪項國策？",
+      "answer": "重文輕武",
+      "options": [
+        "先南後北",
+        "重文輕武",
+        "四等人制",
+        "蒙古西征"
+      ],
+      "explanation": "增加文官選拔及提高文臣地位是重文輕武的措施。",
+      "topic": "宋初集權與王安石變法",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l10-05",
+      "source": "95  1.60 E 1.7.pdf PDF p.2",
+      "sourceReference": {
+        "file": "95  1.60 E 1.7.pdf",
+        "pdfPages": [
+          2
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "增加文官選拔及提高文臣地位是重文輕武的措施。",
+        "因此正確答案是「重文輕武」。"
+      ],
+      "optionExplanations": {
+        "重文輕武": "增加文官選拔及提高文臣地位是重文輕武的措施。",
+        "四等人制": "四等人制是元朝制度。",
+        "蒙古西征": "西征是蒙古擴張。",
+        "先南後北": "先南後北是統一策略。"
+      },
+      "memoryTips": [
+        "增加文官選拔及提高文臣地位是重文輕武的措施。"
+      ],
+      "commonMistakes": [
+        "四等人制是元朝制度。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l10-06",
+      "subject": "chinese-history",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "宋初由文臣掌樞密院，反映甚麼？",
+      "answer": "抑制武將勢力",
+      "options": [
+        "抑制武將勢力",
+        "讓武將獨掌軍政",
+        "取消中央軍事管理",
+        "實行民族分榜"
+      ],
+      "explanation": "教材指出以文臣掌軍政機構可限制武將權力。",
+      "topic": "宋初集權與王安石變法",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l10-06",
+      "source": "95  1.60 E 1.7.pdf PDF p.2",
+      "sourceReference": {
+        "file": "95  1.60 E 1.7.pdf",
+        "pdfPages": [
+          2
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出以文臣掌軍政機構可限制武將權力。",
+        "因此正確答案是「抑制武將勢力」。"
+      ],
+      "optionExplanations": {
+        "抑制武將勢力": "教材指出以文臣掌軍政機構可限制武將權力。",
+        "讓武將獨掌軍政": "與措施相反。",
+        "取消中央軍事管理": "中央仍掌軍政。",
+        "實行民族分榜": "分榜屬元朝科舉制度。"
+      },
+      "memoryTips": [
+        "教材指出以文臣掌軍政機構可限制武將權力。"
+      ],
+      "commonMistakes": [
+        "與措施相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l10-07",
+      "subject": "chinese-history",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "宋初分割官員權力、令其互相牽制，可能帶來甚麼弊端？",
+      "answer": "政出多門，行政效率低",
+      "options": [
+        "所有官員效率必然提高",
+        "地方立即完全獨立",
+        "政府沒有任何開支",
+        "政出多門，行政效率低"
+      ],
+      "explanation": "多個機構互相牽制，可能降低決策及行政效率。",
+      "topic": "宋初集權與王安石變法",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l10-07",
+      "source": "95  1.60 E 1.7.pdf PDF p.4",
+      "sourceReference": {
+        "file": "95  1.60 E 1.7.pdf",
+        "pdfPages": [
+          4
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "多個機構互相牽制，可能降低決策及行政效率。",
+        "因此正確答案是「政出多門，行政效率低」。"
+      ],
+      "optionExplanations": {
+        "政出多門，行政效率低": "多個機構互相牽制，可能降低決策及行政效率。",
+        "所有官員效率必然提高": "教材指出效率可能下降。",
+        "地方立即完全獨立": "政策實際加強中央控制。",
+        "政府沒有任何開支": "教材指出冗費問題。"
+      },
+      "memoryTips": [
+        "多個機構互相牽制，可能降低決策及行政效率。"
+      ],
+      "commonMistakes": [
+        "教材指出效率可能下降。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l10-08",
+      "subject": "chinese-history",
+      "level": 10,
+      "type": "multiple-choice",
+      "question": "宋初中央集權政策為何可能削弱地方防衛能力？",
+      "answer": "地方精兵和稅收集中中央",
+      "options": [
+        "所有邊患已經消失",
+        "地方獲得全部精兵",
+        "地方精兵和稅收集中中央",
+        "地方軍隊及財政完全自主"
+      ],
+      "explanation": "地方精兵與稅收被中央收回，地方應付邊患能力減弱。",
+      "topic": "宋初集權與王安石變法",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l10-08",
+      "source": "95  1.60 E 1.7.pdf PDF p.4",
+      "sourceReference": {
+        "file": "95  1.60 E 1.7.pdf",
+        "pdfPages": [
+          4
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "地方精兵與稅收被中央收回，地方應付邊患能力減弱。",
+        "因此正確答案是「地方精兵和稅收集中中央」。"
+      ],
+      "optionExplanations": {
+        "地方精兵和稅收集中中央": "地方精兵與稅收被中央收回，地方應付邊患能力減弱。",
+        "地方軍隊及財政完全自主": "與集權政策相反。",
+        "所有邊患已經消失": "教材指出難以應付邊患。",
+        "地方獲得全部精兵": "精兵主要調入中央禁軍。"
+      },
+      "memoryTips": [
+        "地方精兵與稅收被中央收回，地方應付邊患能力減弱。"
+      ],
+      "commonMistakes": [
+        "與集權政策相反。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l13-01",
+      "subject": "chinese-history",
+      "level": 13,
+      "type": "multiple-choice",
+      "question": "教材指出北宋時哪個家族先祖由江西遷居香港地區？",
+      "answer": "鄧氏",
+      "options": [
+        "王氏",
+        "鄧氏",
+        "李氏",
+        "趙氏"
+      ],
+      "explanation": "教材提及鄧符協一族由江西遷居錦田。",
+      "topic": "宋代香港",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l13-01",
+      "source": "2 AES0.pdf PDF p.10",
+      "sourceReference": {
+        "file": "2 AES0.pdf",
+        "pdfPages": [
+          10
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材提及鄧符協一族由江西遷居錦田。",
+        "因此正確答案是「鄧氏」。"
+      ],
+      "optionExplanations": {
+        "鄧氏": "教材提及鄧符協一族由江西遷居錦田。",
+        "李氏": "並非教材所述家族。",
+        "趙氏": "趙氏與宋室有關。",
+        "王氏": "並非這段所述家族。"
+      },
+      "memoryTips": [
+        "教材提及鄧符協一族由江西遷居錦田。"
+      ],
+      "commonMistakes": [
+        "並非教材所述家族。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l13-02",
+      "subject": "chinese-history",
+      "level": 13,
+      "type": "multiple-choice",
+      "question": "南宋末年哪兩位皇帝曾南逃至香港一帶？",
+      "answer": "宋端宗、宋帝昺",
+      "options": [
+        "宋端宗、宋帝昺",
+        "宋徽宗、宋欽宗",
+        "宋太祖、宋太宗",
+        "唐太宗、唐玄宗"
+      ],
+      "explanation": "教材列出宋端宗及宋帝昺南逃到香港一帶。",
+      "topic": "宋代香港",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l13-02",
+      "source": "2 AES0.pdf PDF p.10",
+      "sourceReference": {
+        "file": "2 AES0.pdf",
+        "pdfPages": [
+          10
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材列出宋端宗及宋帝昺南逃到香港一帶。",
+        "因此正確答案是「宋端宗、宋帝昺」。"
+      ],
+      "optionExplanations": {
+        "宋端宗、宋帝昺": "教材列出宋端宗及宋帝昺南逃到香港一帶。",
+        "宋徽宗、宋欽宗": "徽欽二帝與靖康之變有關。",
+        "宋太祖、宋太宗": "兩人屬北宋初年。",
+        "唐太宗、唐玄宗": "兩人是唐代皇帝。"
+      },
+      "memoryTips": [
+        "教材列出宋端宗及宋帝昺南逃到香港一帶。"
+      ],
+      "commonMistakes": [
+        "徽欽二帝與靖康之變有關。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l13-03",
+      "subject": "chinese-history",
+      "level": 13,
+      "type": "multiple-choice",
+      "question": "宋代香港哪個地區盛產珍珠？",
+      "answer": "大步灣（今吐露港）",
+      "options": [
+        "太原",
+        "汴京",
+        "大都",
+        "大步灣（今吐露港）"
+      ],
+      "explanation": "教材指出大步灣盛產珍珠，宋代曾設官管理採珠。",
+      "topic": "宋代香港",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l13-03",
+      "source": "2 AES0.pdf PDF p.11",
+      "sourceReference": {
+        "file": "2 AES0.pdf",
+        "pdfPages": [
+          11
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材指出大步灣盛產珍珠，宋代曾設官管理採珠。",
+        "因此正確答案是「大步灣（今吐露港）」。"
+      ],
+      "optionExplanations": {
+        "大步灣（今吐露港）": "教材指出大步灣盛產珍珠，宋代曾設官管理採珠。",
+        "太原": "太原不在香港。",
+        "汴京": "汴京是北宋都城。",
+        "大都": "大都是元朝都城。"
+      },
+      "memoryTips": [
+        "教材指出大步灣盛產珍珠，宋代曾設官管理採珠。"
+      ],
+      "commonMistakes": [
+        "太原不在香港。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l13-04",
+      "subject": "chinese-history",
+      "level": 13,
+      "type": "multiple-choice",
+      "question": "宋代香港製鹽業發展與哪個地理條件有關？",
+      "answer": "三面環海，盛產海鹽",
+      "options": [
+        "全年沒有海水",
+        "遠離海岸",
+        "三面環海，盛產海鹽",
+        "位於內陸沙漠"
+      ],
+      "explanation": "教材以香港三面環海說明海鹽生產的條件。",
+      "topic": "宋代香港",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l13-04",
+      "source": "2 AES0.pdf PDF p.11",
+      "sourceReference": {
+        "file": "2 AES0.pdf",
+        "pdfPages": [
+          11
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材以香港三面環海說明海鹽生產的條件。",
+        "因此正確答案是「三面環海，盛產海鹽」。"
+      ],
+      "optionExplanations": {
+        "三面環海，盛產海鹽": "教材以香港三面環海說明海鹽生產的條件。",
+        "位於內陸沙漠": "香港不是內陸沙漠。",
+        "全年沒有海水": "香港有海水。",
+        "遠離海岸": "與實際地理條件相反。"
+      },
+      "memoryTips": [
+        "教材以香港三面環海說明海鹽生產的條件。"
+      ],
+      "commonMistakes": [
+        "香港不是內陸沙漠。"
+      ],
+      "relatedPracticeIds": []
+    },
+    {
+      "id": "hist-audit-l13-05",
+      "subject": "chinese-history",
+      "level": 13,
+      "type": "multiple-choice",
+      "question": "南宋末宋帝昺在崖山戰敗後，哪位大臣背負他投海？",
+      "answer": "陸秀夫",
+      "options": [
+        "石敬瑭",
+        "陸秀夫",
+        "魏徵",
+        "王安石"
+      ],
+      "explanation": "教材圖文指出陸秀夫在元軍追迫下負宋帝昺投海，南宋覆亡。",
+      "topic": "宋代香港",
+      "difficulty": "理解",
+      "knowledgeId": "hist-audit-l13-05",
+      "source": "2 AES0.pdf PDF p.12",
+      "sourceReference": {
+        "file": "2 AES0.pdf",
+        "pdfPages": [
+          12
+        ]
+      },
+      "verificationStatus": "source-page reviewed; handwriting audit incomplete",
+      "stepByStepExplanation": [
+        "教材圖文指出陸秀夫在元軍追迫下負宋帝昺投海，南宋覆亡。",
+        "因此正確答案是「陸秀夫」。"
+      ],
+      "optionExplanations": {
+        "陸秀夫": "教材圖文指出陸秀夫在元軍追迫下負宋帝昺投海，南宋覆亡。",
+        "魏徵": "魏徵是唐初名臣。",
+        "王安石": "王安石是北宋改革人物。",
+        "石敬瑭": "石敬瑭是五代人物。"
+      },
+      "memoryTips": [
+        "教材圖文指出陸秀夫在元軍追迫下負宋帝昺投海，南宋覆亡。"
+      ],
+      "commonMistakes": [
+        "魏徵是唐初名臣。"
+      ],
+      "relatedPracticeIds": []
+    }
+  ]
+}
