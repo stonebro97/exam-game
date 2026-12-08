@@ -181,7 +181,7 @@ progress { width: 100%; accent-color: #267752; }
   .subject-scene, .quiz-layout { grid-template-columns: minmax(0, 1fr); }
   .hotspot { font-size: .71rem; padding-inline: .28rem; }
   .quiz-art { width: min(100%, 19rem); margin-inline: auto; }
-  .quiz-layout:not(.result-layout) .quiz-art { grid-row: 1; }
+  .quiz-layout:not(.result-layout, .visual-quiz) .quiz-art { grid-row: 1; }
   .quiz-layout:not(.result-layout) .quiz-art img { max-height: 170px; }
   .challenge .primary { margin-left: 0; }
   .subject-art { width: min(100%, 520px); }

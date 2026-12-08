@@ -161,10 +161,12 @@ function graphImage(q, answer) {
     const span = (x-px)/3;
     return `C${px+span} ${py+span*tangent(i-1)} ${x-span} ${y-span*tangent(i)} ${x} ${y}`;
   }).join(' ');
-  return `<svg class="science-graph" viewBox="0 0 380 232" aria-hidden="true">
+  return `<svg class="science-graph" viewBox="0 0 380 250" aria-hidden="true">
     ${Array.from({length: Math.round(max[0]/step[0])+1}, (_,i) => { const x = toX(i*step[0]); return `<path d="M${x} 22V202"/><text text-anchor="middle" x="${x}" y="220">${+(i*step[0]).toFixed(3)}</text>`; }).join('')}
     ${Array.from({length: Math.round(max[1]/step[1])+1}, (_,i) => { const y = toY(i*step[1]); return `<path d="M44 ${y}H354"/><text text-anchor="end" x="39" y="${y+4}">${+(i*step[1]).toFixed(3)}</text>`; }).join('')}
     <path class="axis" d="M44 22V202H354"/>
+    <text x="44" y="14">${escapeText(answer.y)}</text>
+    <text text-anchor="end" x="354" y="242">${escapeText(answer.x)}</text>
     ${answer.line && answer.line !== 'none' && points.length > 1 ? `<path class="plot-line" d="${path}"/>` : ''}
     ${points.map(([x,y]) => `<circle cx="${x}" cy="${y}" r="5"/>`).join('')}</svg>`;
 }
@@ -199,7 +201,7 @@ export function visualControls(q) {
       ? select('a','第一端', nodes.map(nodeName)) + select('b','第二端', nodes.map(nodeName)) :
       '<label>橫坐標<input name="px" inputmode="decimal" type="number" step="any"></label><label>縱坐標<input name="py" inputmode="decimal" type="number" step="any"></label>'}
       <button type="button" id="visual-add">${circuit ? '加上連接' : '加點'}</button></div>
-    ${circuit ? q.circuit.current ? select('direction','L1 的電流方向', ['第一端 → 第二端', '第二端 → 第一端']) : '' :
+    ${circuit ? q.circuit.current ? select('direction',q.circuit.current.inlet.split(':')[0] + ' 的電流方向', ['第一端 → 第二端', '第二端 → 第一端']) : '' :
       select('line','連線', Object.values(lineOptions))}
     <p id="visual-status" role="status"></p>
     <div class="actions"><button type="button" id="visual-undo">撤銷最後一筆</button>

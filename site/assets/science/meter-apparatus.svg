@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 242">
-  <rect width="400" height="242" rx="14" fill="#f8fcf2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224">
+  <rect width="400" height="224" rx="14" fill="#f8fcf2"/>
   <g fill="none" stroke="#3a392d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M95 66h35v83H92 M20 66H8v152h205v-63"/>
-    <path d="M213 83h95v24 M213 155h95v-18"/>
+    <path d="M64 85V46h51m86 0h44v46 M64 157v38h181v-41"/>
+    <path d="M245 66h91v26 M245 175h91v-21"/>
   </g>
   <g stroke="#3a392d" stroke-width="2">
-    <rect x="20" y="39" width="75" height="55" rx="12" fill="#ffcf65"/>
-    <rect x="20" y="127" width="72" height="88" rx="12" fill="#9de1ce"/>
-    <rect x="181" y="83" width="64" height="72" rx="7" fill="#f4ae8e"/>
-    <rect x="308" y="80" width="72" height="84" rx="12" fill="#bfb5f7"/>
+    <rect x="29" y="85" width="70" height="72" rx="12" fill="#ffcf65"/>
+    <rect x="115" y="22" width="86" height="48" rx="12" fill="#9de1ce"/>
+    <rect x="218" y="92" width="54" height="62" rx="7" fill="#f4ae8e"/>
+    <rect x="304" y="92" width="64" height="62" rx="12" fill="#bfb5f7"/>
   </g>
-  <path d="M20 190h-6v-88h109q7 -13 14 0h19v-67h57v48" fill="none" stroke="#3a392d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <g fill="#3a392d">
-    <circle cx="95" cy="66" r="5"/><circle cx="20" cy="66" r="5"/>
-    <circle cx="20" cy="190" r="5"/><circle cx="92" cy="149" r="5"/>
-    <circle cx="213" cy="83" r="5"/><circle cx="213" cy="155" r="5"/>
-    <circle cx="308" cy="107" r="5"/><circle cx="308" cy="137" r="5"/>
+    <circle cx="64" cy="85" r="4"/><circle cx="64" cy="157" r="4"/>
+    <circle cx="115" cy="46" r="4"/><circle cx="201" cy="46" r="4"/>
+    <circle cx="245" cy="92" r="4"/><circle cx="245" cy="154" r="4"/>
+    <circle cx="336" cy="92" r="4"/><circle cx="336" cy="154" r="4"/>
+    <circle cx="245" cy="66" r="4"/><circle cx="245" cy="175" r="4"/>
   </g>
-  <g font-family="system-ui,sans-serif" font-weight="700" fill="#22251c" text-anchor="middle">
-    <text x="57" y="69">C1</text><text x="84" y="58">+</text><text x="31" y="58">−</text>
-    <text x="57" y="176">A1</text><text x="33" y="200">−</text><text x="79" y="145">+</text>
-    <text x="213" y="126">R1</text>
-    <text x="347" y="127">V1</text><text x="324" y="105">+</text><text x="324" y="149">−</text>
+  <g font-family="system-ui,sans-serif" font-size="16" font-weight="700" fill="#22251c" text-anchor="middle">
+    <text x="64" y="126">C1</text><text x="64" y="104">+</text><text x="64" y="148">−</text>
+    <text x="158" y="51">A1</text><text x="130" y="51">+</text><text x="186" y="51">−</text>
+    <text x="245" y="129">R1</text>
+    <text x="336" y="129">V1</text><text x="336" y="109">+</text><text x="336" y="147">−</text>
   </g>
 </svg>

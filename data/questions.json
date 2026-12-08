@@ -24326,7 +24326,7 @@
     "circuitDiagram": {
       "src": "assets/science/meter-apparatus.svg",
       "alt": "電池 C1 正極接安培計 A1 正端；A1 負端接電阻器 R1 的上端；R1 下端接 C1 負極。伏特計 V1 正端接 R1 上端，負端接 R1 下端。",
-      "caption": "原創裝置圖；跨越的導線沒有接點。"
+      "caption": "原創裝置圖。導線分岔處以實心圓點表示。"
     }
   },
   {

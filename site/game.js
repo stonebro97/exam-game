@@ -508,7 +508,7 @@ function play() {
   const finalQuestion = !retry && index + 1 === questions.length;
   render(`
     <a class="back" href="#${subject}">← ${world.title}</a>
-    <div class="quiz-layout ${world.color}">
+    <div class="quiz-layout ${world.color}${isVisualTask(q) || q.optionDiagrams || q.circuitDiagram ? ' visual-quiz' : ''}">
       <section class="card quiz">
         <p class="eyebrow" lang="${mode === 'level' ? world.lang : 'zh-Hant'}">${escape(roundTitle(current))}</p>
         <div class="quiz-meta"><span>${retry ? '間隔重練' : `第 ${index + 1} / ${questions.length} 題`}</span>

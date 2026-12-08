@@ -86,6 +86,19 @@ const levelUrl = q => '#science/related/' + q.id;
       await page.locator('.quiz h1').getByText(q.question, {exact:true}).waitFor();
     };
     const select = (field, value) => page.locator('#visual-task select[name="' + field + '"]').selectOption({ label:value });
+    await page.goto(base + '#science/level/10');
+    await page.getByRole('heading',{ name:/轉畫成電路圖/ }).waitFor();
+    await page.locator('img.science-diagram').evaluate(img => img.decode());
+    await select('part','C1 · 電池');
+    const circuitBoard = page.locator('.visual-board svg');
+    const {width,height} = await circuitBoard.boundingBox();
+    for (const y of [36,108]) {
+      await circuitBoard.tap({ position:{x:36/384*width,y:y/220*height} });
+    }
+    await page.getByRole('status').filter({hasText:'C1 A1 → A2'}).waitFor();
+    await page.locator('#visual-submit').click();
+    await page.getByText(/欠缺元件/).waitFor();
+
     const place = async ({part,a,b}) => {
       const partField = page.locator('[name="part"]');
       const choice = part === 'wire' ? '導線' : await partField.locator('option').filter({ hasText: part + ' · ' }).textContent();
@@ -134,7 +147,7 @@ const levelUrl = q => '#science/related/' + q.id;
     // Plot the first point by touch. The other coordinates use the accessible alternative.
     const [x,y] = graph.graph.points[0];
     const rect = await plot.boundingBox();
-    await plot.tap({ position:{x:(44 + x * 3.1)*rect.width/380,y:(202 - y*180)*rect.height/232} });
+    await plot.tap({ position:{x:(44 + x * 3.1)*rect.width/380,y:(202 - y*180)*rect.height/250} });
     await page.reload();
     await page.locator('#continue-practice').click();
     assert.match(await page.locator('#visual-status').textContent(), /\(20, 0\.8\)/);
