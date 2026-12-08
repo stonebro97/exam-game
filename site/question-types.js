@@ -1,3 +1,5 @@
+import { isVisualTask, gradeVisual, visualControls, visualReview } from './science-visual.js';
+
 export const escape = value => String(value).replace(/[&<>"']/g, c => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 }[c]));
@@ -6,12 +8,14 @@ const hasAudio = q => q.type === 'listening' || q.type === 'dictation';
 const normalize = text => text.normalize('NFKC').replace(/[.!?,。？！、]/g, '').trim().replace(/\s+/g, ' ');
 
 export function gradeAnswer(q, answer) {
+  if (isVisualTask(q)) return gradeVisual(q, answer);
   if (q.type === 'ordering') return q.answer.every((item, index) => item === answer[index]);
   if (q.type === 'dictation' && !q.options) return normalize(q.answer) === normalize(answer);
   return q.answer === answer;
 }
 
 export function answerControls(q, options, lang) {
+  if (isVisualTask(q)) return visualControls(q);
   const audio = hasAudio(q) ? `<div class="audio-controls">
     <button type="button" data-speed="1">▶ 正常速度</button>
     <button type="button" data-speed="0.75">▶ 慢速</button>
@@ -20,7 +24,7 @@ export function answerControls(q, options, lang) {
     <button type="button" id="skip-audio" hidden>略過這道聆聽題</button>
   </div>` : '';
   if (options) return audio + `<div class="answers" lang="${q.type === 'dictation' ? 'ko' : lang}">
-    ${options.map((option, i) => `<button class="answer" type="button"><span aria-hidden="true">${'ABCD'[i]}</span>${escape(option)}</button>`).join('')}
+    ${options.map((option, i) => `<button class="answer${q.optionDiagrams?.[option] ? ' diagram-answer' : ''}" type="button"><span aria-hidden="true">${'ABCD'[i]}</span>${escape(option)}${diagramImage(q.optionDiagrams?.[option])}</button>`).join('')}
   </div>`;
   if (q.type === 'ordering') return `<div class="ordering">
     <p>依次選擇項目，排好後提交。</p>
@@ -153,14 +157,18 @@ export function bindKoreanAudio(root, q, skip) {
   }
 }
 
+function diagramImage(diagram) {
+  const path = diagram?.src;
+  return typeof path === 'string' && /^assets\/science\/[a-z0-9_-]+\.svg$/i.test(path) && diagram.alt
+    ? `<img class="science-diagram" src="./${escape(path)}" alt="${escape(diagram.alt)}">` : '';
+}
+
 // Optional material supplied by the question bank.
 export function questionMaterial(q) {
   const { circuitDiagram, chemicalEquation, experiment, dataTable } = q;
-  const diagramPath = circuitDiagram?.src;
-  const diagram = typeof diagramPath === 'string' && /^assets\/science\/[a-z0-9_-]+\.svg$/i.test(diagramPath) &&
-    circuitDiagram.alt
-    ? `<figure><img src="./${escape(diagramPath)}" alt="${escape(circuitDiagram.alt)}">
-      ${circuitDiagram.caption ? `<figcaption>${escape(circuitDiagram.caption)}</figcaption>` : ''}</figure>` : '';
+  const image = diagramImage(circuitDiagram);
+  const diagram = image ? `<figure>${image}${circuitDiagram.caption ?
+    `<figcaption>${escape(circuitDiagram.caption)}</figcaption>` : ''}</figure>` : '';
   const equation = typeof chemicalEquation === 'string' && chemicalEquation
     ? `<p class="science-equation"><code>${escape(chemicalEquation)}</code></p>` : '';
   const notes = Array.isArray(experiment?.observations) ? experiment.observations : [];
@@ -212,6 +220,7 @@ export function answerDetails(q, { selected, related = [] } = {}) {
   const model = Array.isArray(q.answer) ? q.answer.join(' → ') : q.answer;
   const extra = explanationSections(q, selected, related);
   return `<p><strong>參考答案</strong> <span ${q.type === 'dictation' ? 'lang="ko"' : ''}>${escape(model)}</span></p>
+    ${isVisualTask(q) ? visualReview(q, selected) : ''}
     <p>${escape(q.explanation)}</p>
     ${extra.trim() ? `<div class="explanation-details">${extra}</div>` : ''}
     ${q.rubric ? `<ul class="rubric">${q.rubric.map(item => `<li>${escape(item)}</li>`).join('')}</ul>` : ''}

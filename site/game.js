@@ -1,3 +1,4 @@
+import { bindVisual, isVisualTask } from './science-visual.js';
 import { sessionKey, persistSession, restoreSession, removeSession } from './practice-session.js';
 import { illustration } from './artwork.js';
 import { escape, answerControls, answerDetails, bindControls, bindKoreanAudio, stopKoreanAudio, gradeAnswer, questionMaterial } from './question-types.js';
@@ -93,7 +94,11 @@ const unitStars = unit => { const pool = unitPool(unit); const n = pool.filter(q
 function shortPool(subject, pool, size = 10) {
   const last = progress[subject].last;
   const rank = q => !Object.hasOwn(last,q.id) ? 0 : last[q.id] === false ? 1 : 2;
-  const pending = shuffle(pool).sort((a,b)=>rank(a)-rank(b));
+  const pending = shuffle(pool).sort((a,b) => rank(a) - rank(b));
+  if (subject === 'science' && pending.length) {
+    const visual = pending.findIndex(q => rank(q) === rank(pending[0]) && isVisualTask(q));
+    if (visual > 0) pending.unshift(...pending.splice(visual, 1));
+  }
   const out = []; const variant = q => q.variant || q.id.replace(/-(mc|listening|listen|dictation|reading)$/,'');
   while(pending.length && out.length<size) { const i = pending.findIndex(q=>!out.length || variant(q)!==variant(out.at(-1))); if(i<0) break; out.push(pending.splice(i,1)[0]); }
   return out;
@@ -479,6 +484,7 @@ function nextQuestion(current) {
   current.token = transactionId();
   delete current.feedback;
   delete current.selected;
+  delete current.visualDraft;
   if (current.index === current.questions.length) {
     if (current.mode === 'exam') { current.phase = 'exam-submit'; examSubmission(current); }
     else finish(current);
@@ -502,7 +508,7 @@ function play() {
   const finalQuestion = !retry && index + 1 === questions.length;
   render(`
     <a class="back" href="#${subject}">← ${world.title}</a>
-    <div class="quiz-layout ${world.color}">
+    <div class="quiz-layout ${world.color}${isVisualTask(q) || q.optionDiagrams || q.circuitDiagram ? ' visual-quiz' : ''}">
       <section class="card quiz">
         <p class="eyebrow" lang="${mode === 'level' ? world.lang : 'zh-Hant'}">${escape(roundTitle(current))}</p>
         <div class="quiz-meta"><span>${retry ? '間隔重練' : `第 ${index + 1} / ${questions.length} 題`}</span>
@@ -590,7 +596,7 @@ function play() {
   }
 
   function showExamNext() {
-    for (const control of app.querySelectorAll('.quiz button, .quiz textarea')) control.disabled = true;
+    for (const control of app.querySelectorAll('.quiz button, .quiz textarea, #visual-task')) control.disabled = true;
     feedback.innerHTML = `<button type="button" class="primary next">${finalQuestion ? '前往交卷' : '下一題'} →</button>`;
     feedback.firstElementChild.focus();
     feedback.firstElementChild.onclick = () => nextQuestion(current);
@@ -598,7 +604,7 @@ function play() {
 
   async function showFeedback() {
     const {answer, skipped, correct, rating, operation, earnedBefore, awarded} = current.feedback;
-    for (const control of app.querySelectorAll('.quiz button, .quiz textarea')) control.disabled = true;
+    for (const control of app.querySelectorAll('.quiz button, .quiz textarea, #visual-task')) control.disabled = true;
     if (operation && !awarded) {
       try {
         await storeAnswers(current, [operation]);
@@ -633,10 +639,17 @@ function play() {
     feedback.querySelector('.next').onclick = () => nextQuestion(current);
   }
 
+  if (isVisualTask(q)) {
+    const locked = current.phase === 'feedback' || current.phase === 'exam-answer';
+    bindVisual(app, q, submit, {
+      locked, draft: locked ? current.feedback?.answer ?? current.responses.at(-1)?.answer : current.visualDraft,
+      saveDraft: draft => { current.visualDraft = structuredClone(draft); checkpoint(current); },
+    });
+  }
   if (current.phase === 'feedback') return showFeedback();
   if (current.phase === 'exam-answer') return showExamNext();
   if (current.phase === 'self-grade') return showRubric(current.selected);
-  bindControls(app, q, options, submit);
+  if (!isVisualTask(q)) bindControls(app, q, options, submit);
   bindKoreanAudio(app, q, () => submit(null));
 }
 
@@ -659,7 +672,7 @@ function examSubmission(current) {
         const verdict = answer === null ? '已略過' : self ? '請核對評分提示' : gradeAnswer(q, answer) ? '答對' : '答錯';
         return `<section class="card exam-answer">
           <h2 lang="${worlds[subject].lang}">${i + 1}. ${escape(q.question)}</h2>
-          <p><strong>${verdict}</strong> · 你的答案 ${escape(Array.isArray(answer) ? answer.join(' → ') : answer ?? '—')}</p>
+          <p><strong>${verdict}</strong>${isVisualTask(q) ? '' : ' · 你的答案 ' + escape(Array.isArray(answer) ? answer.join(' → ') : answer ?? '—')}</p>
           ${questionDetails(q, answer)}
           ${self ? `<fieldset><legend>你的答案符合要點嗎？</legend>
             <label><input required type="radio" name="q${i}" value="yes"> 符合</label>

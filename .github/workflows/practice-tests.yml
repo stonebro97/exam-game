@@ -21,7 +21,7 @@ jobs:
           - browser: chromium
             runner: ubuntu-latest
           - browser: webkit
-            runner: macos-latest
+            runner: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - name: Install browser test tools
@@ -36,6 +36,7 @@ jobs:
           BROWSER: ${{ matrix.browser }}
         run: |
           node tests/practice-resume.cjs
+          node tests/science-visual.cjs
           if [[ "$BROWSER" == chromium ]]; then
             node tests/science-migration.cjs
             node tests/science-cloud-browser.cjs

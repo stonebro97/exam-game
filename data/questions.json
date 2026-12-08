@@ -24152,5 +24152,1160 @@
       "不是教材三項分類。"
     ],
     "relatedPracticeIds": []
+  },
+  {
+    "id": "science-visual-meter-diagrams",
+    "subject": "science",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "要同時量度燈泡的電流和電壓，應選哪個電路圖？",
+    "answer": "圖一",
+    "explanation": "A 串聯在主迴路，V 並聯在燈泡兩端。",
+    "topic": "8.3 電壓",
+    "difficulty": "應用",
+    "knowledgeId": "science-meter-connections",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        120
+      ],
+      "section": "8.3"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise",
+    "stepByStepExplanation": [
+      "跟着導線找出流過燈泡的主迴路。",
+      "找出 A：應在主迴路。",
+      "找出 V：其兩端應與燈泡的兩端接在相同的兩個接點。"
+    ],
+    "memoryTips": [
+      "安培計串聯；伏特計跨接元件。"
+    ],
+    "commonMistakes": [
+      "只見到兩個電錶就判定接線正確。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-meter-drawing",
+      "science-visual-voltmeter-symbol"
+    ],
+    "options": [
+      "圖一",
+      "圖二",
+      "圖三"
+    ],
+    "optionExplanations": {
+      "圖一": "A 串聯在主迴路，V 並聯在燈泡兩端。",
+      "圖二": "兩個電錶位置互換了。",
+      "圖三": "V 不能與燈泡串聯來量度燈泡兩端的電壓。"
+    },
+    "optionDiagrams": {
+      "圖一": {
+        "src": "assets/science/meter-correct.svg",
+        "alt": "A 在外圈；V 另成支路，接在燈泡兩端。"
+      },
+      "圖二": {
+        "src": "assets/science/meter-swapped.svg",
+        "alt": "V 在外圈；A 另成支路，接在燈泡兩端。"
+      },
+      "圖三": {
+        "src": "assets/science/meter-series.svg",
+        "alt": "A、V 與燈泡都在同一個沒有分岔的迴路。"
+      }
+    }
+  },
+  {
+    "id": "science-visual-meter-drawing",
+    "subject": "science",
+    "level": 10,
+    "type": "circuit-drawing",
+    "question": "把下圖的接線裝置轉畫成電路圖。使用 C1、A1、R1 及 V1，並保留各端子的極性。",
+    "answer": "A1 和 R1 串聯；V1 跨接 R1 兩端。",
+    "explanation": "V1 的正端接 R1 靠 A1 的一端，負端接 R1 的另一端。",
+    "topic": "8.3 電壓",
+    "difficulty": "應用",
+    "knowledgeId": "science-meter-connections",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        120
+      ],
+      "section": "8.3"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise",
+    "stepByStepExplanation": [
+      "由 C1 正極接到 A1 正端。",
+      "由 A1 負端接 R1，再回到 C1 負極。",
+      "V1 的正端接 R1 靠 A1 的一端，負端接 R1 的另一端。"
+    ],
+    "memoryTips": [
+      "伏特計的兩端要與被測元件共用兩個接點。"
+    ],
+    "commonMistakes": [
+      "把 V1 接在電池兩端，量到的是電源電壓。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-meter-diagrams",
+      "science-visual-length-drawing"
+    ],
+    "circuit": {
+      "parts": {
+        "C1": "cell",
+        "A1": "ammeter",
+        "R1": "resistor",
+        "V1": "voltmeter"
+      },
+      "nets": [
+        [
+          "C1:0",
+          "A1:0"
+        ],
+        [
+          "A1:1",
+          "R1:0",
+          "V1:0"
+        ],
+        [
+          "R1:1",
+          "V1:1",
+          "C1:1"
+        ]
+      ],
+      "model": [
+        {
+          "part": "C1",
+          "a": 0,
+          "b": 4
+        },
+        {
+          "part": "A1",
+          "a": 0,
+          "b": 1
+        },
+        {
+          "part": "wire",
+          "a": 1,
+          "b": 2
+        },
+        {
+          "part": "R1",
+          "a": 2,
+          "b": 6
+        },
+        {
+          "part": "wire",
+          "a": 6,
+          "b": 5
+        },
+        {
+          "part": "wire",
+          "a": 5,
+          "b": 4
+        },
+        {
+          "part": "wire",
+          "a": 2,
+          "b": 3
+        },
+        {
+          "part": "V1",
+          "a": 3,
+          "b": 7
+        },
+        {
+          "part": "wire",
+          "a": 7,
+          "b": 6
+        }
+      ],
+      "parallel": {
+        "V1": "R1"
+      },
+      "series": {
+        "A1": "C1"
+      }
+    },
+    "circuitDiagram": {
+      "src": "assets/science/meter-apparatus.svg",
+      "alt": "電池 C1 正極接安培計 A1 正端；A1 負端接電阻器 R1 的上端；R1 下端接 C1 負極。伏特計 V1 正端接 R1 上端，負端接 R1 下端。",
+      "caption": "原創裝置圖。導線分岔處以實心圓點表示。"
+    }
+  },
+  {
+    "id": "science-visual-voltmeter-symbol",
+    "subject": "science",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "觀察電路圖，哪個符號表示量度燈泡兩端電壓的儀器？",
+    "answer": "圓圈內寫 V",
+    "explanation": "V 表示伏特計。使用時應並聯在燈泡兩端。",
+    "topic": "8.3 電壓",
+    "difficulty": "應用",
+    "knowledgeId": "science-meter-symbols",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        122
+      ],
+      "section": "8.3"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise",
+    "stepByStepExplanation": [
+      "先辨認儀器符號內的字母。",
+      "V 是伏特計；圖中的 V 位置仍需改為並聯。"
+    ],
+    "memoryTips": [
+      "V for voltmeter。"
+    ],
+    "commonMistakes": [
+      "識別到 V 後便假定接法正確。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-meter-diagrams",
+      "science-visual-meter-drawing"
+    ],
+    "options": [
+      "圓圈內寫 V",
+      "圓圈內寫 A",
+      "圓圈內有交叉",
+      "長短平行線"
+    ],
+    "optionExplanations": {
+      "圓圈內寫 V": "V 表示伏特計。使用時應並聯在燈泡兩端。",
+      "圓圈內寫 A": "A 是安培計，量度電流。",
+      "圓圈內有交叉": "這是燈泡符號。",
+      "長短平行線": "這是電池符號。"
+    },
+    "circuitDiagram": {
+      "src": "assets/science/meter-series.svg",
+      "alt": "外圈有帶 A 的圓圈、帶 V 的圓圈、帶交叉的圓圈及長短平行線。"
+    }
+  },
+  {
+    "id": "science-visual-cell-orientation",
+    "subject": "science",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "把兩節相同電池串聯，要令兩端的總電壓大於一節電池，應選哪幅圖？",
+    "answer": "接法甲",
+    "explanation": "一節的負極接下一節的正極，兩節的電壓相加。",
+    "topic": "8.3 電壓",
+    "difficulty": "應用",
+    "knowledgeId": "science-cell-orientation",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        122
+      ],
+      "section": "8.3"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise",
+    "stepByStepExplanation": [
+      "認出長線是正極，短線是負極。",
+      "檢查中間接點是否連接異極。",
+      "沿同向串聯時，兩節電池的電壓相加。"
+    ],
+    "memoryTips": [
+      "先看極性，再決定加還是減。"
+    ],
+    "commonMistakes": [
+      "看見兩節電池就直接把電壓相加。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-cell-reverse",
+      "science-visual-voltmeter-symbol"
+    ],
+    "options": [
+      "接法甲",
+      "接法乙"
+    ],
+    "optionExplanations": {
+      "接法甲": "一節的負極接下一節的正極，兩節的電壓相加。",
+      "接法乙": "接在一起的兩端同為負極；相同電池的電壓方向相反，互相抵銷。"
+    },
+    "optionDiagrams": {
+      "接法甲": {
+        "src": "assets/science/cells-aiding.svg",
+        "alt": "左方電池的負極連接右方電池的正極。"
+      },
+      "接法乙": {
+        "src": "assets/science/cells-opposing.svg",
+        "alt": "兩節電池的負極相接。"
+      }
+    }
+  },
+  {
+    "id": "science-visual-cell-reverse",
+    "subject": "science",
+    "level": 10,
+    "type": "multiple-choice",
+    "question": "圖中兩節電池各為 1.5 V，互相反向串聯。兩個外端的理想電壓差是多少？",
+    "answer": "0 V",
+    "explanation": "相同大小的電壓方向相反，1.5 − 1.5 = 0。",
+    "topic": "8.3 電壓",
+    "difficulty": "應用",
+    "knowledgeId": "science-cell-orientation",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        122
+      ],
+      "section": "8.3"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise",
+    "stepByStepExplanation": [
+      "圖中的短線相接，表示負極接負極。",
+      "沿電路方向一節提供 1.5 V，另一節抵銷 1.5 V。"
+    ],
+    "memoryTips": [
+      "反向電池互相抵銷。"
+    ],
+    "commonMistakes": [
+      "把反向串聯當成同向串聯。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-cell-orientation",
+      "science-visual-meter-diagrams"
+    ],
+    "options": [
+      "0 V",
+      "3.0 V",
+      "1.5 V",
+      "0.75 V"
+    ],
+    "optionExplanations": {
+      "0 V": "相同大小的電壓方向相反，1.5 − 1.5 = 0。",
+      "3.0 V": "只有兩節同向串聯才把兩個 1.5 V 相加。",
+      "1.5 V": "兩節都對總電壓有影響。",
+      "0.75 V": "串聯反向不是除以電池數量。"
+    },
+    "circuitDiagram": {
+      "src": "assets/science/cells-opposing.svg",
+      "alt": "兩節電池的短線相接，兩個長線端在外側。"
+    }
+  },
+  {
+    "id": "science-visual-length-variables",
+    "subject": "science",
+    "level": 11,
+    "type": "multiple-choice",
+    "question": "研究金屬絲長度怎樣影響電流。每次換用長度不同的有效線段，哪項安排最公平？",
+    "answer": "使用同一種粗幼和物料的金屬絲，保持電壓，讀取電流",
+    "explanation": "只改變有效長度，其餘會影響電阻或電流的因素維持不變。",
+    "topic": "8.4 電阻",
+    "difficulty": "應用",
+    "knowledgeId": "science-wire-length-investigation",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        131,
+        132
+      ],
+      "section": "8.4"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise",
+    "stepByStepExplanation": [
+      "把長度定為自變量。",
+      "用安培計量度應變量電流。",
+      "保持物料、粗幼、電壓及測量條件一致。"
+    ],
+    "memoryTips": [
+      "每次只改一個因素。"
+    ],
+    "commonMistakes": [
+      "一併改變線長與物料。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-length-drawing",
+      "science-visual-length-graph"
+    ],
+    "options": [
+      "使用同一種粗幼和物料的金屬絲，保持電壓，讀取電流",
+      "同時換用較粗的金屬絲",
+      "每次改變電源電壓",
+      "選擇不同金屬，但記錄相同長度"
+    ],
+    "optionExplanations": {
+      "使用同一種粗幼和物料的金屬絲，保持電壓，讀取電流": "只改變有效長度，其餘會影響電阻或電流的因素維持不變。",
+      "同時換用較粗的金屬絲": "粗幼也會影響電阻，不能分辨長度的影響。",
+      "每次改變電源電壓": "電壓改變也能改變電流。",
+      "選擇不同金屬，但記錄相同長度": "這比較的是物料，而非線長。"
+    },
+    "experiment": {
+      "title": "實驗設計",
+      "description": "在同一金屬絲上改變兩夾子之間的距離，比較電流。"
+    }
+  },
+  {
+    "id": "science-visual-length-drawing",
+    "subject": "science",
+    "level": 11,
+    "type": "circuit-drawing",
+    "question": "畫出量度不同長度金屬絲電流的電路。用 R1 代表兩夾之間的金屬絲，另用 C1 和 A1。",
+    "answer": "電池、安培計和測試線段構成單一串聯迴路。",
+    "explanation": "電流流過 A1 和 R1 後回到 C1 負極。",
+    "topic": "8.4 電阻",
+    "difficulty": "應用",
+    "knowledgeId": "science-wire-length-investigation",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        131,
+        132
+      ],
+      "section": "8.4"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise",
+    "stepByStepExplanation": [
+      "把 A1 正端接向 C1 正極。",
+      "把 R1 接入同一個迴路。",
+      "電流流過 A1 和 R1 後回到 C1 負極。"
+    ],
+    "memoryTips": [
+      "量電流要把錶插進迴路。"
+    ],
+    "commonMistakes": [
+      "在金屬絲兩端另接安培計。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-length-variables",
+      "science-visual-meter-drawing"
+    ],
+    "circuit": {
+      "parts": {
+        "C1": "cell",
+        "A1": "ammeter",
+        "R1": "resistor"
+      },
+      "nets": [
+        [
+          "C1:0",
+          "A1:0"
+        ],
+        [
+          "A1:1",
+          "R1:0"
+        ],
+        [
+          "C1:1",
+          "R1:1"
+        ]
+      ],
+      "model": [
+        {
+          "part": "C1",
+          "a": 0,
+          "b": 4
+        },
+        {
+          "part": "A1",
+          "a": 0,
+          "b": 1
+        },
+        {
+          "part": "R1",
+          "a": 1,
+          "b": 5
+        },
+        {
+          "part": "wire",
+          "a": 5,
+          "b": 4
+        }
+      ],
+      "series": {
+        "A1": "R1"
+      }
+    }
+  },
+  {
+    "id": "science-visual-length-graph",
+    "subject": "science",
+    "level": 11,
+    "type": "graph-plotting",
+    "question": "按資料表繪畫 I 對 L 的圖線，用平滑曲線連接各點。",
+    "answer": "橫軸 L (cm)，縱軸 I (A)，按表標點並用平滑曲線連接。",
+    "explanation": "同一電壓下，長度增加，電阻增大，電流減少。",
+    "topic": "8.4 電阻",
+    "difficulty": "應用",
+    "knowledgeId": "science-wire-length-plot",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        133
+      ],
+      "section": "8.4"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise",
+    "stepByStepExplanation": [
+      "橫軸放長度 L（cm），縱軸放電流 I（A）。",
+      "按表逐行標出四個點。",
+      "用平滑下降曲線連接；長度增加時，電流下降幅度逐漸變小。"
+    ],
+    "memoryTips": [
+      "I 對 L 作圖：I 是縱軸，L 是橫軸。"
+    ],
+    "commonMistakes": [
+      "把曲線畫成折線，或交換橫軸和縱軸。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-length-graph-extension",
+      "science-visual-length-variables"
+    ],
+    "graph": {
+      "axes": {
+        "x": "金屬絲長度 L (cm)",
+        "y": "電流 I (A)"
+      },
+      "axisChoices": [
+        "金屬絲長度 L (cm)",
+        "電流 I (A)",
+        "金屬絲長度 L (m)",
+        "電流 I (mA)"
+      ],
+      "points": [
+        [
+          20,
+          0.8
+        ],
+        [
+          40,
+          0.4
+        ],
+        [
+          60,
+          0.27
+        ],
+        [
+          80,
+          0.2
+        ]
+      ],
+      "tolerance": [
+        2.5,
+        0.035
+      ],
+      "line": "smooth",
+      "max": [
+        100,
+        1
+      ],
+      "step": [
+        20,
+        0.2
+      ],
+      "snapY": 0.01
+    },
+    "dataTable": {
+      "caption": "原創示例數據（非課本讀數）",
+      "headers": [
+        "金屬絲長度 L (cm)",
+        "電流 I (A)"
+      ],
+      "rows": [
+        [
+          20,
+          0.8
+        ],
+        [
+          40,
+          0.4
+        ],
+        [
+          60,
+          0.27
+        ],
+        [
+          80,
+          0.2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "science-visual-length-graph-extension",
+    "subject": "science",
+    "level": 11,
+    "type": "graph-plotting",
+    "question": "示例數據以 A 記錄。請把電流轉換成 mA，再以 mA 作縱軸繪畫 I 對 L 的平滑曲線。只連接表內數據。",
+    "answer": "橫軸 L (cm)，縱軸 I (mA)。把每個安培讀數乘以 1000，再標點並用平滑曲線連接。",
+    "explanation": "同一電壓下，長度增加，電阻增大，電流減少。",
+    "topic": "8.4 電阻",
+    "difficulty": "應用",
+    "knowledgeId": "science-wire-length-plot",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        133
+      ],
+      "section": "8.4"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise",
+    "stepByStepExplanation": [
+      "橫軸採用 cm，縱軸按題意採用 mA。",
+      "把資料表每個電流值乘以 1000，例如 0.60 A = 600 mA。",
+      "標點後用平滑曲線連接已知點，無須延伸至原點。"
+    ],
+    "memoryTips": [
+      "1 A = 1000 mA。"
+    ],
+    "commonMistakes": [
+      "把縱軸寫成 mA，卻仍使用以 A 記錄的數值。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-length-graph",
+      "science-visual-length-drawing"
+    ],
+    "graph": {
+      "axes": {
+        "x": "金屬絲長度 L (cm)",
+        "y": "電流 I (mA)"
+      },
+      "axisChoices": [
+        "金屬絲長度 L (cm)",
+        "電流 I (A)",
+        "金屬絲長度 L (m)",
+        "電流 I (mA)"
+      ],
+      "points": [
+        [
+          30,
+          600
+        ],
+        [
+          50,
+          360
+        ],
+        [
+          70,
+          260
+        ],
+        [
+          90,
+          200
+        ]
+      ],
+      "tolerance": [
+        2.5,
+        30
+      ],
+      "line": "smooth",
+      "max": [
+        100,
+        800
+      ],
+      "step": [
+        20,
+        200
+      ],
+      "snapY": 5
+    },
+    "dataTable": {
+      "caption": "原創示例數據（非課本讀數）",
+      "headers": [
+        "金屬絲長度 L (cm)",
+        "電流 I (A)"
+      ],
+      "rows": [
+        [
+          30,
+          0.6
+        ],
+        [
+          50,
+          0.36
+        ],
+        [
+          70,
+          0.26
+        ],
+        [
+          90,
+          0.2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "science-visual-variable-drawing",
+    "subject": "science",
+    "level": 11,
+    "type": "circuit-drawing",
+    "question": "畫出以變阻器 VR1 控制燈泡 L1 光暗的電路。用 C1 供電，VR1 使用滑動端和其中一個固定端。",
+    "answer": "電池、變阻器和燈泡串聯。",
+    "explanation": "移動滑動端改變有效電阻，從而改變流過燈泡的電流。",
+    "topic": "8.4 電阻",
+    "difficulty": "應用",
+    "knowledgeId": "science-variable-resistor",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        135,
+        136,
+        137
+      ],
+      "section": "8.4"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise",
+    "stepByStepExplanation": [
+      "把變阻器和燈泡接在同一迴路。",
+      "變阻器選擇滑動端及一個固定端。",
+      "移動滑動端改變有效電阻，從而改變流過燈泡的電流。"
+    ],
+    "memoryTips": [
+      "串聯調電流：改變有效電阻絲長度。"
+    ],
+    "commonMistakes": [
+      "只接兩個固定端，滑動端不會控制有效電阻。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-variable-slider",
+      "science-visual-series-drawing"
+    ],
+    "circuit": {
+      "parts": {
+        "C1": "cell",
+        "VR1": "variable",
+        "L1": "lamp"
+      },
+      "nets": [
+        [
+          "C1:0",
+          "VR1:0"
+        ],
+        [
+          "VR1:1",
+          "L1:0"
+        ],
+        [
+          "L1:1",
+          "C1:1"
+        ]
+      ],
+      "model": [
+        {
+          "part": "C1",
+          "a": 0,
+          "b": 4
+        },
+        {
+          "part": "VR1",
+          "a": 0,
+          "b": 1
+        },
+        {
+          "part": "L1",
+          "a": 1,
+          "b": 5
+        },
+        {
+          "part": "wire",
+          "a": 5,
+          "b": 4
+        }
+      ],
+      "series": {
+        "VR1": "L1"
+      }
+    }
+  },
+  {
+    "id": "science-visual-variable-slider",
+    "subject": "science",
+    "level": 11,
+    "type": "multiple-choice",
+    "question": "變阻器使用固定端 X 和滑動端 P，並與燈泡串聯。P 向右移時，燈泡怎樣改變？",
+    "answer": "變暗",
+    "explanation": "X 到 P 的有效電阻絲加長，電阻增加，電流減小。",
+    "topic": "8.4 電阻",
+    "difficulty": "應用",
+    "knowledgeId": "science-variable-resistor",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        140,
+        141,
+        142
+      ],
+      "section": "8.4"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise",
+    "stepByStepExplanation": [
+      "找出已連接的兩端：X 與 P。",
+      "P 往右移，X 至 P 距離增加。",
+      "電阻增加，使串聯電流減小，燈泡變暗。"
+    ],
+    "memoryTips": [
+      "從所接固定端量到滑動端。"
+    ],
+    "commonMistakes": [
+      "用 P 至未接線的 Y 來判斷。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-variable-from-y",
+      "science-visual-variable-drawing"
+    ],
+    "options": [
+      "變暗",
+      "變亮",
+      "不變",
+      "不能比較，因為 Y 沒有接線"
+    ],
+    "optionExplanations": {
+      "變暗": "X 到 P 的有效電阻絲加長，電阻增加，電流減小。",
+      "變亮": "有效電阻絲變長，而非變短。",
+      "不變": "滑動端接入電路，其位置會改變有效長度。",
+      "不能比較，因為 Y 沒有接線": "已有 X 與 P 兩端形成有效通路。"
+    },
+    "circuitDiagram": {
+      "src": "assets/science/variable-slider.svg",
+      "alt": "長方形電阻絲的左端是 X，右端是 Y，滑動端 P 位於兩端之間。"
+    }
+  },
+  {
+    "id": "science-visual-variable-from-y",
+    "subject": "science",
+    "level": 11,
+    "type": "multiple-choice",
+    "question": "如果固定端改接 Y，保留 P，將 P 移向 Y 會發生甚麼？",
+    "answer": "有效電阻減小，燈泡變亮",
+    "explanation": "P 接近已接線的 Y，有效線段縮短。",
+    "topic": "8.4 電阻",
+    "difficulty": "應用",
+    "knowledgeId": "science-variable-resistor",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        140,
+        141,
+        142
+      ],
+      "section": "8.4"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise",
+    "stepByStepExplanation": [
+      "這次使用右方固定端 Y。",
+      "P 移向 Y，P 至 Y 的電阻絲縮短。",
+      "電阻減小，電流增加，燈泡變亮。"
+    ],
+    "memoryTips": [
+      "先圈出正在使用的固定端。"
+    ],
+    "commonMistakes": [
+      "把「向右」死記成電阻必定增加。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-variable-slider",
+      "science-visual-variable-drawing"
+    ],
+    "options": [
+      "有效電阻減小，燈泡變亮",
+      "有效電阻增加，燈泡變暗",
+      "總電路電流不變",
+      "電池電壓增加"
+    ],
+    "optionExplanations": {
+      "有效電阻減小，燈泡變亮": "P 接近已接線的 Y，有效線段縮短。",
+      "有效電阻增加，燈泡變暗": "改接 Y 後，應量度 Y 至 P 的距離。",
+      "總電路電流不變": "串聯電阻變小，電流會變大。",
+      "電池電壓增加": "移動滑動端改變電阻，沒有改變電源。"
+    },
+    "circuitDiagram": {
+      "src": "assets/science/variable-slider.svg",
+      "alt": "長方形電阻絲的左端是 X，右端是 Y，滑動端 P 位於兩端之間。"
+    }
+  },
+  {
+    "id": "science-visual-series-drawing",
+    "subject": "science",
+    "level": 12,
+    "type": "circuit-drawing",
+    "question": "用電池 C1 和兩顆燈泡 L1、L2 畫一個串聯電路。把 L1 放在由電池正極出發先經過的位置，並在 L1 標出傳統電流方向。",
+    "answer": "由正極出發依序通過 L1 和 L2，返回負極；箭嘴沿 L1 正向的外電路電流。",
+    "explanation": "沿該路徑標示 L1 的電流箭嘴。",
+    "topic": "8.5 電路",
+    "difficulty": "應用",
+    "knowledgeId": "science-series-current",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        143,
+        144,
+        145
+      ],
+      "section": "8.5"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise",
+    "stepByStepExplanation": [
+      "確認只有一條閉合路徑。",
+      "由電池正極依序接 L1、L2。",
+      "沿該路徑標示 L1 的電流箭嘴。"
+    ],
+    "memoryTips": [
+      "傳統電流在外電路由正到負。"
+    ],
+    "commonMistakes": [
+      "以電子流向作電流箭嘴方向。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-series-meter-readings",
+      "science-visual-series-path"
+    ],
+    "circuit": {
+      "parts": {
+        "C1": "cell",
+        "L1": "lamp",
+        "L2": "lamp"
+      },
+      "nets": [
+        [
+          "C1:0",
+          "L1:0"
+        ],
+        [
+          "L1:1",
+          "L2:0"
+        ],
+        [
+          "L2:1",
+          "C1:1"
+        ]
+      ],
+      "model": [
+        {
+          "part": "C1",
+          "a": 0,
+          "b": 4
+        },
+        {
+          "part": "L1",
+          "a": 0,
+          "b": 1
+        },
+        {
+          "part": "L2",
+          "a": 1,
+          "b": 5
+        },
+        {
+          "part": "wire",
+          "a": 5,
+          "b": 4
+        }
+      ],
+      "series": {
+        "L1": "L2"
+      },
+      "current": {
+        "inlet": "L1:0",
+        "modelDirection": "forward"
+      }
+    }
+  },
+  {
+    "id": "science-visual-series-meter-readings",
+    "subject": "science",
+    "level": 12,
+    "type": "multiple-choice",
+    "question": "三個安培計接在同一串聯迴路。A2 讀數為 0.24 A，A1 和 A3 的讀數各是多少？",
+    "answer": "A1 和 A3 都是 0.24 A",
+    "explanation": "串聯電路各點電流相同。",
+    "topic": "8.5 電路",
+    "difficulty": "應用",
+    "knowledgeId": "science-series-current",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        144,
+        145
+      ],
+      "section": "8.5"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise",
+    "stepByStepExplanation": [
+      "沿導線確認只有一條路徑。",
+      "同一時間流過各點的電荷量相同。",
+      "因此 A1、A2、A3 的讀數相同。"
+    ],
+    "memoryTips": [
+      "沒有分岔，電流處處相同。"
+    ],
+    "commonMistakes": [
+      "以為電流通過前面的元件後便減少。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-series-drawing",
+      "science-visual-series-path"
+    ],
+    "options": [
+      "A1 和 A3 都是 0.24 A",
+      "A1 和 A3 都是 0.12 A",
+      "A1 是 0.48 A，A3 是 0.12 A",
+      "A1 和 A3 都是 0 A"
+    ],
+    "optionExplanations": {
+      "A1 和 A3 都是 0.24 A": "串聯電路各點電流相同。",
+      "A1 和 A3 都是 0.12 A": "電流不會在沒有分岔的串聯電路平分。",
+      "A1 是 0.48 A，A3 是 0.12 A": "電流不會沿單一路徑消耗。",
+      "A1 和 A3 都是 0 A": "有完整迴路而且 A2 量到電流。"
+    },
+    "circuitDiagram": {
+      "src": "assets/science/series-three-meters.svg",
+      "alt": "A1、A2、A3 都在同一條閉合路徑。"
+    }
+  },
+  {
+    "id": "science-visual-series-path",
+    "subject": "science",
+    "level": 12,
+    "type": "multiple-choice",
+    "question": "圖中的 L2 燈絲燒斷後，L1 會怎樣？",
+    "answer": "L1 也熄滅",
+    "explanation": "燈絲斷開使唯一的迴路不通。",
+    "topic": "8.5 電路",
+    "difficulty": "應用",
+    "knowledgeId": "science-series-current",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        143,
+        144
+      ],
+      "section": "8.5"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise",
+    "stepByStepExplanation": [
+      "找出電源與兩盞燈共用的路徑。",
+      "把 L2 的位置視為開路。",
+      "唯一的閉合路徑不再完整，所以 L1 沒有電流。"
+    ],
+    "memoryTips": [
+      "串聯一處中斷，整個迴路不通。"
+    ],
+    "commonMistakes": [
+      "把串聯誤認為有獨立支路。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-series-drawing",
+      "science-visual-series-meter-readings"
+    ],
+    "options": [
+      "L1 也熄滅",
+      "L1 照常亮",
+      "L1 變亮",
+      "L1 閃爍"
+    ],
+    "optionExplanations": {
+      "L1 也熄滅": "燈絲斷開使唯一的迴路不通。",
+      "L1 照常亮": "圖中沒有另一條閉合支路。",
+      "L1 變亮": "沒有電流可以流過 L1。",
+      "L1 閃爍": "題目只描述穩定的斷路，沒有間歇接通。"
+    },
+    "circuitDiagram": {
+      "src": "assets/science/series-two-lamps.svg",
+      "alt": "L1 及 L2 分處同一矩形迴路的上下兩邊，沒有分岔。"
+    }
+  },
+  {
+    "id": "science-visual-connection-types",
+    "knowledgeId": "science-series-current",
+    "question": "兩幅圖都有兩顆燈泡。哪幅圖中的兩顆燈泡在同一條無分岔的路徑中？",
+    "answer": "圖甲",
+    "options": [
+      "圖甲",
+      "圖乙"
+    ],
+    "explanation": "圖甲的兩顆燈泡串聯；圖乙的兩顆燈泡分處兩條支路。",
+    "stepByStepExplanation": [
+      "由電池一極出發，沿導線追蹤到另一極。",
+      "圖甲只有一條路，必須依次經過兩顆燈泡。",
+      "圖乙有分岔，可以經其中一顆燈泡返回電池。"
+    ],
+    "optionExplanations": {
+      "圖甲": "沿唯一的閉合路徑經過兩顆燈。",
+      "圖乙": "有兩條支路，兩顆燈各在一條支路上。"
+    },
+    "memoryTips": [
+      "看接點的分岔，而非看燈泡在紙上的位置。"
+    ],
+    "commonMistakes": [
+      "把畫在不同高度的兩顆燈一律當成並聯。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-series-path",
+      "science-visual-series-drawing"
+    ],
+    "optionDiagrams": {
+      "圖甲": {
+        "src": "assets/science/series-two-lamps.svg",
+        "alt": "上方 L1 和下方 L2 分處同一條沒有接點分岔的迴路。"
+      },
+      "圖乙": {
+        "src": "assets/science/parallel-two-lamps.svg",
+        "alt": "兩顆燈泡分別接在不同的橫支路，左右兩邊都有接點。"
+      }
+    },
+    "subject": "science",
+    "level": 12,
+    "type": "multiple-choice",
+    "topic": "8.5 電路",
+    "difficulty": "應用",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        143,
+        144
+      ],
+      "section": "8.5"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise"
+  },
+  {
+    "id": "science-visual-current-arrows",
+    "knowledgeId": "science-series-current",
+    "question": "圖中的 P 和 Q 哪一個箭嘴表示電池外電路的傳統電流方向？",
+    "answer": "P",
+    "options": [
+      "P",
+      "Q",
+      "兩個都正確"
+    ],
+    "explanation": "外電路的傳統電流由長線標示的正極出發，經燈泡返回負極。",
+    "stepByStepExplanation": [
+      "辨認電池的長線端（正極）。",
+      "由正極沿左側導線向上，再向右通過燈泡。",
+      "選向右的 P。"
+    ],
+    "optionExplanations": {
+      "P": "從電池正極經上方導線流向燈泡。",
+      "Q": "Q 的方向與傳統電流相反。",
+      "兩個都正確": "同一段導線的傳統電流方向由固定的電池極性決定。"
+    },
+    "memoryTips": [
+      "在外電路用正極作追蹤起點。"
+    ],
+    "commonMistakes": [
+      "從短線端開始追蹤傳統電流。"
+    ],
+    "relatedPracticeIds": [
+      "science-visual-series-drawing",
+      "science-visual-series-meter-readings"
+    ],
+    "circuitDiagram": {
+      "src": "assets/science/series-current.svg",
+      "alt": "電池正極在左方上端。上導線通向右方燈泡；箭嘴 P 向右、箭嘴 Q 向左。"
+    },
+    "subject": "science",
+    "level": 12,
+    "type": "multiple-choice",
+    "topic": "8.5 電路",
+    "difficulty": "應用",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        143,
+        144
+      ],
+      "section": "8.5"
+    },
+    "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise"
   }
 ]
