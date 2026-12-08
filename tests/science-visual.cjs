@@ -148,9 +148,14 @@ const levelUrl = q => '#science/related/' + q.id;
     const [x,y] = graph.graph.points[0];
     const rect = await plot.boundingBox();
     await plot.tap({ position:{x:(44 + x * 3.1)*rect.width/380,y:(202 - y*180)*rect.height/250} });
+    const plotted = await page.locator('#visual-status').textContent();
+    const match = plotted.match(/^\(([\d.]+), ([\d.]+)\)$/);
+    assert.ok(match, 'touch adds a point');
+    assert.ok(Math.abs(Number(match[1]) - x) <= graph.graph.tolerance[0]);
+    assert.ok(Math.abs(Number(match[2]) - y) <= graph.graph.tolerance[1]);
     await page.reload();
     await page.locator('#continue-practice').click();
-    assert.match(await page.locator('#visual-status').textContent(), /\(20, 0\.8\)/);
+    assert.equal(await page.locator('#visual-status').textContent(), plotted);
     for (const [x,y] of graph.graph.points.slice(1)) {
       await page.locator('[name=px]').fill(String(x));
       await page.locator('[name=py]').fill(String(y));
