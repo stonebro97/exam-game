@@ -6,7 +6,9 @@ export const sessionKey = (subject, mode, level, related = '') =>
 
 function fingerprint(q) {
   if (q.unavailable) return q.signature;
-  const content = JSON.stringify([q.type, q.question, q.answer, q.options, q.korean?.transcript, q.rubric]);
+  const fields = [q.type, q.question, q.answer, q.options, q.korean?.transcript, q.rubric];
+  if (q.circuit || q.graph || q.optionDiagrams || q.circuitDiagram) fields.push(q.circuit, q.graph, q.optionDiagrams, q.circuitDiagram);
+  const content = JSON.stringify(fields);
   let hash = 2166136261;
   for (let i = 0; i < content.length; i++) hash = Math.imul(hash ^ content.charCodeAt(i), 16777619);
   return hash >>> 0;

@@ -2,11 +2,22 @@ import { artworkFiles } from './artwork.js';
 
 const scope = self.registration.scope;
 const cachePrefix = `exam-quest:${scope}:`;
-const cacheName = cachePrefix + 'practice-resume-v1';
+const cacheName = cachePrefix + 'science-visual-v1';
 const bankUrl = new URL('./data/questions.json', scope).href;
 const resources = new Set([
   './', './index.html', './style.css', './game.js', './practice-session.js', './cloud-save.js', './cloud-config.json',
-  './data/questions.json', './data/korean-subunits.json', './question-types.js',
+  './data/questions.json', './data/korean-subunits.json', './question-types.js', './science-visual.js',
+  './assets/science/cells-aiding.svg',
+  './assets/science/cells-opposing.svg',
+  './assets/science/meter-apparatus.svg',
+  './assets/science/meter-correct.svg',
+  './assets/science/meter-series.svg',
+  './assets/science/meter-swapped.svg',
+  './assets/science/parallel-two-lamps.svg',
+  './assets/science/series-current.svg',
+  './assets/science/series-three-meters.svg',
+  './assets/science/series-two-lamps.svg',
+  './assets/science/variable-slider.svg',
   './artwork.js', ...artworkFiles,
 ].map(path => new URL(path, scope).href));
 

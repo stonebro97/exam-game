@@ -328,3 +328,32 @@ progress { width: 100%; accent-color: #267752; }
 .science-data table { border-collapse: collapse; }
 .science-data caption { text-align: start; font-weight: 800; }
 .science-data th, .science-data td { padding: .4rem .6rem; border: 1px solid var(--line); text-align: start; }
+
+/* Science drawing and graph tools */
+#visual-task { min-inline-size: 0; margin: 1rem 0; padding: .75rem; border: 1px solid currentColor; border-radius: .8rem; }
+#visual-task legend { font-weight: 800; padding-inline: .3rem; }
+#visual-task label { display: inline-grid; gap: .25rem; max-width: 100%; margin: .2rem .55rem .45rem 0; font-weight: 650; }
+#visual-task select, #visual-task input { min-height: 44px; min-width: 0; max-width: 100%; color: inherit; background: #fff; font: inherit; padding: .4rem; }
+#visual-task input { width: 6ch; box-sizing: content-box; }
+.visual-entry { display: flex; flex-wrap: wrap; align-items: end; gap: .25rem; }
+.visual-entry button { margin-bottom: .45rem; }
+.visual-board, .visual-review { max-width: 29rem; margin: .65rem 0; }
+.visual-board svg { cursor: crosshair; touch-action: manipulation; }
+#visual-task:disabled svg { cursor: auto; }
+#visual-status { overflow-wrap: anywhere; font-size: .9rem; }
+.science-circuit, .science-graph, .science-diagram { width: 100%; height: auto; display: block; background: #fff; border-radius: .4rem; }
+.science-circuit path, .science-circuit circle, .science-circuit rect { fill: none; stroke: #22251c; stroke-width: 2; }
+.science-circuit .peg { fill: #d6dfc4; }
+.science-circuit .junction { fill: #22251c; }
+.science-circuit .picked { fill: #00a487; stroke-width: 5; }
+.science-circuit .current-arrow { stroke: #b14122; }
+.science-circuit text, .science-graph text { font: 12px system-ui, sans-serif; fill: #22251c; }
+.science-graph path { fill: none; stroke: #d3dcc9; }
+.science-graph .axis { stroke: #22251c; stroke-width: 2; }
+.science-graph .plot-line { stroke: #087568; stroke-width: 3; }
+.science-graph circle { fill: #087568; }
+.answer .science-diagram { max-width: 18rem; margin: .3rem auto; object-fit: contain; }
+.visual-review figcaption { font-size: .9rem; margin-top: .3rem; }
+
+.diagram-answer { display: grid; grid-template-columns: auto minmax(0, 1fr); justify-content: stretch; }
+.diagram-answer img { grid-column: 2; }

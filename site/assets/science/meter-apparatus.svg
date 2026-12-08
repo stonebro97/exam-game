@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 242">
+  <rect width="400" height="242" rx="14" fill="#f8fcf2"/>
+  <g fill="none" stroke="#3a392d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M95 66h35v83H92 M20 66H8v152h205v-63"/>
+    <path d="M213 83h95v24 M213 155h95v-18"/>
+  </g>
+  <g stroke="#3a392d" stroke-width="2">
+    <rect x="20" y="39" width="75" height="55" rx="12" fill="#ffcf65"/>
+    <rect x="20" y="127" width="72" height="88" rx="12" fill="#9de1ce"/>
+    <rect x="181" y="83" width="64" height="72" rx="7" fill="#f4ae8e"/>
+    <rect x="308" y="80" width="72" height="84" rx="12" fill="#bfb5f7"/>
+  </g>
+  <path d="M20 190h-6v-88h109q7 -13 14 0h19v-67h57v48" fill="none" stroke="#3a392d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#3a392d">
+    <circle cx="95" cy="66" r="5"/><circle cx="20" cy="66" r="5"/>
+    <circle cx="20" cy="190" r="5"/><circle cx="92" cy="149" r="5"/>
+    <circle cx="213" cy="83" r="5"/><circle cx="213" cy="155" r="5"/>
+    <circle cx="308" cy="107" r="5"/><circle cx="308" cy="137" r="5"/>
+  </g>
+  <g font-family="system-ui,sans-serif" font-weight="700" fill="#22251c" text-anchor="middle">
+    <text x="57" y="69">C1</text><text x="84" y="58">+</text><text x="31" y="58">−</text>
+    <text x="57" y="176">A1</text><text x="33" y="200">−</text><text x="79" y="145">+</text>
+    <text x="213" y="126">R1</text>
+    <text x="347" y="127">V1</text><text x="324" y="105">+</text><text x="324" y="149">−</text>
+  </g>
+</svg>
