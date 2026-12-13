@@ -25307,5 +25307,141 @@
       "section": "8.5"
     },
     "verificationStatus": "concept sourced from the verified PDF page ledger in GitHub Issue #16; original exercise"
+  },
+  {
+    "id": "science-l6-core-12",
+    "knowledgeId": "science-7.6-polar-habitat",
+    "subject": "science",
+    "level": 6,
+    "type": "multiple-choice",
+    "question": "極地冰川融化，為甚麼北極熊可能難以生存？",
+    "options": [
+      "海水全部變成淡水",
+      "失去棲息地",
+      "日照完全消失",
+      "氧氣立即耗盡"
+    ],
+    "answer": "失去棲息地",
+    "explanation": "氣候變暖令極地冰川融化。依賴冰面生活的動物失去棲息地。",
+    "stepByStepExplanation": [
+      "氣候變暖令極地冰川融化。",
+      "依賴冰面生活的動物失去棲息地。"
+    ],
+    "optionExplanations": {
+      "失去棲息地": "氣候變暖令極地冰川融化。依賴冰面生活的動物失去棲息地。",
+      "海水全部變成淡水": "冰川融化不會令全部海水變成淡水。",
+      "日照完全消失": "冰川融化不會令太陽消失。",
+      "氧氣立即耗盡": "教材指出的是棲息地減少，而非氧氣立即耗盡。"
+    },
+    "memoryTips": [
+      "冰融化，家減少。"
+    ],
+    "commonMistakes": [
+      "只想到海平面上升，忽略動物棲息地。"
+    ],
+    "relatedPracticeIds": [
+      "science-l6-core-08"
+    ],
+    "topic": "7.6 大自然中氧和二氧化碳的平衡",
+    "difficulty": "應用",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        75
+      ],
+      "section": "7.6"
+    },
+    "verificationStatus": "Original exercise; source PDF page visually inspected 2026-12-13"
+  },
+  {
+    "id": "science-l6-core-13",
+    "knowledgeId": "science-7.6-extreme-weather",
+    "subject": "science",
+    "level": 6,
+    "type": "multiple-choice",
+    "question": "全球暖化引致氣候變化，哪項天氣現象可能更頻密？",
+    "options": [
+      "每天氣溫完全相同",
+      "熱浪",
+      "所有地區永遠無雨",
+      "所有風暴消失"
+    ],
+    "answer": "熱浪",
+    "explanation": "全球暖化可引致氣候變化。教材列出熱浪等反常天氣可能更頻密。",
+    "stepByStepExplanation": [
+      "全球暖化可引致氣候變化。",
+      "教材列出熱浪等反常天氣可能更頻密。"
+    ],
+    "optionExplanations": {
+      "熱浪": "全球暖化可引致氣候變化。教材列出熱浪等反常天氣可能更頻密。",
+      "每天氣溫完全相同": "氣候變化不代表每日氣溫固定。",
+      "所有地區永遠無雨": "不能推論所有地方永遠無雨。",
+      "所有風暴消失": "反常天氣可能更頻密，並非所有風暴消失。"
+    },
+    "memoryTips": [
+      "暖化不只影響平均氣溫，也影響反常天氣。"
+    ],
+    "commonMistakes": [
+      "以為全球暖化只會令每天稍微變熱。"
+    ],
+    "relatedPracticeIds": [
+      "science-l6-core-09"
+    ],
+    "topic": "7.6 大自然中氧和二氧化碳的平衡",
+    "difficulty": "應用",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        75
+      ],
+      "section": "7.6"
+    },
+    "verificationStatus": "Original exercise; source PDF page visually inspected 2026-12-13"
+  },
+  {
+    "id": "science-l6-core-14",
+    "knowledgeId": "science-7.6-energy-efficiency",
+    "subject": "science",
+    "level": 6,
+    "type": "multiple-choice",
+    "question": "改善建築物的隔熱效能，如何有助應對氣候變化？",
+    "options": [
+      "增加冷氣的耗電量",
+      "減少調節室溫所需的能源",
+      "直接吸收所有大氣二氧化碳",
+      "令化石燃料變成可再生能源"
+    ],
+    "answer": "減少調節室溫所需的能源",
+    "explanation": "隔熱減少室內外熱量傳遞。調節室溫所需能源可減少。減少能源消耗有助減少相關排放。",
+    "stepByStepExplanation": [
+      "隔熱減少室內外熱量傳遞。",
+      "調節室溫所需能源可減少。",
+      "減少能源消耗有助減少相關排放。"
+    ],
+    "optionExplanations": {
+      "減少調節室溫所需的能源": "隔熱減少室內外熱量傳遞。調節室溫所需能源可減少。減少能源消耗有助減少相關排放。",
+      "增加冷氣的耗電量": "良好隔熱可減少熱量傳遞，並非必然增加耗電。",
+      "直接吸收所有大氣二氧化碳": "隔熱不是吸收二氧化碳的過程。",
+      "令化石燃料變成可再生能源": "隔熱不會改變燃料的種類。"
+    },
+    "memoryTips": [
+      "隔熱好，冷暖氣用得少。"
+    ],
+    "commonMistakes": [
+      "把節能措施誤當成直接吸收二氧化碳。"
+    ],
+    "relatedPracticeIds": [
+      "science-l6-core-10"
+    ],
+    "topic": "7.6 大自然中氧和二氧化碳的平衡",
+    "difficulty": "應用",
+    "sourceReference": {
+      "file": "IMG_4695.jpeg.pdf",
+      "pdfPages": [
+        76
+      ],
+      "section": "7.6"
+    },
+    "verificationStatus": "Original exercise; source PDF page visually inspected 2026-12-13"
   }
 ]
